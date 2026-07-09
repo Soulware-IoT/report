@@ -349,6 +349,7 @@
                             </li>
                         </ul>
                     </li>
+                    <li><b>Project Report Collaboration Insights</b> <i>(adición de las secciones AV2 y TF)</i></li>
                     <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
                     <li><b>Conclusiones</b>
                         <ul>
