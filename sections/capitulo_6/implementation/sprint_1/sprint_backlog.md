@@ -101,16 +101,6 @@ En este sprint se desarrollará la Landing Page de Cocina360 y las funcionalidad
             <td>To-Review</td>
         </tr>
         <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>T10</td>
-            <td>Implementación de suspensión</td>
-            <td>Desarrollar lógica para suspender y reactivar procesos de control interno con confirmación</td>
-            <td>5</td>
-            <td>Álvaro Joaquín</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
             <td rowspan="2">US-9</td>
             <td rowspan="2">Crear organización</td>
             <td>T11</td>

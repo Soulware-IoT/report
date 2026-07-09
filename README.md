@@ -1651,42 +1651,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
             <td>EP-1</td>
         </tr>
         <tr>
-            <td>US-7</td>
-            <td>Configurar políticas de formato de registro</td>
-            <td>Como Dueño de restaurante, quiero establecer reglas sobre la modificación o frecuencia de los registros asociados a mis procesos para garantizar la validez y la integridad de los datos, manteniendo la disciplina operativa y evitando inconsistencias</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Acceder a configuración de políticas de formato de registro<br>
-                    <strong>Given</strong> el dueño del restaurante se encuentra visualizando un formato de registro<br>
-                    <strong>When</strong> selecciona editar las políticas del formato de registro<br>
-                    <strong>Then</strong> se debe visualizar las configuraciones de las políticas asociadas al formato de registro como un formulario editable
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Intención de modificar políticas de formato de registro<br>
-                    <strong>Given</strong> el dueño se encuentra visualizando las políticas asociadas a un formato de registro<br>
-                    <strong>When</strong> cambia las configuraciones de las políticas asociadas<br>
-                    <strong>Then</strong> se debe activar la opción de confirmar cambios a las políticas del formato de registros
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Modificar políticas de formato de registro (éxito)<br>
-                    <strong>Given</strong> el dueño se encuentra visualizando las políticas asociadas a un formato de registro<br>&nbsp;&nbsp;And ha cambiado las configuraciones de las políticas asociadas<br>
-                    <strong>When</strong> confirma los cambios<br>
-                    <strong>Then</strong> se deben cambiar las políticas asociadas a las nuevas configuraciones ingresadas<br>&nbsp;&nbsp;And se debe confirmar al usuario los cambios con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Modificar políticas de formato de registro (fallo)<br>
-                    <strong>Given</strong> el dueño ha confirmado los cambios a las políticas de un formato de registros<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> no se modifican las políticas asociadas al formato de registro<br>&nbsp;&nbsp;And se informa al usuario la razón del fallo con un mensaje
-                    </li>
-                    <li>Las opciones de políticas deberían incluir la frecuencia de creación de nuevos registros: diario, semanal, mensual. Estos se corresponden con el bloque según semanas (se valida de lunes a lunes y de 1ro de un mes al último día de dicho mes).</li>
-                    <li>Las opciones de políticas deberían incluir la cantidad máxima de registros que se pueden añadir en un periodo de tiempo (número personalizable)</li>
-                </ul>
-            </td>
-            <td>EP-1</td>
-        </tr>
-        <tr>
             <td>US-8</td>
             <td>Realizar registros para un formato de registros</td>
             <td>Como Cocinero asignado como 'RESPONSABLE' a un formato de registros, quiero llenar los formatos de registro de los procesos de control interno de forma sencilla y eficiente para documentar el cumplimiento de los procesos de control, eliminando la incertidumbre de la 'confianza verbal'</td>
@@ -1785,34 +1749,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
                     <strong>Given</strong> el dueño se encuentra creando su organización<br>
                     <strong>When</strong> ingrese un nombre de organización inválido (vacío)<br>
                     <strong>Then</strong> se debe bloquear la opción de confirmar la creación de la organización con las opciones ingresadas<br>&nbsp;&nbsp;And se debe informar al usuario la razón por la que la opción ingresada es inválida
-                    </li>
-                </ul>
-            </td>
-            <td>EP-1</td>
-        </tr>
-        <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>Como Dueño de restaurante, quiero suspender procesos de control interno para impedir el ingreso de nuevos registros cuando por razones de negocio se va a cesar su aplicación temporal o permanentemente</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Intención de suspender proceso de control interno<br>
-                    <strong>Given</strong> el dueño tiene al menos un proceso de control interno<br>&nbsp;&nbsp;And selecciona uno de ellos<br>
-                    <strong>When</strong> intente suspender el proceso de control interno<br>
-                    <strong>Then</strong> se solicita al usuario una confirmación 
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Suspensión de proceso de control interno (éxito)<br>
-                    <strong>Given</strong> el dueño ha intentado suspender un proceso de control interno<br>
-                    <strong>When</strong> confirme la acción<br>
-                    <strong>Then</strong> se debe cambiar el estado del proceso seleccionado a 'SUSPENDIDO'<br>&nbsp;&nbsp;And se notifica al usuario su suspensión con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Suspensión de proceso de control interno (fallo)<br>
-                    <strong>Given</strong> el dueño ha confirmado la suspensión de un proceso de control interno<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> el estado del proceso de control interno no cambia<br>&nbsp;&nbsp;And se notifica al usuario la razón del fallo con un mensaje
                     </li>
                 </ul>
             </td>
@@ -2124,23 +2060,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
             <td>EP-3</td>
         </tr>
         <tr>
-            <td>US-25</td>
-            <td>Realizar llamada de emergencia</td>
-            <td>Como Usuario del sistema, quiero iniciar una llamada telefónica a servicios de emergencia y tener la información de mi ubicación visible al mismo tiempo para pueda comunicarme de forma efectiva y asegurar una respuesta rápida y precisa en situaciones críticas, minimizando el error humano.</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Superposición de datos del restaurante durante llamada<br>
-                    <strong>Given</strong> el restaurante tiene configurado los datos de su ubicación física y referencia<br>
-                    <strong>When</strong> se realice una llamada de emergencia<br>
-                    <strong>Then</strong> estos datos deben ser visibles para el usuario durante la llamada
-                    </li>
-                    <li>La opción de realizar la llamada a emergencias debería ser fácil de encontrar, pero difícil de accionar por accidente, dado que realizar llamadas innecesarias a las líneas de emergencias es delito.</li>
-                </ul>
-            </td>
-            <td>EP-3</td>
-        </tr>
-        <tr>
             <td>US-27</td>
             <td>Activación automática de dispositivos IoT contra-incendios</td>
             <td>Como Dueño de restaurante, quiero que los dispositivos contra-incendios (como alarmas, aspersores, extractores de humo, etc.) se activen de forma automática ante la detección de fuego para tener la seguridad de que existe una primera línea de defensa que proteja mi negocio y mitigue incluso si mis trabajadores no pueden hacerlo</td>
@@ -2171,47 +2090,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
                     </li>
                     <li>La opción u opciones disponibles deben variar según el tipo de dispositivo conectado.</li>
                     <li>Esta funcionalidad no debería fallar bajo ninguna circunstancia.</li>
-                </ul>
-            </td>
-            <td>EP-3</td>
-        </tr>
-        <tr>
-            <td>US-33</td>
-            <td>Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>Como Dueño de restaurante, quiero configurar las coordenadas GPS de mi establecimiento mediante un mapa interactivo para los servicios de emergencia tengan la ubicación exacta y puedan llegar sin confusiones o demoras al buscar la calle por su nombre.</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Permiso de geolocalización denegado<br>
-                    <strong>Given</strong> el sistema ha solicitado el permiso de ubicación<br>
-                    <strong>When</strong> el usuario rechaza la solicitud del sistema<br>
-                    <strong>Then</strong> el mapa debe mostrar una vista predeterminada<br>&nbsp;&nbsp;And debe mostrarse un mensaje informativo indicando que la geolocalización automática no está disponible y se requiere ajuste manual
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Agregar dirección GPS (éxito)<br>
-                    <strong>Given</strong> el usuario se encuentra seleccionando la ubicación GPS en el mapa<br>&nbsp;&nbsp;And un marcador está posicionado en el mapa<br>
-                    <strong>When</strong> el usuario confirma la dirección en el mapa<br>
-                    <strong>Then</strong> el sistema guarda la ubicación correspondiente en coordenadas<br>&nbsp;&nbsp;And se informa al usuario que los datos se guardaron exitosamente con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Solicitar permiso de geolocalización<br>
-                    <strong>Given</strong> el usuario accede a la sección de configuración de ubicación GPS<br>&nbsp;&nbsp;And el sistema no tiene permisos GPS aún<br>
-                    <strong>When</strong> decide agregar la ubicación GPS <br>
-                    <strong>Then</strong> el sistema debe disparar la solicitud nativa del navegador o dispositivo para acceder a la ubicación del usuario
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Permiso de geolocalización aceptado<br>
-                    <strong>Given</strong> el sistema ha solicitado el permiso de ubicación<br>
-                    <strong>When</strong> el usuario acepta la solicitud del sistema<br>
-                    <strong>Then</strong> el mapa debe centrarse en las coordenadas detectadas por el dispositivo<br>&nbsp;&nbsp;And el marcador debe posicionarse automáticamente en ese punto
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Agregar dirección GPS (fallo)<br>
-                    <strong>Given</strong> el usuario ha confirmado al dirección en el mapa<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> no se guarda la dirección ingresada<br>&nbsp;&nbsp;And el sistema no abandona la interfaz del mapa<br>&nbsp;&nbsp;And se debe informar al usuario que la información no fue guardada con un mensaje
-                    </li>
-                    <li>Dada la naturaleza de la información, esta debería guardarse inmediatamente tras haberlo ingresado.</li>
                 </ul>
             </td>
             <td>EP-3</td>
@@ -2601,15 +2479,6 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
         </tr>
         <tr>
             <td>11</td>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> suspender procesos de control interno <strong>para</strong> impedir el ingreso de nuevos registros cuando por razones de negocio se va a cesar su aplicación temporal o permanentemente</p>
-            </td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>12</td>
             <td>US-6</td>
             <td>Crear nuevo formato de registro</td>
             <td>
@@ -2618,7 +2487,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>13</td>
+            <td>12</td>
             <td>US-31</td>
             <td>Listar formatos de registro</td>
             <td>
@@ -2627,7 +2496,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>14</td>
+            <td>13</td>
             <td>US-21</td>
             <td>Actualizar formato de registros </td>
             <td>
@@ -2636,16 +2505,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>15</td>
-            <td>US-7</td>
-            <td>Configurar políticas de formato de registro</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> establecer reglas sobre la modificación o frecuencia de los registros asociados a mis procesos <strong>para</strong> garantizar la validez y la integridad de los datos, manteniendo la disciplina operativa y evitando inconsistencias</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>16</td>
+            <td>14</td>
             <td>US-29</td>
             <td>Cambiar estado de formato de registro</td>
             <td>
@@ -2654,7 +2514,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>2</td>
         </tr>
         <tr>
-            <td>17</td>
+            <td>15</td>
             <td>US-23</td>
             <td>Suspender formato de registro de procesos de control interno</td>
             <td>
@@ -2663,7 +2523,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>18</td>
+            <td>16</td>
             <td>US-8</td>
             <td>Realizar registros <strong>para</strong> un formato de registros</td>
             <td>
@@ -2672,7 +2532,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>19</td>
+            <td>17</td>
             <td>US-9</td>
             <td>Crear organización</td>
             <td>
@@ -2681,7 +2541,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>20</td>
+            <td>18</td>
             <td>US-24</td>
             <td>Configurar ubicación (dirección física y referencia)</td>
             <td>
@@ -2690,16 +2550,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>21</td>
-            <td>US-33</td>
-            <td>Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> configurar las coordenadas GPS de mi establecimiento mediante un mapa interactivo <strong>para</strong> los servicios de emergencia tengan la ubicación exacta y puedan llegar sin confusiones o demoras al buscar la calle por su nombre.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>22</td>
+            <td>20</td>
             <td>US-14</td>
             <td>Vincular dispositivos IoT</td>
             <td>
@@ -2708,7 +2559,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>23</td>
+            <td>21</td>
             <td>US-18</td>
             <td>Listar dispositivos IoT</td>
             <td>
@@ -2717,7 +2568,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>24</td>
+            <td>22</td>
             <td>US-19</td>
             <td>Cambiar identificador alias de dispositivo IoT</td>
             <td>
@@ -2726,7 +2577,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>25</td>
+            <td>23</td>
             <td>US-17</td>
             <td>Desvincular dispositivo IoT</td>
             <td>
@@ -2735,7 +2586,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>26</td>
+            <td>24</td>
             <td>US-15</td>
             <td>Monitorear datos de seguridad en tiempo real</td>
             <td>
@@ -2744,7 +2595,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>27</td>
+            <td>25</td>
             <td>US-27</td>
             <td>Activación automática de dispositivos IoT contra-incendios</td>
             <td>
@@ -2753,7 +2604,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>28</td>
+            <td>26</td>
             <td>US-28</td>
             <td>Activación manual de dispositivos IoT contra-incendios</td>
             <td>
@@ -2762,16 +2613,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>29</td>
-            <td>US-25</td>
-            <td>Realizar llamada de emergencia</td>
-            <td>
-                <p><strong>Como</strong> Usuario del sistema, <strong>quiero</strong> iniciar una llamada telefónica a servicios de emergencia y tener la información de mi ubicación visible al mismo tiempo <strong>para</strong> pueda comunicarme de forma efectiva y asegurar una respuesta rápida y precisa en situaciones críticas, minimizando el error humano.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>30</td>
+            <td>28</td>
             <td>US-37</td>
             <td>Registrarme con mi cuenta de Google</td>
             <td>
@@ -2780,7 +2622,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>31</td>
+            <td>29</td>
             <td>US-38</td>
             <td>Iniciar sesión con mi cuenta de Google</td>
             <td>
@@ -2789,7 +2631,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>32</td>
+            <td>30</td>
             <td>US-10</td>
             <td>Invitar empleados</td>
             <td>
@@ -2798,7 +2640,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>33</td>
+            <td>31</td>
             <td>US-35</td>
             <td>Primer ingreso al sistema por correo electrónico</td>
             <td>
@@ -2807,7 +2649,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>34</td>
+            <td>32</td>
             <td>US-36</td>
             <td>Visualizar invitaciones</td>
             <td>
@@ -2816,7 +2658,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>35</td>
+            <td>33</td>
             <td>US-11</td>
             <td>Modificar permisos de los usuarios</td>
             <td>
@@ -4077,16 +3919,6 @@ En este sprint se desarrollará la Landing Page de Cocina360 y las funcionalidad
             <td>To-Review</td>
         </tr>
         <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>T10</td>
-            <td>Implementación de suspensión</td>
-            <td>Desarrollar lógica para suspender y reactivar procesos de control interno con confirmación</td>
-            <td>5</td>
-            <td>Álvaro Joaquín</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
             <td rowspan="2">US-9</td>
             <td rowspan="2">Crear organización</td>
             <td>T11</td>
@@ -4361,7 +4193,7 @@ Feature: Creación de organización por parte del dueño de restaurante
 
 ---
 
-**Procesos de Control Interno (US-5, US-30, US-22, US-20)**
+**Procesos de Control Interno (US-5, US-30, US-22)**
 
 ```gherkin
 Feature: Gestión de procesos de control interno
@@ -4396,19 +4228,6 @@ Feature: Gestión de procesos de control interno
     And confirma el cambio
     Then el proceso se actualiza con el nuevo nombre en el listado
     And se muestra el mensaje "Proceso renombrado correctamente"
-
-  Scenario: Suspensión de un proceso activo
-    Given existe el proceso "Control térmico cocina fría" con estado "Activo"
-    When el usuario selecciona la opción "Suspender" sobre dicho proceso
-    And confirma la acción en el modal de verificación
-    Then el proceso cambia su estado a "Suspendido"
-    And se muestra el mensaje "El proceso ha sido suspendido"
-
-  Scenario: Reactivación de un proceso suspendido
-    Given existe el proceso "Control térmico cocina fría" con estado "Suspendido"
-    When el usuario selecciona la opción "Reactivar" sobre dicho proceso
-    Then el proceso cambia su estado a "Activo"
-    And se muestra el mensaje "El proceso ha sido reactivado"
 ```
 
 ---
@@ -4600,12 +4419,6 @@ Los siguientes acceptance tests fueron validados contra los criterios de aceptac
             <td>Renombrar procesos de control interno</td>
             <td>El usuario puede cambiar el nombre de un proceso y el cambio se refleja inmediatamente en el listado</td>
             <td>Pass</td>
-        </tr>
-        <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>El usuario puede suspender un proceso activo; el estado cambia a "Suspendido" con confirmación visual</td>
-            <td>In-Process</td>
         </tr>
         <tr>
             <td>US-45</td>
@@ -4867,16 +4680,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Done</td>
         </tr>
         <tr>
-            <td rowspan="2">US-33</td>
-            <td rowspan="2">Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>T03</td>
-            <td>Integración de mapa interactivo</td>
-            <td>Integrar Google Maps para la selección de coordenadas GPS del establecimiento</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
-            <td>Done</td>
-        </tr>
-        <tr>
             <td>T04</td>
             <td>Persistencia de coordenadas GPS</td>
             <td>Desarrollar la lógica para guardar y validar las coordenadas exactas de la organización</td>
@@ -5008,24 +4811,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para modificar la estructura de un formato manteniendo versiones</td>
             <td>6</td>
             <td>Fabrizio Amir</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-7</td>
-            <td rowspan="2">Configurar políticas de formato de registro</td>
-            <td>T19</td>
-            <td>Diseño de configuración de políticas</td>
-            <td>Diseñar la interfaz para establecer reglas de modificación y frecuencia de registros</td>
-            <td>4</td>
-            <td>Chi Cruzatt</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td>T20</td>
-            <td>Implementación de políticas de formato</td>
-            <td>Desarrollar la lógica de validación de reglas sobre los registros de un formato</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
             <td>Done</td>
         </tr>
         <tr>
@@ -5190,16 +4975,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para activar manualmente los dispositivos contra-incendios</td>
             <td>7</td>
             <td>Nelson Fabrizio</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-25</td>
-            <td rowspan="2">Realizar llamada de emergencia</td>
-            <td>T39</td>
-            <td>Diseño de la pantalla de emergencia</td>
-            <td>Diseñar la pantalla que inicia la llamada y muestra la información de ubicación</td>
-            <td>3</td>
-            <td>Guerrero Tomas</td>
             <td>In-Process</td>
         </tr>
         <tr>
@@ -5833,6 +5608,50 @@ En el Sprint 2, se dividieron las tareas según las funcionalidades del sistema 
 
 ### 6.3.1. Diseño de Entrevistas
 
+A continuación, se presentan las preguntas que se utilizarán en las entrevistas de validación para evaluar la usabilidad y el valor de la aplicación de Cocina360. Las preguntas se han separado según cada segmento objetivo, ya que los dueños de restaurante y el personal operativo interactúan con la plataforma de maneras distintas.
+
+Estas preguntas están diseñadas para explorar las heurísticas de usabilidad y obtener información valiosa sobre la experiencia del usuario.
+
+#### Segmento objetivo: Dueño de restaurante / administrador
+
+Durante esta entrevista se validarán los siguientes flujos:
+
+- Inicio de sesión en la plataforma.
+- Visualización del estado general de los dispositivos IoT.
+- Revisión de alertas y eventos críticos.
+- Monitoreo remoto del sistema de seguridad.
+- Creación y asignación de controles internos (formularios/checklists con campos personalizados) al personal.
+- Seguimiento y revisión de los controles internos ya completados por el personal.
+
+Preguntas de validación:
+
+1. ¿La información presentada en cada pantalla fue suficiente para saber qué hacer a continuación?
+
+2. ¿En algún momento no supo cómo continuar o dónde encontrar una opción?
+
+3. ¿El estado de seguridad de la cocina (verde/rojo) le resultó claro de interpretar?
+
+4. ¿Sintió confianza para dejar esta plataforma operando en su restaurante? ¿Por qué?
+
+#### Segmento objetivo: Encargado de cocina / personal de seguridad / operador
+
+Durante esta entrevista se validarán los siguientes flujos:
+
+- Visualización de alertas en tiempo real.
+- Confirmación o activación manual de dispositivos.
+- Consulta del estado de sensores y actuadores.
+- Registro y llenado de los controles internos (formularios/checklists) asignados por el administrador.
+- Respuesta ante incidentes de seguridad.
+
+Preguntas de validación:
+
+1. ¿Le resultó sencillo unirse al restaurante desde la invitación recibida?
+
+2. ¿Entendió con rapidez el estado de seguridad de la cocina en la aplicación?
+
+3. ¿El proceso de completar un registro le pareció ágil para realizarlo durante su trabajo?
+
+4. ¿Supo de inmediato cómo pedir ayuda ante una emergencia?
 
 
 <div style="page-break-after: always;"></div>
