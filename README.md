@@ -6606,12 +6606,202 @@ Preguntas de validación:
 
 ### 6.3.2. Registro de Entrevistas
 
+#### Segmento objetivo: Dueño de restaurante / administrador
+
+##### Entrevista 01
+
+**Nombres:** Samuel  
+**Apellidos:** Torres  
+**Edad:** 22 años  
+**Distrito:** San Juan de Miraflores
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Samuel Torres permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que la información presentada en la plataforma fue clara y que pudo completar las tareas propuestas sin problema, destacando que la interfaz es intuitiva y que los gráficos son fáciles de entender.
+
+Asimismo, indicó que la claridad de la información le generó confianza suficiente como para dejar la aplicación operando en su restaurante sin necesidad de estar supervisándola constantemente. En conclusión, Samuel percibió a Cocina360 como una herramienta confiable y sencilla de usar en el día a día de su negocio.
+
+
+##### Entrevista 02
+
+**Nombres:** Sebastian  
+**Apellidos:** Mendoza  
+**Edad:** 23 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Sebastian Mendoza permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que dejaría en confianza a la plataforma el monitoreo de su cocina, ya que los dispositivos IoT le permiten mantener el control del local incluso cuando no se encuentra cerca físicamente.
+
+Asimismo, destacó que le gusta poder visualizar el estado de su restaurante en tiempo real, lo cual le da mayor tranquilidad al momento de estar fuera del local. En conclusión, Sebastian percibió a Cocina360 como una herramienta confiable para el monitoreo remoto de la seguridad de su negocio.
+
+
+##### Entrevista 03
+
+**Nombres:** Alejandro  
+**Apellidos:** Oroncoy  
+**Edad:** 25 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Alejandro Oroncoy permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, indicó que el inicio de sesión, la interpretación del estado de seguridad de la cocina y la navegación entre las pantallas principales le resultaron muy intuitivos, sin necesidad de ayuda adicional para entender qué estaba ocurriendo en su negocio.
+
+Asimismo, consideró que la revisión de alertas y la gestión de los controles internos son procesos claros y le generan confianza para dejar la plataforma operando en su restaurante. Como sugerencia de mejora, indicó que le gustaría poder exportar los procesos de control, ya que actualmente los necesita en formato físico para mostrarlos ante posibles fiscalizaciones o auditorías sanitarias.
+
+
+#### Segmento objetivo: Cocineros
+
+##### Entrevista 01
+
+**Nombres:** Milenio  
+**Apellidos:** Huaman  
+**Edad:** 24 años  
+**Distrito:** La Molina  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+
+
+##### Entrevista 02
+
+**Nombres:** Carlos
+**Apellidos:** Ochoa
+**Edad:** 26 años
+**Distrito:** Comas
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Carlos Ochoa permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, indicó que unirse al restaurante mediante la invitación recibida y completar los registros de control interno durante su turno fueron procesos ágiles, que no le quitaban tiempo de su trabajo en la cocina.
+
+Sin embargo, señaló que al inicio tuvo algunas confusiones sobre qué significaban los estados "offline" y "active" mostrados en la aplicación, ya que no quedaba claro si se referían a la conexión de un dispositivo o a la actividad de un control interno. Pese a ello, consideró que, una vez entendidos, la aplicación es fácil de usar en el día a día.
+
+
+##### Entrevista 03
+
+**Nombres:** Jesus  
+**Apellidos:** Uribe  
+**Edad:** 22 años  
+**Distrito:** San Juan de Lurigancho  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Jesús Uribe permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, señaló que todo el recorrido dentro de la aplicación le pareció muy intuitivo, destacando que los procesos de control interno eran fáciles de llenar durante su turno de trabajo.
+
+Asimismo, indicó que le resultó sencillo darse cuenta cuando había una emergencia, ya el dispositivo disparaba la alarma en caso ocurria algún imprevisto. En conclusión, Jesús percibió a Cocina360 como una herramienta ágil y confiable para apoyarse durante sus labores diarias en la cocina.
+
 
 
 <div style="page-break-after: always;"></div>
 
 ### 6.3.3. Evaluaciones según heurísticas
 
+**Aplicación a evaluar: Cocina360 – Plataforma de Gestión de Controles Internos y Seguridad IoT para Restaurantes**
+
+**TAREAS EVALUADAS**
+
+Las tareas incluidas en la evaluación fueron:
+
+1. Inicio de sesión / incorporación al restaurante mediante invitación
+2. Interpretación del estado general de seguridad de la cocina (verde/rojo)
+3. Navegación y comprensión de las pantallas principales
+4. Revisión de alertas y eventos de seguridad
+5. Registro y llenado de controles internos (formularios/checklists)
+6. Solicitud de ayuda ante una emergencia
+
+**TABLA DE ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---|---|
+| **1** | Problema superficial: puede ser superado fácilmente o ocurre con poca frecuencia. No necesita ser arreglado salvo que haya tiempo disponible. |
+| **2** | Problema menor: ocurre más frecuentemente o es algo más difícil para el usuario. Recomendado arreglarlo en un siguiente release con baja prioridad. |
+| **3** | Problema mayor: ocurre frecuentemente o el usuario no puede resolverlo. Se debe corregir con prioridad alta. |
+| **4** | Problema muy grave: impide al usuario continuar. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN DE PROBLEMAS**
+
+| # | Problema identificado | Severidad | Heurística / Principio violado |
+|---|---|---|---|
+| 1 | La plataforma solo notifica el estado de los dispositivos, pero no permite que el sistema tome el control del restaurante (ej. cortar el gas o la energía automáticamente ante una alerta crítica) | 3 | Information Architecture – Is it complete? |
+| 2 | No existe una opción para exportar o imprimir los controles internos completados | 2 | Information Architecture – Is it complete? |
+
+**DESCRIPCIÓN DETALLADA DE PROBLEMAS**
+
+### Problema #1 – Sin control automático del restaurante ante alertas críticas
+
+**Severidad:** 3
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados señalaron que, ante una alerta crítica (por ejemplo, una fuga de gas), esperarían que la plataforma pudiera actuar directamente sobre el restaurante (cortar el suministro, apagar un equipo) y no solo mostrar la notificación, dejando toda la respuesta en manos del personal.
+
+**Recomendación:** Evaluar como funcionalidad futura la integración con actuadores IoT que permitan ejecutar acciones automáticas o semiautomáticas (con confirmación del usuario) ante alertas críticas predefinidas.
+
+---
+
+### Problema #2 – Sin exportación o impresión de controles internos
+
+**Severidad:** 2
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados indicaron que necesitan poder exportar o imprimir los controles internos completados, ya sea para respaldo físico, auditorías externas o exigencias sanitarias, funcionalidad que actualmente no existe en la plataforma.
+
+**Recomendación:** Incorporar una opción de exportación a PDF/Excel y una vista de impresión para los controles internos, individuales o por rango de fechas.
 
 
 <div style="page-break-after: always;"></div>
@@ -6679,6 +6869,8 @@ Se establecen, para el cierre del proyecto, las siguientes conclusiones:
 - Video de exposición TB1: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202220783_upc_edu_pe/IQDltWxRNpLlTpO8BwCbVBzJAYWVtVDo190SYdud3-ifSEs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LkzEk5">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202220783_upc_edu_pe/IQDltWxRNpLlTpO8BwCbVBzJAYWVtVDo190SYdud3-ifSEs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LkzEk5</a>
 
 - Video de exposición AV2: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX</a>
+
+- Video de exposición TF: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO</a>
 
 
 <div style="page-break-after: always;"></div>
