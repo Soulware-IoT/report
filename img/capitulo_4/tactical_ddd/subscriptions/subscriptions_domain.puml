@@ -1,0 +1,104 @@
+@startuml
+skinparam packageStyle rectangle
+
+title Subscriptions - Domain Structure
+
+package "Subscriptions" {
+    package "Domain" {
+        package "Model" {
+            package "Aggregates" {
+                class Subscription <<AggregateRoot>> {
+                    -SubscriptionId id
+                    -OrganizationId organizationId
+                    -ProfileId ownedBy
+                    -SubscriptionPlan plan
+                    -Instant createdAt
+                    -Instant updatedAt
+                    -String stripeCustomerId
+                    -String stripeSubscriptionId
+                    +changePlan(newPlan: SubscriptionPlan): void
+                    +attachBillingIds(customerId, subscriptionId): void
+                    +detachBillingIds(): void
+                }
+            }
+            package "ValueObjects" {
+                enum SubscriptionPlan <<ValueObject>> {
+                    FREE
+                    BASIC
+                    PROFESSIONAL
+                    +maxIotDevices(): int
+                    +isUnlimited(): boolean
+                    +isPaid(): boolean
+                    +isHigherThan(other: SubscriptionPlan): boolean
+                }
+            }
+            package "Commands" {
+                class CreateSubscriptionCommand
+                class ChangeSubscriptionPlanCommand
+                class DowngradeSubscriptionCommand
+                class ResumeSubscriptionCommand
+            }
+            package "Queries" {
+                class GetSubscriptionByOrganizationQuery
+                class GetSubscriptionInvoicesQuery
+            }
+            package "Events" {
+                class SubscriptionCreated <<DomainEvent>>
+                class SubscriptionPlanChanged <<DomainEvent>>
+            }
+            package "Exceptions" {
+                class SubscriptionNotFoundException <<DomainException>>
+                class NotSubscriptionOwnerException <<DomainException>>
+                class SubscriptionPlanUnchangedException <<DomainException>>
+                class CannotChangeToFreePlanException <<DomainException>>
+                class DeviceQuotaExceededException <<DomainException>>
+                class PaymentMethodRequiredException <<DomainException>>
+                class BillingActivationFailedException <<DomainException>>
+                class InvoiceRetrievalFailedException <<DomainException>>
+            }
+        }
+        package "Repository" {
+            interface SubscriptionRepository <<DomainRepository>> {
+                +findByOrganizationId(organizationId): Optional<Subscription>
+                +findByStripeCustomerId(stripeCustomerId): Optional<Subscription>
+            }
+        }
+        package "Services" {
+            package "CommandServices" {
+                class SubscriptionCommandService <<ApplicationService>>
+                class OrganizationCreatedEventListener <<ApplicationService>>
+            }
+            package "QueryServices" {
+                class SubscriptionQueryService <<ApplicationService>>
+            }
+            package "Gateways" {
+                interface BillingGateway <<Gateway>>
+            }
+        }
+    }
+}
+
+' === RELACIONES DE DOMINIO: Subscriptions ===
+Subscriptions.Domain.Model.Aggregates.Subscription ..> Subscriptions.Domain.Model.ValueObjects.SubscriptionPlan
+Subscriptions.Domain.Model.Aggregates.Subscription ..> Subscriptions.Domain.Model.Exceptions.DeviceQuotaExceededException
+Subscriptions.Domain.Model.Aggregates.Subscription ..> Subscriptions.Domain.Model.Exceptions.CannotChangeToFreePlanException
+
+Subscriptions.Domain.Repository.SubscriptionRepository ..> Subscriptions.Domain.Model.Aggregates.Subscription
+
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Commands.CreateSubscriptionCommand
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Commands.ChangeSubscriptionPlanCommand
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Commands.DowngradeSubscriptionCommand
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Commands.ResumeSubscriptionCommand
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Repository.SubscriptionRepository
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Services.Gateways.BillingGateway
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Events.SubscriptionCreated
+Subscriptions.Domain.Services.CommandServices.SubscriptionCommandService ..> Subscriptions.Domain.Model.Events.SubscriptionPlanChanged
+
+Subscriptions.Domain.Services.CommandServices.OrganizationCreatedEventListener ..> Subscriptions.Domain.Model.Commands.CreateSubscriptionCommand
+
+Subscriptions.Domain.Services.QueryServices.SubscriptionQueryService ..> Subscriptions.Domain.Model.Queries.GetSubscriptionByOrganizationQuery
+Subscriptions.Domain.Services.QueryServices.SubscriptionQueryService ..> Subscriptions.Domain.Model.Queries.GetSubscriptionInvoicesQuery
+Subscriptions.Domain.Services.QueryServices.SubscriptionQueryService ..> Subscriptions.Domain.Services.Gateways.BillingGateway
+Subscriptions.Domain.Services.QueryServices.SubscriptionQueryService ..> Subscriptions.Domain.Model.Exceptions.InvoiceRetrievalFailedException
+
+@enduml

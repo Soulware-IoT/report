@@ -1,120 +1,183 @@
 @startuml
 skinparam packageStyle rectangle
 
-title Restaurant - Domain Structure
+title Organizations - Domain Structure
 
-package "Restaurant" {
+package "Organizations" {
     package "Domain" {
         package "Model" {
             package "Aggregates" {
                 class Organization <<AggregateRoot>> {
                     -OrganizationId id
-                    -Organization organization
+                    -String name
+                    -String imageUrl
+                    -OrganizationAddress address
+                    -Instant createdAt
+                    -ProfileId createdBy
+                    -Instant updatedAt
+                    -ProfileId updatedBy
+                    -ProfileId ownedBy
+                    +update(name, imageUrl, address): void
+                    +requireOwner(requesterId: ProfileId): void
                 }
-                class User <<AggregateRoot>> {
-                    -UserId id
-                    -Identity identity
-                    -List<Permission> permissions
+                class OrganizationMember <<AggregateRoot>> {
+                    -OrganizationMemberId id
+                    -ProfileId profileId
+                    -OrganizationId organizationId
+                    -InvitationId invitationId
+                    -Instant joinedAt
+                    -OrganizationMemberPermissions permissions
+                    +updatePermissions(permissions): void
+                }
+                class Invitation <<AggregateRoot>> {
+                    -InvitationId id
+                    -String invitedEmail
+                    -OrganizationId organizationId
+                    -ProfileId invitedBy
+                    -Instant invitedAt
+                    -Instant respondedAt
+                    -InvitationStatus status
+                    +accept(): void
+                    +decline(): void
+                    +requireInvitedEmail(requesterEmail: String): void
                 }
             }
-            package "Entities" {
-                class Organization <<Entity>> {
-                    -OrganizationId id
-                    -OrganizationName name
-                    -UserId organizationOwner
-                    -RestaurantCoordinates coordinates
-                    -LocationReferences references
+            package "ValueObjects" {
+                class OrganizationAddress <<ValueObject>> {
+                    -String lineOne
+                    -String lineTwo
+                    -String reference
                 }
-                class Identity <<Entity>> {
-                    -UserId id
-                    -FullName fullName
-                    -Email email
-                    -UserType type
-                    -OrganizationId organizationId
+                class OrganizationMemberPermissions <<ValueObject>> {
+                    -PermissionLevel security
+                    -PermissionLevel organizations
+                    -PermissionLevel internalControl
+                    +{static} requireNonAdmin(...): OrganizationMemberPermissions
+                }
+                enum PermissionLevel <<ValueObject>> {
+                    ADMIN
+                    LIEUTENANT
+                    ASSIGNEE
+                    NONE
+                    +rank(): int
+                    +isBelow(other: PermissionLevel): boolean
+                }
+                enum InvitationStatus <<ValueObject>> {
+                    PENDING
+                    ACCEPTED
+                    DECLINED
                 }
             }
             package "Commands" {
                 class CreateOrganizationCommand
-                class CreateUserCommand
-                class ConfigureUserPermissionsCommand
+                class UpdateOrganizationCommand
+                class DeleteOrganizationCommand
+                class InviteToOrganizationCommand
+                class AcceptInvitationCommand
+                class DeclineInvitationCommand
+                class UpdateMemberPermissionsCommand
+                class RemoveOrganizationMemberCommand
             }
             package "Queries" {
-                class GetOrganizationByIdQuery
-                class GetUserByIdQuery
-                class ListUsersByOrganizationQuery
+                class GetOrganizationQuery
+                class ListOrganizationsByProfileQuery
+                class GetOrganizationMemberQuery
+                class ListOrganizationMembersQuery
+                class GetOrganizationMembershipQuery
+                class GetInvitationQuery
+                class ListOrganizationInvitationsQuery
+                class ListInvitationsByInvitedEmailQuery
             }
-            package "ValueObjects" {
-                class OrganizationId <<ValueObject>> {
-                    -Int id
-                }
-                class UserId <<ValueObject>> {
-                    -Int id
-                }
-                class Email <<ValueObject>> {
-                    -String value
-                }
-                class FullName <<ValueObject>> {
-                    -String value
-                }
-                class OrganizationName <<ValueObject>> {
-                    -String value
-                }
-                class RestaurantCoordinates <<ValueObject>> {
-                    -Decimal latitude
-                    -Decimal longitude
-                }
-                class LocationReferences <<ValueObject>> {
-                    -List<String> values
-                }
-                enum UserType <<ValueObject>> {
-                    TENIENTE
-                    ENCARGADO
-                }
-                class Permission <<ValueObject>> {
-                    -Int id
-                    -String permissionName
-                }
+            package "Events" {
+                class OrganizationCreated <<DomainEvent>>
+                class OrganizationUpdated <<DomainEvent>>
+                class OrganizationMemberJoined <<DomainEvent>>
+                class MemberPermissionsUpdated <<DomainEvent>>
+                class InvitationSent <<DomainEvent>>
+                class InvitationAccepted <<DomainEvent>>
+                class InvitationDeclined <<DomainEvent>>
+            }
+            package "Exceptions" {
+                class OrganizationNotFoundException <<DomainException>>
+                class NotOrganizationOwnerException <<DomainException>>
+                class OrganizationMemberNotFoundException <<DomainException>>
+                class InvitationNotFoundException <<DomainException>>
+                class InvitationAlreadyRespondedException <<DomainException>>
+                class NotInvitedProfileException <<DomainException>>
+                class InsufficientPermissionException <<DomainException>>
+                class PermissionGrantTooHighException <<DomainException>>
+                class AdminPermissionNotGrantableException <<DomainException>>
+            }
+        }
+        package "Repository" {
+            interface OrganizationRepository <<DomainRepository>>
+            interface OrganizationMemberRepository <<DomainRepository>> {
+                +findAllByOrganizationId(organizationId): List<OrganizationMember>
+                +findAllByProfileId(profileId): List<OrganizationMember>
+                +findByOrganizationIdAndProfileId(organizationId, profileId): Optional<OrganizationMember>
+            }
+            interface InvitationRepository <<DomainRepository>> {
+                +findAllByOrganizationId(organizationId): List<Invitation>
+                +findAllByInvitedEmail(invitedEmail): List<Invitation>
             }
         }
         package "Services" {
             package "CommandServices" {
-                class OrganizationCommandService <<DomainService>>
-                class UserCommandService <<DomainService>> {
-                    +createUser(type: UserType, permissions: List<Permission>): User
-                    +configurePermissions(userId: UserId, permissions: List<Permission>)
-                }
+                class OrganizationCommandService <<ApplicationService>>
+                class OrganizationMemberCommandService <<ApplicationService>>
+                class InvitationCommandService <<ApplicationService>>
             }
             package "QueryServices" {
-                class OrganizationQueryService <<DomainService>>
-                class UserQueryService <<DomainService>>
+                class OrganizationQueryService <<ApplicationService>>
+                class OrganizationMemberQueryService <<ApplicationService>>
+                class InvitationQueryService <<ApplicationService>>
+                class AuthorizationQueryService <<ApplicationService>>
             }
         }
     }
 }
 
-' === RELACIONES DE DOMINIO: Restaurant ===
-Restaurant.Domain.Model.Aggregates.Organization *-- Restaurant.Domain.Model.Entities.Organization
-Restaurant.Domain.Model.Aggregates.User *-- Restaurant.Domain.Model.Entities.Identity
-Restaurant.Domain.Model.Aggregates.User o-- Restaurant.Domain.Model.ValueObjects.Permission
-Restaurant.Domain.Model.Entities.Organization ..> Restaurant.Domain.Model.ValueObjects.OrganizationId
-Restaurant.Domain.Model.Entities.Organization ..> Restaurant.Domain.Model.ValueObjects.OrganizationName
-Restaurant.Domain.Model.Entities.Organization ..> Restaurant.Domain.Model.ValueObjects.UserId
-Restaurant.Domain.Model.Entities.Organization ..> Restaurant.Domain.Model.ValueObjects.RestaurantCoordinates
-Restaurant.Domain.Model.Entities.Organization ..> Restaurant.Domain.Model.ValueObjects.LocationReferences
-Restaurant.Domain.Model.Entities.Identity ..> Restaurant.Domain.Model.ValueObjects.UserId
-Restaurant.Domain.Model.Entities.Identity ..> Restaurant.Domain.Model.ValueObjects.FullName
-Restaurant.Domain.Model.Entities.Identity ..> Restaurant.Domain.Model.ValueObjects.Email
-Restaurant.Domain.Model.Entities.Identity ..> Restaurant.Domain.Model.ValueObjects.UserType
-Restaurant.Domain.Model.Entities.Identity ..> Restaurant.Domain.Model.ValueObjects.OrganizationId
-Restaurant.Domain.Services.CommandServices.OrganizationCommandService ..> Restaurant.Domain.Model.Aggregates.Organization
-Restaurant.Domain.Services.CommandServices.UserCommandService ..> Restaurant.Domain.Model.Aggregates.User
-Restaurant.Domain.Services.QueryServices.OrganizationQueryService ..> Restaurant.Domain.Model.Aggregates.Organization
-Restaurant.Domain.Services.QueryServices.UserQueryService ..> Restaurant.Domain.Model.Aggregates.User
-Restaurant.Domain.Services.CommandServices.OrganizationCommandService ..> Restaurant.Domain.Model.Commands.CreateOrganizationCommand
-Restaurant.Domain.Services.CommandServices.UserCommandService ..> Restaurant.Domain.Model.Commands.CreateUserCommand
-Restaurant.Domain.Services.CommandServices.UserCommandService ..> Restaurant.Domain.Model.Commands.ConfigureUserPermissionsCommand
-Restaurant.Domain.Services.QueryServices.OrganizationQueryService ..> Restaurant.Domain.Model.Queries.GetOrganizationByIdQuery
-Restaurant.Domain.Services.QueryServices.UserQueryService ..> Restaurant.Domain.Model.Queries.GetUserByIdQuery
-Restaurant.Domain.Services.QueryServices.UserQueryService ..> Restaurant.Domain.Model.Queries.ListUsersByOrganizationQuery
+' === RELACIONES DE DOMINIO: Organizations ===
+Organizations.Domain.Model.Aggregates.Organization ..> Organizations.Domain.Model.ValueObjects.OrganizationAddress
+Organizations.Domain.Model.Aggregates.Organization ..> Organizations.Domain.Model.Exceptions.NotOrganizationOwnerException
+Organizations.Domain.Model.Aggregates.OrganizationMember o-- Organizations.Domain.Model.ValueObjects.OrganizationMemberPermissions
+Organizations.Domain.Model.Aggregates.Invitation ..> Organizations.Domain.Model.ValueObjects.InvitationStatus
+
+Organizations.Domain.Model.ValueObjects.OrganizationMemberPermissions ..> Organizations.Domain.Model.ValueObjects.PermissionLevel
+Organizations.Domain.Model.ValueObjects.OrganizationMemberPermissions ..> Organizations.Domain.Model.Exceptions.AdminPermissionNotGrantableException
+Organizations.Domain.Model.ValueObjects.OrganizationMemberPermissions ..> Organizations.Domain.Model.Exceptions.PermissionGrantTooHighException
+
+Organizations.Domain.Repository.OrganizationRepository ..> Organizations.Domain.Model.Aggregates.Organization
+Organizations.Domain.Repository.OrganizationMemberRepository ..> Organizations.Domain.Model.Aggregates.OrganizationMember
+Organizations.Domain.Repository.InvitationRepository ..> Organizations.Domain.Model.Aggregates.Invitation
+
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Model.Commands.CreateOrganizationCommand
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Model.Commands.UpdateOrganizationCommand
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Model.Commands.DeleteOrganizationCommand
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Repository.OrganizationRepository
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Model.Events.OrganizationCreated
+Organizations.Domain.Services.CommandServices.OrganizationCommandService ..> Organizations.Domain.Model.Events.OrganizationUpdated
+
+Organizations.Domain.Services.CommandServices.OrganizationMemberCommandService ..> Organizations.Domain.Model.Commands.UpdateMemberPermissionsCommand
+Organizations.Domain.Services.CommandServices.OrganizationMemberCommandService ..> Organizations.Domain.Model.Commands.RemoveOrganizationMemberCommand
+Organizations.Domain.Services.CommandServices.OrganizationMemberCommandService ..> Organizations.Domain.Repository.OrganizationMemberRepository
+Organizations.Domain.Services.CommandServices.OrganizationMemberCommandService ..> Organizations.Domain.Model.Events.MemberPermissionsUpdated
+
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Commands.InviteToOrganizationCommand
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Commands.AcceptInvitationCommand
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Commands.DeclineInvitationCommand
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Repository.InvitationRepository
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Events.InvitationSent
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Events.InvitationAccepted
+Organizations.Domain.Services.CommandServices.InvitationCommandService ..> Organizations.Domain.Model.Events.InvitationDeclined
+
+Organizations.Domain.Services.QueryServices.OrganizationQueryService ..> Organizations.Domain.Model.Queries.GetOrganizationQuery
+Organizations.Domain.Services.QueryServices.OrganizationQueryService ..> Organizations.Domain.Model.Queries.ListOrganizationsByProfileQuery
+Organizations.Domain.Services.QueryServices.OrganizationMemberQueryService ..> Organizations.Domain.Model.Queries.GetOrganizationMemberQuery
+Organizations.Domain.Services.QueryServices.OrganizationMemberQueryService ..> Organizations.Domain.Model.Queries.ListOrganizationMembersQuery
+Organizations.Domain.Services.QueryServices.OrganizationMemberQueryService ..> Organizations.Domain.Model.Queries.GetOrganizationMembershipQuery
+Organizations.Domain.Services.QueryServices.InvitationQueryService ..> Organizations.Domain.Model.Queries.GetInvitationQuery
+Organizations.Domain.Services.QueryServices.InvitationQueryService ..> Organizations.Domain.Model.Queries.ListOrganizationInvitationsQuery
+Organizations.Domain.Services.QueryServices.InvitationQueryService ..> Organizations.Domain.Model.Queries.ListInvitationsByInvitedEmailQuery
 
 @enduml

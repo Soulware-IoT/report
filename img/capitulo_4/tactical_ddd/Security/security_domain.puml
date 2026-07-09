@@ -1,134 +1,206 @@
 @startuml
 skinparam packageStyle rectangle
 
-title RestaurantSecurity - Domain Structure
+title Security - Domain Structure
 
-package "RestaurantSecurity" {
+package "Security" {
     package "Domain" {
         package "Model" {
             package "Aggregates" {
-                class Sensor <<AggregateRoot>> {
-                    -DeviceId id
-                    -DeviceData deviceData
-                    -ReadingValue readingValue
+                class IoTDevice <<AggregateRoot>> {
+                    -IoTDeviceId id
+                    -IoTDeviceCode code
+                    -ApiKey apiKey
+                    -OrganizationId organizationId
+                    -String name
+                    -IoTDeviceStatus status
+                    -SafetyThresholds thresholds
+                    -Instant createdAt
+                    -ProfileId createdBy
+                    -Instant updatedAt
+                    -ProfileId updatedBy
+                    +claim(organizationId, name, requesterId): void
+                    +rename(name: String, updatedBy: ProfileId): void
+                    +updateThresholds(thresholds, updatedBy): void
+                    +activate(updatedBy: ProfileId): void
+                    +deactivate(updatedBy: ProfileId): void
                 }
-                class Actuator <<AggregateRoot>> {
-                    -DeviceId id
-                    -DeviceData deviceData
-                    -ActuatorType actuatorType
-                    -ActionState state
+                class EdgeDevice <<AggregateRoot>> {
+                    -EdgeDeviceId id
+                    -EdgeDeviceCode code
+                    -ApiKey apiKey
+                    -OrganizationId organizationId
+                    -String name
+                    -EdgeDeviceStatus status
+                    -Instant createdAt
+                    -ProfileId createdBy
+                    -Instant updatedAt
+                    -ProfileId updatedBy
+                    +claim(organizationId, name, requesterId): void
+                    +rename(name: String, updatedBy: ProfileId): void
+                    +activate(updatedBy: ProfileId): void
+                    +deactivate(updatedBy: ProfileId): void
+                    +rotateApiKey(updatedBy: ProfileId): void
                 }
-                class RiskPolicy <<AggregateRoot>> {
-                    -RiskPolicyId id
-                    -List<MeasureThreshold> thresholds
-                }
-            }
-            package "Entities" {
-                class DeviceData <<Entity>> {
-                    -DeviceId id
-                    -DeviceName name
-                    -MacAddress macAddress
-                    -DeviceStatus status
-                }
-                class MeasureThreshold <<Entity>> {
-                    -MeasurementType measurementType
-                    -Threshold threshold
-                    -DeviceId targetActuatorId
-                    -ThresholdTrigger trigger
+                class Reading <<AggregateRoot>> {
+                    -ReadingId id
+                    -IoTDeviceId deviceId
+                    -int temperatureC
+                    -double gasPpm
+                    -SafetySeverity severity
+                    -Instant occurredAt
+                    -Instant recordedAt
                 }
             }
             package "ValueObjects" {
-                class DeviceId <<ValueObject>> {
-                    -Int id
-                }
-                class DeviceName <<ValueObject>> {
+                class IoTDeviceCode <<ValueObject>> {
                     -String value
                 }
-                class MacAddress <<ValueObject>> {
+                class EdgeDeviceCode <<ValueObject>> {
                     -String value
                 }
-                enum DeviceStatus <<ValueObject>> {
-                    ONLINE
-                    OFFLINE
-                }
-                class ActuatorType <<ValueObject>> {
+                class ApiKey <<ValueObject>> {
                     -String value
                 }
-                class MeasurementType <<ValueObject>> {
-                    -String value
+                enum IoTDeviceStatus <<ValueObject>> {
+                    PROVISIONED
+                    ACTIVE
+                    INACTIVE
                 }
-                class RiskPolicyId <<ValueObject>> {
-                    -Int id
+                enum EdgeDeviceStatus <<ValueObject>> {
+                    PROVISIONED
+                    ACTIVE
+                    INACTIVE
                 }
-                class Threshold <<ValueObject>> {
-                    -Decimal value
+                enum ActivationStatus <<ValueObject>> {
+                    ACTIVE
+                    INACTIVE
                 }
-                enum ThresholdTrigger <<ValueObject>> {
-                    ABOVE_THRESHOLD
-                    BELOW_THRESHOLD
+                enum SafetySeverity <<ValueObject>> {
+                    SAFE
+                    WARNING
+                    CRITICAL
                 }
-                class ReadingId <<ValueObject>> {
-                    -Int id
+                class SafetyThresholds <<ValueObject>> {
+                    -int warnTemperatureC
+                    -int critTemperatureC
+                    -double warnGasPpm
+                    -double critGasPpm
+                    +{static} defaults(): SafetyThresholds
                 }
-                class ReadingValue <<ValueObject>> {
-                    -Decimal value
-                }
-                enum ActionState <<ValueObject>> {
-                    STANDBY
-                    ACTION
-                }
+            }
+            package "Commands" {
+                class RegisterEdgeDeviceCommand
+                class ClaimEdgeDeviceCommand
+                class UpdateEdgeDeviceCommand
+                class ClaimDeviceCommand
+                class UpdateIoTDeviceCommand
+                class RecordReadingsCommand
+            }
+            package "Queries" {
+                class GetIoTDeviceQuery
+                class ListDevicesByOrganizationQuery
+                class GetDeviceRegistryQuery
+                class GetEdgeDeviceQuery
+                class GetEdgeDeviceByOrganizationQuery
+                class AuthenticateEdgeQuery
+            }
+            package "Events" {
+                class IoTDeviceProvisioned <<DomainEvent>>
+                class IoTDeviceRegistered <<DomainEvent>>
+                class IoTDeviceThresholdsUpdated <<DomainEvent>>
+                class IoTDeviceDeactivated <<DomainEvent>>
+                class EdgeDeviceProvisioned <<DomainEvent>>
+                class EdgeDeviceRegistered <<DomainEvent>>
+                class EdgeDeviceApiKeyRotated <<DomainEvent>>
+                class EdgeDeviceDeactivated <<DomainEvent>>
+                class ReadingRecorded <<DomainEvent>>
+                class CriticalReadingDetected <<DomainEvent>>
+            }
+            package "Exceptions" {
+                class IoTDeviceNotFoundException <<DomainException>>
+                class IoTDeviceAlreadyClaimedException <<DomainException>>
+                class IoTDeviceNotClaimedException <<DomainException>>
+                class EdgeDeviceNotFoundException <<DomainException>>
+                class EdgeDeviceAlreadyClaimedException <<DomainException>>
+                class EdgeDeviceNotClaimedException <<DomainException>>
+                class OrganizationAlreadyHasEdgeDeviceException <<DomainException>>
+                class InvalidEdgeApiKeyException <<DomainException>>
+                class InvalidSafetyThresholdsException <<DomainException>>
+                class ReadingNotFoundException <<DomainException>>
+            }
+        }
+        package "Repository" {
+            interface IoTDeviceRepository <<DomainRepository>> {
+                +findByCode(code): Optional<IoTDevice>
+                +findByOrganizationId(organizationId): List<IoTDevice>
+                +existsByCode(code): boolean
+                +countByOrganizationId(organizationId): long
+            }
+            interface EdgeDeviceRepository <<DomainRepository>> {
+                +findByOrganizationId(organizationId): Optional<EdgeDevice>
+                +findByApiKey(apiKey): Optional<EdgeDevice>
+                +findByCode(code): Optional<EdgeDevice>
+                +existsByOrganizationId(organizationId): boolean
+            }
+            interface ReadingRepository <<DomainRepository>> {
+                +findByDeviceId(deviceId): List<Reading>
             }
         }
         package "Services" {
-            package "Builders" {
-                class RiskPolicyBuilder <<Builder>> {
-                    +withThresholdRule(measurementType: MeasurementType, threshold: Threshold, targetActuatorId: DeviceId, trigger: ThresholdTrigger): RiskPolicyBuilder
-                    +build(): RiskPolicy
-                }
-            }
             package "CommandServices" {
-                class DeviceCommandService <<DomainService>>
-                class RiskPolicyCommandService <<DomainService>>
-                class ActuatorCommandService <<DomainService>>
+                class IoTDeviceCommandService <<ApplicationService>>
+                class EdgeDeviceCommandService <<ApplicationService>>
+                class ReadingCommandService <<ApplicationService>>
             }
             package "QueryServices" {
-                class DeviceQueryService <<DomainService>>
-                class RiskPolicyQueryService <<DomainService>>
+                class IoTDeviceQueryService <<ApplicationService>>
+                class EdgeDeviceQueryService <<ApplicationService>>
             }
         }
     }
 }
 
-' === RELACIONES DE DOMINIO: RestaurantSecurity ===
-RestaurantSecurity.Domain.Model.Aggregates.Sensor *-- RestaurantSecurity.Domain.Model.Entities.DeviceData
-RestaurantSecurity.Domain.Model.Aggregates.Actuator *-- RestaurantSecurity.Domain.Model.Entities.DeviceData
-RestaurantSecurity.Domain.Model.Aggregates.RiskPolicy *-- RestaurantSecurity.Domain.Model.Entities.MeasureThreshold
+' === RELACIONES DE DOMINIO: Security ===
+Security.Domain.Model.Aggregates.IoTDevice ..> Security.Domain.Model.ValueObjects.IoTDeviceCode
+Security.Domain.Model.Aggregates.IoTDevice ..> Security.Domain.Model.ValueObjects.ApiKey
+Security.Domain.Model.Aggregates.IoTDevice ..> Security.Domain.Model.ValueObjects.IoTDeviceStatus
+Security.Domain.Model.Aggregates.IoTDevice o-- Security.Domain.Model.ValueObjects.SafetyThresholds
+Security.Domain.Model.Aggregates.EdgeDevice ..> Security.Domain.Model.ValueObjects.EdgeDeviceCode
+Security.Domain.Model.Aggregates.EdgeDevice ..> Security.Domain.Model.ValueObjects.ApiKey
+Security.Domain.Model.Aggregates.EdgeDevice ..> Security.Domain.Model.ValueObjects.EdgeDeviceStatus
+Security.Domain.Model.Aggregates.Reading ..> Security.Domain.Model.ValueObjects.SafetySeverity
+Security.Domain.Model.Aggregates.Reading ..> Security.Domain.Model.Aggregates.IoTDevice
 
-RestaurantSecurity.Domain.Model.Aggregates.Sensor ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceId
-RestaurantSecurity.Domain.Model.Aggregates.Sensor ..> RestaurantSecurity.Domain.Model.ValueObjects.ReadingValue
-RestaurantSecurity.Domain.Model.Aggregates.Actuator ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceId
-RestaurantSecurity.Domain.Model.Aggregates.Actuator ..> RestaurantSecurity.Domain.Model.ValueObjects.ActuatorType
-RestaurantSecurity.Domain.Model.Aggregates.Actuator ..> RestaurantSecurity.Domain.Model.ValueObjects.ActionState
-RestaurantSecurity.Domain.Model.Aggregates.RiskPolicy ..> RestaurantSecurity.Domain.Model.ValueObjects.RiskPolicyId
+Security.Domain.Repository.IoTDeviceRepository ..> Security.Domain.Model.Aggregates.IoTDevice
+Security.Domain.Repository.EdgeDeviceRepository ..> Security.Domain.Model.Aggregates.EdgeDevice
+Security.Domain.Repository.ReadingRepository ..> Security.Domain.Model.Aggregates.Reading
 
-RestaurantSecurity.Domain.Model.Entities.DeviceData ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceId
-RestaurantSecurity.Domain.Model.Entities.DeviceData ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceName
-RestaurantSecurity.Domain.Model.Entities.DeviceData ..> RestaurantSecurity.Domain.Model.ValueObjects.MacAddress
-RestaurantSecurity.Domain.Model.Entities.DeviceData ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceStatus
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Model.Commands.ClaimDeviceCommand
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Model.Commands.UpdateIoTDeviceCommand
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Repository.IoTDeviceRepository
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Model.Events.IoTDeviceProvisioned
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Model.Events.IoTDeviceRegistered
+Security.Domain.Services.CommandServices.IoTDeviceCommandService ..> Security.Domain.Model.Events.IoTDeviceThresholdsUpdated
 
-RestaurantSecurity.Domain.Model.Entities.MeasureThreshold ..> RestaurantSecurity.Domain.Model.ValueObjects.MeasurementType
-RestaurantSecurity.Domain.Model.Entities.MeasureThreshold ..> RestaurantSecurity.Domain.Model.ValueObjects.Threshold
-RestaurantSecurity.Domain.Model.Entities.MeasureThreshold ..> RestaurantSecurity.Domain.Model.ValueObjects.DeviceId
-RestaurantSecurity.Domain.Model.Entities.MeasureThreshold ..> RestaurantSecurity.Domain.Model.ValueObjects.ThresholdTrigger
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Commands.RegisterEdgeDeviceCommand
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Commands.ClaimEdgeDeviceCommand
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Commands.UpdateEdgeDeviceCommand
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Repository.EdgeDeviceRepository
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Events.EdgeDeviceProvisioned
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Events.EdgeDeviceRegistered
+Security.Domain.Services.CommandServices.EdgeDeviceCommandService ..> Security.Domain.Model.Events.EdgeDeviceApiKeyRotated
 
-RestaurantSecurity.Domain.Services.Builders.RiskPolicyBuilder ..> RestaurantSecurity.Domain.Model.Aggregates.RiskPolicy
-RestaurantSecurity.Domain.Services.CommandServices.DeviceCommandService ..> RestaurantSecurity.Domain.Model.Aggregates.Sensor
-RestaurantSecurity.Domain.Services.CommandServices.DeviceCommandService ..> RestaurantSecurity.Domain.Model.Aggregates.Actuator
-RestaurantSecurity.Domain.Services.CommandServices.RiskPolicyCommandService ..> RestaurantSecurity.Domain.Model.Aggregates.RiskPolicy
-RestaurantSecurity.Domain.Services.CommandServices.RiskPolicyCommandService ..> RestaurantSecurity.Domain.Model.Aggregates.Sensor
-RestaurantSecurity.Domain.Services.CommandServices.ActuatorCommandService ..> RestaurantSecurity.Domain.Model.Aggregates.Actuator
-RestaurantSecurity.Domain.Services.QueryServices.DeviceQueryService ..> RestaurantSecurity.Domain.Model.Aggregates.Sensor
-RestaurantSecurity.Domain.Services.QueryServices.DeviceQueryService ..> RestaurantSecurity.Domain.Model.Aggregates.Actuator
-RestaurantSecurity.Domain.Services.QueryServices.RiskPolicyQueryService ..> RestaurantSecurity.Domain.Model.Aggregates.RiskPolicy
-RestaurantSecurity.Domain.Services.CommandServices.RiskPolicyCommandService ..> RestaurantSecurity.Domain.Services.CommandServices.ActuatorCommandService
+Security.Domain.Services.CommandServices.ReadingCommandService ..> Security.Domain.Model.Commands.RecordReadingsCommand
+Security.Domain.Services.CommandServices.ReadingCommandService ..> Security.Domain.Repository.ReadingRepository
+Security.Domain.Services.CommandServices.ReadingCommandService ..> Security.Domain.Model.Events.ReadingRecorded
+Security.Domain.Services.CommandServices.ReadingCommandService ..> Security.Domain.Model.Events.CriticalReadingDetected
+
+Security.Domain.Services.QueryServices.IoTDeviceQueryService ..> Security.Domain.Model.Queries.GetIoTDeviceQuery
+Security.Domain.Services.QueryServices.IoTDeviceQueryService ..> Security.Domain.Model.Queries.ListDevicesByOrganizationQuery
+Security.Domain.Services.QueryServices.IoTDeviceQueryService ..> Security.Domain.Model.Queries.GetDeviceRegistryQuery
+Security.Domain.Services.QueryServices.EdgeDeviceQueryService ..> Security.Domain.Model.Queries.GetEdgeDeviceQuery
+Security.Domain.Services.QueryServices.EdgeDeviceQueryService ..> Security.Domain.Model.Queries.GetEdgeDeviceByOrganizationQuery
+Security.Domain.Services.QueryServices.EdgeDeviceQueryService ..> Security.Domain.Model.Queries.AuthenticateEdgeQuery
+
 @enduml

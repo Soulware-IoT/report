@@ -6,6 +6,13 @@ A continuación, se detallan las URLs de los repositorios para cada producto de 
 
 + **Project Report:** [https://github.com/Soulware-IoT/report](https://github.com/Soulware-IoT/report)
 + **Landing Page:** [https://github.com/Soulware-IoT/landing](https://github.com/Soulware-IoT/landing)
++ **Web Application:** [https://github.com/Soulware-IoT/web-application](https://github.com/Soulware-IoT/web-application)
++ **Mobile Application:** [https://github.com/Soulware-IoT/mobile-app](https://github.com/Soulware-IoT/mobile-app)
++ **API Gateway:** [https://github.com/Soulware-IoT/api-gw](https://github.com/Soulware-IoT/api-gw)
++ **Backend Services:** [https://github.com/Soulware-IoT/backend](https://github.com/Soulware-IoT/backend)
++ **IoT Embedded Device:** [https://github.com/Soulware-IoT/embedded](https://github.com/Soulware-IoT/embedded)
++ **Edge Application:** [https://github.com/Soulware-IoT/edge-application](https://github.com/Soulware-IoT/edge-application)
++ **Edge Gateway:** [https://github.com/Soulware-IoT/edge-gw](https://github.com/Soulware-IoT/edge-gw)
 
 **Estrategias de Ramas (GitFlow)**
 

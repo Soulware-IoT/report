@@ -53,12 +53,7 @@
         <tr>
             <td>Sprint 1 Goal</td>
             <td>
-                <ul style="padding-left: 20px; margin: 0;">
-                    <li><b>Landing Page:</b> Nuestro enfoque está en desarrollar la landing page informativa y responsiva, excluyendo flujos que interactúan con la app (como suscripciones). Creemos que esto permitirá establecer nuestra presencia digital inicial. Esto se confirmará cuando la página sea accesible y comunique correctamente la propuesta de valor.</li>
-                    <li><b>Backend Services:</b> Nuestro enfoque está en completar el IAM (Identity and Access Management) y las funcionalidades core de procesos de control y formatos de registro (CRUD). Creemos que esto establecerá la lógica de negocio fundamental. Esto se confirmará cuando los servicios de gestión de procesos y formatos personalizados estén operativos y documentados.</li>
-                    <li><b>Web Application:</b> Nuestro enfoque está en desarrollar el módulo de IAM y las interfaces para la creación de procesos y formatos. Creemos que esto permitirá a los administradores configurar el sistema base. Esto se confirmará cuando un usuario administrativo pueda crear y gestionar la estructura de sus formatos desde la web.</li>
-                    <li><b>Mobile Application:</b> Nuestro enfoque está en el IAM y la implementación del llenado de formatos de registro mediante formularios dinámicos. Creemos que esto facilitará la captura de datos en campo. Esto se confirmará cuando los usuarios puedan autenticarse y completar formularios de registro desde el dispositivo móvil.</li>
-                </ul>
+                Nuestro enfoque está en establecer la infraestructura base de Cocina360: presencia digital mediante una landing page informativa, y el IAM junto con la gestión core (CRUD) de procesos de control y formatos de registro sobre el backend, la web y el móvil. Creemos que esto sienta la lógica de negocio fundamental sobre la cual construir el resto de la solución. Esto se confirmará cuando la landing comunique correctamente la propuesta de valor y un usuario autenticado pueda crear, gestionar y completar formularios de registro desde la web y el dispositivo móvil.
             </td>
         </tr>
         <tr>

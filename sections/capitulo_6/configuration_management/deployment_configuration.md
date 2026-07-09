@@ -1,10 +1,15 @@
-La estrategia de despliegue se divide en dos entornos diferenciados para optimizar la entrega de contenido estático y la ejecución de servicios de lógica de negocio.
+A lo largo del proyecto la estrategia de despliegue evolucionó de una combinación de proveedores (Vercel para el frontend estático y Azure para el backend durante el Sprint 1, migrando a Railway durante el Sprint 2) hacia una plataforma unificada. Para la entrega final, todos los servicios web se despliegan en **Render**, aprovechando su integración nativa con GitHub para desplegar directamente desde cada repositorio sin necesidad de infraestructura intermedia.
 
-* **Frontend (Landing Page):** Se utiliza **Vercel** para el alojamiento de la landing page. Esta plataforma permite un despliegue continuo (*Continuous Deployment*) mediante la sincronización directa con el repositorio de GitHub. Ante cualquier cambio en la rama principal, Vercel ejecuta automáticamente los procesos de construcción y despliega la aplicación a través de su infraestructura global optimizada para aplicaciones web modernas.
+* **Despliegue basado en Git (Git-based Deploys):** Cada repositorio está vinculado a un servicio de Render (Static Site para el frontend, Web Service para las APIs). Render observa la rama de despliegue configurada en cada repositorio (`main`) y, ante cada *push*, dispara automáticamente un nuevo build y despliegue de la última versión, sin requerir un pipeline de CI/CD adicional gestionado por el equipo.
 
-* **Backend:** Los servicios del lado del servidor se despliegan utilizando **Azure Container Instances (ACI)**. Este servicio permite ejecutar contenedores de Docker de forma *serverless* en la nube de Azure, eliminando la necesidad de gestionar máquinas virtuales y facilitando la escalabilidad de los servicios mediante una infraestructura bajo demanda.
+* **Servicios desplegados:**
 
-* **Flujos de CI/CD con GitHub Actions:** Se implementan flujos de trabajo automatizados mediante **GitHub Actions** para garantizar la integridad y entrega del software:
+  * **Landing Page:** [https://www.cocina360.soulware.site](https://www.cocina360.soulware.site)
+  * **Web Application:** [https://www.app.cocina360.soulware.site](https://www.app.cocina360.soulware.site)
+  * **Backend:** [https://www.api.cocina360.soulware.site](https://www.api.cocina360.soulware.site)
+  * **API Gateway:** [https://api-gw-kanv.onrender.com](https://api-gw-kanv.onrender.com)
+  * **Edge Gateway:** [https://edge-gw.onrender.com](https://edge-gw.onrender.com)
 
-  * **Integración Continua (CI):** Ante cada *push* o *pull request*, se ejecutan disparadores que realizan el *linting* del código y las pruebas unitarias con **NUnit** para validar la calidad del incremento.
-  * **Despliegue Continuo (CD):** Una vez superadas las pruebas, las *actions* se encargan de compilar los artefactos, construir las imágenes de contenedor, subirlas al registro correspondiente y actualizar automáticamente las instancias en Azure y Vercel.
+* **Aplicación Mobile:** Al ser una aplicación nativa, no se despliega en Render. Se distribuye mediante **Firebase App Distribution**, que permite entregar builds de prueba directamente a los dispositivos de los evaluadores sin pasar por las tiendas oficiales de aplicaciones.
+
+* **Dispositivo IoT (Embedded) y Edge Application:** Se ejecutan directamente sobre el hardware embebido y el gateway local respectivamente, por lo que no requieren un despliegue en la nube.

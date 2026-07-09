@@ -107,15 +107,6 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
         </tr>
         <tr>
             <td>11</td>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> suspender procesos de control interno <strong>para</strong> impedir el ingreso de nuevos registros cuando por razones de negocio se va a cesar su aplicación temporal o permanentemente</p>
-            </td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>12</td>
             <td>US-6</td>
             <td>Crear nuevo formato de registro</td>
             <td>
@@ -124,7 +115,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>13</td>
+            <td>12</td>
             <td>US-31</td>
             <td>Listar formatos de registro</td>
             <td>
@@ -133,7 +124,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>14</td>
+            <td>13</td>
             <td>US-21</td>
             <td>Actualizar formato de registros </td>
             <td>
@@ -142,16 +133,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>15</td>
-            <td>US-7</td>
-            <td>Configurar políticas de formato de registro</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> establecer reglas sobre la modificación o frecuencia de los registros asociados a mis procesos <strong>para</strong> garantizar la validez y la integridad de los datos, manteniendo la disciplina operativa y evitando inconsistencias</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>16</td>
+            <td>14</td>
             <td>US-29</td>
             <td>Cambiar estado de formato de registro</td>
             <td>
@@ -160,7 +142,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>2</td>
         </tr>
         <tr>
-            <td>17</td>
+            <td>15</td>
             <td>US-23</td>
             <td>Suspender formato de registro de procesos de control interno</td>
             <td>
@@ -169,7 +151,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>18</td>
+            <td>16</td>
             <td>US-8</td>
             <td>Realizar registros <strong>para</strong> un formato de registros</td>
             <td>
@@ -178,7 +160,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>19</td>
+            <td>17</td>
             <td>US-9</td>
             <td>Crear organización</td>
             <td>
@@ -187,7 +169,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>20</td>
+            <td>18</td>
             <td>US-24</td>
             <td>Configurar ubicación (dirección física y referencia)</td>
             <td>
@@ -196,16 +178,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>21</td>
-            <td>US-33</td>
-            <td>Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> configurar las coordenadas GPS de mi establecimiento mediante un mapa interactivo <strong>para</strong> los servicios de emergencia tengan la ubicación exacta y puedan llegar sin confusiones o demoras al buscar la calle por su nombre.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>22</td>
+            <td>20</td>
             <td>US-14</td>
             <td>Vincular dispositivos IoT</td>
             <td>
@@ -214,7 +187,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>23</td>
+            <td>21</td>
             <td>US-18</td>
             <td>Listar dispositivos IoT</td>
             <td>
@@ -223,7 +196,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>24</td>
+            <td>22</td>
             <td>US-19</td>
             <td>Cambiar identificador alias de dispositivo IoT</td>
             <td>
@@ -232,7 +205,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>25</td>
+            <td>23</td>
             <td>US-17</td>
             <td>Desvincular dispositivo IoT</td>
             <td>
@@ -241,7 +214,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>26</td>
+            <td>24</td>
             <td>US-15</td>
             <td>Monitorear datos de seguridad en tiempo real</td>
             <td>
@@ -250,7 +223,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>27</td>
+            <td>25</td>
             <td>US-27</td>
             <td>Activación automática de dispositivos IoT contra-incendios</td>
             <td>
@@ -259,7 +232,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>28</td>
+            <td>26</td>
             <td>US-28</td>
             <td>Activación manual de dispositivos IoT contra-incendios</td>
             <td>
@@ -268,16 +241,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>29</td>
-            <td>US-25</td>
-            <td>Realizar llamada de emergencia</td>
-            <td>
-                <p><strong>Como</strong> Usuario del sistema, <strong>quiero</strong> iniciar una llamada telefónica a servicios de emergencia y tener la información de mi ubicación visible al mismo tiempo <strong>para</strong> pueda comunicarme de forma efectiva y asegurar una respuesta rápida y precisa en situaciones críticas, minimizando el error humano.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>30</td>
+            <td>28</td>
             <td>US-37</td>
             <td>Registrarme con mi cuenta de Google</td>
             <td>
@@ -286,7 +250,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>31</td>
+            <td>29</td>
             <td>US-38</td>
             <td>Iniciar sesión con mi cuenta de Google</td>
             <td>
@@ -295,7 +259,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>32</td>
+            <td>30</td>
             <td>US-10</td>
             <td>Invitar empleados</td>
             <td>
@@ -304,7 +268,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>33</td>
+            <td>31</td>
             <td>US-35</td>
             <td>Primer ingreso al sistema por correo electrónico</td>
             <td>
@@ -313,7 +277,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>34</td>
+            <td>32</td>
             <td>US-36</td>
             <td>Visualizar invitaciones</td>
             <td>
@@ -322,7 +286,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>35</td>
+            <td>33</td>
             <td>US-11</td>
             <td>Modificar permisos de los usuarios</td>
             <td>

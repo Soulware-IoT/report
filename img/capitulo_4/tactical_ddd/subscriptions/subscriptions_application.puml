@@ -1,0 +1,57 @@
+@startuml
+skinparam packageStyle rectangle
+
+title Subscriptions - Application Layer Structure
+
+package "Subscriptions" {
+    package "Application.Internal" {
+        package "CommandServices" {
+            class SubscriptionCommandService <<ApplicationService>> {
+                +handle(command: CreateSubscriptionCommand): SubscriptionId
+                +handle(command: ChangeSubscriptionPlanCommand): void
+                +handle(command: DowngradeSubscriptionCommand): void
+                +handle(command: ResumeSubscriptionCommand): void
+                +downgradeToFreeByStripeCustomer(stripeCustomerId: String): void
+                +syncPlanByStripeCustomer(stripeCustomerId: String, plan: SubscriptionPlan): void
+            }
+            class OrganizationCreatedEventListener <<EventListener>> {
+                +on(event: OrganizationCreated): void
+            }
+        }
+        package "QueryServices" {
+            class SubscriptionQueryService <<ApplicationService>> {
+                +handle(query: GetSubscriptionByOrganizationQuery): SubscriptionResult
+                +handleWithBilling(query: GetSubscriptionByOrganizationQuery): SubscriptionResult
+            }
+        }
+        package "Results" {
+            class SubscriptionResult <<Result>> {
+                -SubscriptionPlan plan
+                -Instant currentPeriodEnd
+                -SubscriptionPlan pendingPlan
+                -Instant createdAt
+                -Instant updatedAt
+                +{static} from(subscription: Subscription): SubscriptionResult
+                +{static} from(subscription: Subscription, schedule: BillingGateway.BillingSchedule): SubscriptionResult
+            }
+        }
+        package "Gateways" {
+            interface BillingGateway <<Port>> {
+                +activate(organizationId, paymentMethodId, plan): BillingIds
+                +upgradePlan(stripeSubscriptionId, newPlan): void
+                +scheduleDowngrade(stripeSubscriptionId, target): void
+                +resume(stripeSubscriptionId: String): void
+                +fetchSchedule(stripeSubscriptionId: String): BillingSchedule
+                +listInvoices(stripeCustomerId: String): List<InvoiceView>
+            }
+        }
+    }
+}
+
+' === RELACIONES DE APPLICATION: Subscriptions ===
+Subscriptions.Application.Internal.CommandServices.SubscriptionCommandService ..> Subscriptions.Application.Internal.Gateways.BillingGateway
+Subscriptions.Application.Internal.CommandServices.OrganizationCreatedEventListener ..> Subscriptions.Application.Internal.CommandServices.SubscriptionCommandService
+Subscriptions.Application.Internal.QueryServices.SubscriptionQueryService ..> Subscriptions.Application.Internal.Gateways.BillingGateway
+Subscriptions.Application.Internal.QueryServices.SubscriptionQueryService ..> Subscriptions.Application.Internal.Results.SubscriptionResult
+
+@enduml
