@@ -1,53 +1,53 @@
 <div style="font-family: Arial, sans-serif; padding: 40px; width: 600px; margin: auto; text-align: center;">
     <div style="margin-bottom: 20px;">
-        <img src="./img/cover/upc_logo.png" alt="UPC Logo" style="width: 150px;">
+        <img src="./img/cover/upc_logo.png" alt="UPC Logo" style="width: 80px;">
     </div>
-    <h1 style="font-size: 20px; text-transform: uppercase; margin: 5px 0;">Universidad Peruana de Ciencias Aplicadas</h1>
-    <h2 style="font-size: 18px; margin: 5px 0;">Facultad de Ingeniería</h2>
-    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #000;">
-    <div style="text-align: left; margin-bottom: 30px;">
-        <p><strong>Curso:</strong> 1ASI0572 - Desarrollo de Soluciones IoT</p>
-        <p><strong>NRC:</strong> 6776</p>
-        <p><strong>Nombre del profesor:</strong> Marco Antonio León Baca</p>
-    </div>
-    <h2 style="font-size: 22px; margin: 40px 0;">"Informe del Trabajo Final"</h2>
-    <div style="text-align: left; margin-bottom: 30px;">
-        <p><strong>Nombre del grupo:</strong> Soulware</p>
-        <p><strong>Nombre del producto:</strong> Cocina360</p>
-        <p><strong>Integrantes:</strong></p>
-    </div>
-    <table style="width: 100%; border-collapse: collapse; margin-bottom: 50px;">
+    <p style="margin: 5px;">Universidad Peruana de Ciencias Aplicadas</p>
+    <p style="margin: 5px;">Carrera de Ingeniería de Software</p>
+    <h2 style="font-size: 18px; margin: 15px 0 0 0;">1ASI0572</h2>
+    <h2 style="font-size: 18px; margin: 10px 0 10px 0;">Desarrollo de Soluciones IoT</h2>
+    <p style="margin: 10px 0 5px 0;">NRC</p>
+    <h2 style="font-size: 18px; margin: 5px 0;">6776</h2>
+    <h2 style="font-size: 18px; margin: 10px 0 5px 0;">Informe de Trabajo Final</h2>
+    <p style="margin: 10px 0 5px 0;">Docente</p>
+    <h2 style="font-size: 18px; margin: 5px 0 40px 0;">León Baca, Marco Antonio</h2>
+    <p style="margin: 10px 0 5px 0;">Equipo</p>
+    <h2 style="font-size: 18px; margin: 0px 0 40px 0;">Soulware</h2>
+    <p style="margin: 5px;">Proyecto</p>
+    <h2 style="font-size: 18px; margin: 0px 0 30px 0;">Cocina360</h2>
+    <p style="margin: 5px;"><strong>Integrantes:</strong></p>
+    <table style="width: max-content; border-collapse: collapse; margin: 0 auto 50px auto;">
         <thead>
             <tr>
-                <th style="border: 1px solid #000; padding: 8px; text-align: center;">Código</th>
-                <th style="border: 1px solid #000; padding: 8px; text-align: center;">Apellidos y Nombres</th>
+                <th style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">Código</th>
+                <th style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Apellidos y Nombres</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202313665</td>
-                <td style="border: 1px solid #000; padding: 8px;">Chi Cruzatt, Kevin Jorge</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202313665</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Chi Cruzatt, Kevin Jorge</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202222745</td>
-                <td style="border: 1px solid #000; padding: 8px;">Guerrero Tomas, Nelson Fabrizio</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202222745</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Guerrero Tomas, Nelson Fabrizio</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">20211b994</td>
-                <td style="border: 1px solid #000; padding: 8px;">León Vivas, Fabrizio Amir</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">20211b994</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">León Vivas, Fabrizio Amir</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202220783</td>
-                <td style="border: 1px solid #000; padding: 8px;">Orozco Torres, Álvaro Joaquín</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202220783</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Orozco Torres, Álvaro Joaquín</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">20221e247</td>
-                <td style="border: 1px solid #000; padding: 8px;">Reaño Delgadillo, Henry Paolo</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">20221e247</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Reaño Delgadillo, Henry Paolo</td>
             </tr>
         </tbody>
     </table>
-    <div style="margin-top: 50px;">
-        <p>Lima - Junio 2026</p>
+    <div style="margin-top: 40px;">
+        <p style="margin: 5px;">Periodo 202610</p>
     </div>
 </div>
 
