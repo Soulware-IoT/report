@@ -304,6 +304,27 @@
               alias: deploy evidence
             - title: "6.2.2.9. Team Collaboration Insights during Sprint"
               alias: collaboration insights
+        - title: "6.2.2. Sprint 3"
+          alias: sprint 3
+          children:
+            - title: "6.2.3.1. Sprint Planning 3"
+              alias: sprint planning
+            - title: "6.2.3.2. Aspect Leaders and Collaborators"
+              alias: leaders collaborators
+            - title: "6.2.3.3. Sprint Backlog 3"
+              alias: sprint backlog
+            - title: "6.2.3.4. Development Evidence for Sprint Review"
+              alias: dev evidence
+            - title: "6.2.3.5. Testing Suite Evidence for Sprint Review"
+              alias: testing evidence
+            - title: "6.2.3.6. Execution Evidence for Sprint Review"
+              alias: execution evidence
+            - title: "6.2.3.7. Services Documentation Evidence for Sprint Review"
+              alias: docs evidence
+            - title: "6.2.3.8. Software Deployment Evidence for Sprint Review"
+              alias: deploy evidence
+            - title: "6.2.3.9. Team Collaboration Insights during Sprint"
+              alias: collaboration insights
     - title: "6.3. Validation Interviews"
       alias: validation interviews
       children:

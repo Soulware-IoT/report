@@ -524,6 +524,16 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
       - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
       - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+    - [6.2.2. Sprint 3](#622-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
@@ -5600,6 +5610,62 @@ En el Sprint 2, se dividieron las tareas según las funcionalidades del sistema 
 <img src="./img/capitulo_6/sprint_2/collaboration/network_embedded.png">
 
 <img src="./img/capitulo_6/sprint_2/collaboration/commits_embedded.png">
+
+
+<div style="page-break-after: always;"></div>
+
+### 6.2.2. Sprint 3
+
+#### 6.2.3.1. Sprint Planning 3
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.3. Sprint Backlog 3
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
 
 
 <div style="page-break-after: always;"></div>
