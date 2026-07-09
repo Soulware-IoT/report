@@ -327,6 +327,12 @@
                             </li>
                         </ul>
                     </li>
+                    <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
+                    <li><b>Conclusiones</b>
+                        <ul>
+                            <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
                 </ul>
             </td>
         </tr>
