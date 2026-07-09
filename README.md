@@ -384,6 +384,12 @@
                             </li>
                         </ul>
                     </li>
+                    <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
+                    <li><b>Conclusiones</b>
+                        <ul>
+                            <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
                 </ul>
             </td>
         </tr>
@@ -618,7 +624,13 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Asumí el liderazgo de la Web Application, guiando la implementación de las interfaces de Profiles y Organizations.<br><br>
                 <strong>León Vivas, Fabrizio Amir:</strong> Lideré la Mobile Application y el Report, coordinando el desarrollo de las pantallas de gestión y la documentación del entregable.<br><br>
                 <strong>Orozco Torres, Álvaro Joaquín:</strong> Mantuve el liderazgo de los Backend Services, orientando la construcción de los bounded contexts de Profiles, Organizations y Shared.<br><br>
-                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo las decisiones de arquitectura del sistema embebido y su integración.
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo las decisiones de arquitectura del sistema embebido y su integración.<br><br>
+                <strong>TF</strong><br><br>
+                <strong>Chi Cruzatt, Kevin Jorge:</strong> Lideré la Landing Page, cerrando la identidad visual definitiva y enlazando los CTAs hacia el despliegue final y la distribución de la app móvil.<br><br>
+                <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Lideré la Web Application, dirigiendo la implementación de Internal Control y la integración de facturación con Stripe.<br><br>
+                <strong>León Vivas, Fabrizio Amir:</strong> Lideré la Mobile Application y el Report, coordinando las funcionalidades finales del móvil y la documentación de cierre del proyecto.<br><br>
+                <strong>Orozco Torres, Álvaro Joaquín:</strong> Mantuve el liderazgo de los Backend Services, guiando la implementación de Subscriptions, Internal Control y la consolidación del despliegue en Render.<br><br>
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo la integración de punta a punta del actuador contra incendios.
             </td>
             <td style="padding: 10px; vertical-align: top; font-size: 14px; border: none;">
                 <strong>AV1</strong><br><br>
@@ -626,7 +638,9 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>TP</strong><br><br>
                 Consolidamos un liderazgo distribuido por componentes, donde cada integrante condujo un frente técnico del sistema manteniendo una visión conjunta del producto.<br><br>
                 <strong>AV2</strong><br><br>
-                Reforzamos el liderazgo compartido rotando las responsabilidades entre componentes, lo que fortaleció la autonomía técnica y la cohesión del equipo.
+                Reforzamos el liderazgo compartido rotando las responsabilidades entre componentes, lo que fortaleció la autonomía técnica y la cohesión del equipo.<br><br>
+                <strong>TF</strong><br><br>
+                Consolidamos el liderazgo distribuido alcanzado en las etapas previas, cerrando cada frente técnico de forma autónoma mientras mantuvimos una visión conjunta sobre el cierre del ciclo de negocio del producto.
             </td>
         </tr>
         <tr>
@@ -651,7 +665,13 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Establecí y ejecuté las tareas de las interfaces web de Profiles y Organizations, manteniendo el ritmo de entrega del equipo.<br><br>
                 <strong>León Vivas, Fabrizio Amir:</strong> Preparé la planificación del Sprint 2 y coordiné las pantallas móviles, fomentando un entorno colaborativo y orientado a metas.<br><br>
                 <strong>Orozco Torres, Álvaro Joaquín:</strong> Planifiqué y desarrollé los bounded contexts del backend, asegurando el cumplimiento de los objetivos de la lógica de negocio.<br><br>
-                <strong>Reaño Delgadillo, Henry Paolo:</strong> Gestioné las tareas del sistema embebido y la documentación, contribuyendo al cumplimiento inclusivo de los hitos del sprint.
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Gestioné las tareas del sistema embebido y la documentación, contribuyendo al cumplimiento inclusivo de los hitos del sprint.<br><br>
+                <strong>TF</strong><br><br>
+                <strong>Chi Cruzatt, Kevin Jorge:</strong> Planifiqué y completé la identidad visual final y los enlaces de despliegue de la landing, cumpliendo los objetivos del sprint de cierre.<br><br>
+                <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Establecí y ejecuté las tareas de Internal Control y facturación en la web, manteniendo el ritmo de entrega del equipo hasta el cierre del proyecto.<br><br>
+                <strong>León Vivas, Fabrizio Amir:</strong> Coordiné el cierre de la documentación del informe junto con las funcionalidades finales del móvil, fomentando un entorno colaborativo orientado a metas.<br><br>
+                <strong>Orozco Torres, Álvaro Joaquín:</strong> Planifiqué y desarrollé los módulos de Subscriptions e Internal Control del backend, asegurando el cumplimiento de los objetivos de cierre del ciclo de negocio.<br><br>
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Preparé la planificación del Sprint 3 y gestioné la integración del actuador contra incendios, contribuyendo al cumplimiento inclusivo de los hitos finales.
             </td>
             <td style="padding: 10px; vertical-align: top; font-size: 14px; border: none;">
                 <strong>AV1</strong><br><br>
@@ -659,7 +679,9 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>TP</strong><br><br>
                 Establecimos una planificación estructurada del Sprint 1 que nos permitió distribuir y cumplir las historias de usuario priorizadas de manera colaborativa.<br><br>
                 <strong>AV2</strong><br><br>
-                Aunque identificamos deuda técnica por la coordinación, ajustamos la planificación del Sprint 2 y cumplimos los objetivos de los bounded contexts manteniendo un entorno inclusivo.
+                Aunque identificamos deuda técnica por la coordinación, ajustamos la planificación del Sprint 2 y cumplimos los objetivos de los bounded contexts manteniendo un entorno inclusivo.<br><br>
+                <strong>TF</strong><br><br>
+                Cerramos el proyecto cumpliendo la totalidad de los objetivos planteados para el sprint final, resolviendo la deuda técnica de coordinación identificada en el Sprint 2 y manteniendo un entorno colaborativo hasta la entrega.
             </td>
         </tr>
     </tbody>
@@ -6548,19 +6570,22 @@ Se presenta el enlace al video About The Product.
 
 ## Conclusiones y recomendaciones
 
-Se establecen, para el cierre de esta etapa del proyecto, las siguientes conclusiones:
+Se establecen, para el cierre del proyecto, las siguientes conclusiones:
 
-- **Madurez del Diseño UX/UI:** Se ha consolidado una identidad visual y arquitectura de información coherente, centrada en el minimalismo industrial y la legibilidad crítica, lo que garantiza una curva de aprendizaje mínima para los operarios de cocina.
-- **Arquitectura y Backend Funcional:** La implementación del núcleo del sistema y su integración exitosa con servicios de identidad externos (Supabase) valida la arquitectura SoA RESTful propuesta, asegurando un entorno seguro y escalable.
-- **Refinamiento del Diseño Táctico DDD:** La refactorización de los bounded contexts y la incorporación del bounded context de Profiles han mejorado la separación de responsabilidades y la mantenibilidad del dominio de la solución.
-- **Definición del Ecosistema IoT:** Se ha completado con éxito la fase de diseño y especificación técnica del hardware, logrando un alineamiento total entre la capacidad de monitorización de los sensores y los requerimientos operativos del negocio.
-- **Gestión Ágil:** La ejecución de los Sprint 1 y 2 ha permitido validar la metodología de trabajo del equipo, logrando el cumplimiento de los hitos de desarrollo, documentación y despliegue dentro de los plazos establecidos.
-- **Validación con Usuarios:** Las entrevistas de validación y las evaluaciones heurísticas han confirmado que el producto responde a las necesidades de los usuarios objetivo, retroalimentando las siguientes iteraciones del diseño y la implementación.
+- **Madurez del Diseño UX/UI:** Se consolidó una identidad visual y arquitectura de información coherente en la landing page, la web application y la aplicación mobile, centrada en el minimalismo industrial y la legibilidad crítica, lo que garantiza una curva de aprendizaje mínima para los operarios de cocina.
+- **Cierre del Ciclo de Negocio:** La incorporación de Subscriptions (planes, facturación e invoices integrados con Stripe) permite que una organización pueda contratar, pagar y administrar su suscripción de principio a fin, cerrando el modelo de negocio de Cocina360 como producto autocontenido.
+- **Cierre del Lazo de Control Físico:** La integración de punta a punta del actuador (servo) contra incendios —desde el dispositivo embebido, pasando por el edge gateway y el broker MQTT, hasta el backend— valida que una lectura crítica puede derivar en una respuesta física automática, cumpliendo la promesa central de valor del producto.
+- **Monitoreo en Tiempo Real:** La distribución de presencia y lecturas de dispositivos mediante Server-Sent Events permitió llevar el estado de los sensores IoT a la web y al móvil sin latencia perceptible, habilitando una supervisión operativa continua.
+- **Refinamiento del Diseño Táctico DDD:** La consolidación de los bounded contexts de Internal Control, Organizations, Profiles, Security y Subscriptions mejoró la separación de responsabilidades y la mantenibilidad del dominio de la solución a lo largo de los tres sprints.
+- **Consolidación de Infraestructura:** El despliegue evolucionó de una combinación de proveedores (Vercel, Azure, Railway) hacia una plataforma unificada en Render, simplificando la operación y el monitoreo de los ocho servicios de la solución.
+- **Gestión Ágil:** La ejecución de los tres sprints permitió validar la metodología de trabajo del equipo, resolviendo en el Sprint 3 la deuda técnica de coordinación identificada en el Sprint 2 y logrando el cumplimiento de los hitos de desarrollo, documentación y despliegue dentro de los plazos establecidos.
+- **Validación con Usuarios:** Las entrevistas de validación diseñadas para los segmentos de administrador y personal operativo confirmaron que los flujos críticos (monitoreo, alertas, control interno) responden a las necesidades de los usuarios objetivo; la evaluación heurística formal se encuentra en curso como parte del cierre del proyecto.
 
 **Recomendaciones:**
 
-- **Fase de Construcción Física:** Se recomienda iniciar el ensamblaje del prototipo físico del dispositivo IoT basado en los esquemáticos desarrollados para validar la telemetría en condiciones reales de calor y humo.
-- **Validación de Usabilidad:** Es aconsejable realizar pruebas de usuario con los mockups de alta fidelidad para ajustar la densidad de información en las aplicaciones móviles antes de la codificación del frontend.
+- **Escalar la Infraestructura de Producción:** Los servicios desplegados en Render operan actualmente en el plan gratuito, el cual suspende la instancia por inactividad y puede introducir retrasos de hasta 50 segundos en la primera solicitud. Se recomienda migrar a un plan pago antes de una operación real con clientes.
+- **Publicación en Tiendas Oficiales:** La aplicación mobile se distribuye actualmente mediante Firebase App Distribution para fines de evaluación. Se recomienda completar el proceso de publicación en Google Play y App Store para alcanzar a los usuarios finales.
+- **Validación de Campo del Actuador:** Con el actuador ya integrado de punta a punta, se recomienda validarlo en condiciones reales de calor y humo (más allá del entorno controlado de pruebas) antes de un despliegue en cocinas operativas.
 - **Estandarización de Datos:** Se sugiere profundizar en la normalización de los logs de sensores para optimizar el almacenamiento y facilitar el análisis predictivo en futuras iteraciones de la solución.
 
 
@@ -6601,6 +6626,7 @@ Se establecen, para el cierre de esta etapa del proyecto, las siguientes conclus
 
 - Vídeo de entrevistas de elicitación: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313655_upc_edu_pe/IQCTMO0D1VM1QJlXCHcKwdh5AcAzen-_Iw-8yW3_gXRqAjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dD5eSJ">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202313655_upc_edu_pe/IQCTMO0D1VM1QJlXCHcKwdh5AcAzen-_Iw-8yW3_gXRqAjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dD5eSJ</a>
 - Video About The Product: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202222745_upc_edu_pe/IQBFiR8TXtsjRrn-Kkv93JhlAR2bEit0BQMSBzZjrc2ECnc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4FMqHN">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202222745_upc_edu_pe/IQBFiR8TXtsjRrn-Kkv93JhlAR2bEit0BQMSBzZjrc2ECnc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4FMqHN</a>
+- Video About The Team: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e247_upc_edu_pe/IQB-ft_SvVsSQpQwir7IS-OWAUh5rZ-Pi7I0UBOPE26_Bu0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0q6kpe">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u20221e247_upc_edu_pe/IQB-ft_SvVsSQpQwir7IS-OWAUh5rZ-Pi7I0UBOPE26_Bu0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0q6kpe</a>
 
 
 <div style="page-break-after: always;"></div>
