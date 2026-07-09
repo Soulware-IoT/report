@@ -90,9 +90,9 @@ En esta sección se especifican los productos de software y herramientas utiliza
         </tr>
         <tr>
             <td>Software Deployment</td>
-            <td>Microsoft Azure</td>
-            <td>Plataforma Cloud para el despliegue de servicios y bases de datos.</td>
-            <td><a href="https://azure.microsoft.com" target="_blank">azure.microsoft.com</a></td>
+            <td>Render</td>
+            <td>Plataforma Cloud para el despliegue de la landing page, la web application, el backend, el API Gateway y el Edge Gateway mediante despliegue continuo basado en Git.</td>
+            <td><a href="https://render.com" target="_blank">render.com</a></td>
         </tr>
         <tr>
             <td>Software Deployment</td>
@@ -102,9 +102,9 @@ En esta sección se especifican los productos de software y herramientas utiliza
         </tr>
         <tr>
             <td>Software Deployment</td>
-            <td>Vercel</td>
-            <td>Plataforma para el despliegue y hosting de la Landing Page y componentes Frontend.</td>
-            <td><a href="https://vercel.com" target="_blank">vercel.com</a></td>
+            <td>Firebase App Distribution</td>
+            <td>Distribución de builds de la aplicación mobile a los evaluadores sin pasar por las tiendas oficiales.</td>
+            <td><a href="https://firebase.google.com/products/app-distribution" target="_blank">firebase.google.com/products/app-distribution</a></td>
         </tr>
         <tr>
             <td>Software Documentation</td>

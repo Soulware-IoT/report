@@ -81,7 +81,7 @@ Feature: Creación de organización por parte del dueño de restaurante
 
 ---
 
-**Procesos de Control Interno (US-5, US-30, US-22, US-20)**
+**Procesos de Control Interno (US-5, US-30, US-22)**
 
 ```gherkin
 Feature: Gestión de procesos de control interno
@@ -116,19 +116,6 @@ Feature: Gestión de procesos de control interno
     And confirma el cambio
     Then el proceso se actualiza con el nuevo nombre en el listado
     And se muestra el mensaje "Proceso renombrado correctamente"
-
-  Scenario: Suspensión de un proceso activo
-    Given existe el proceso "Control térmico cocina fría" con estado "Activo"
-    When el usuario selecciona la opción "Suspender" sobre dicho proceso
-    And confirma la acción en el modal de verificación
-    Then el proceso cambia su estado a "Suspendido"
-    And se muestra el mensaje "El proceso ha sido suspendido"
-
-  Scenario: Reactivación de un proceso suspendido
-    Given existe el proceso "Control térmico cocina fría" con estado "Suspendido"
-    When el usuario selecciona la opción "Reactivar" sobre dicho proceso
-    Then el proceso cambia su estado a "Activo"
-    And se muestra el mensaje "El proceso ha sido reactivado"
 ```
 
 ---
@@ -320,12 +307,6 @@ Los siguientes acceptance tests fueron validados contra los criterios de aceptac
             <td>Renombrar procesos de control interno</td>
             <td>El usuario puede cambiar el nombre de un proceso y el cambio se refleja inmediatamente en el listado</td>
             <td>Pass</td>
-        </tr>
-        <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>El usuario puede suspender un proceso activo; el estado cambia a "Suspendido" con confirmación visual</td>
-            <td>In-Process</td>
         </tr>
         <tr>
             <td>US-45</td>

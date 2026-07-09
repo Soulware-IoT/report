@@ -1,0 +1,79 @@
+@startuml
+skinparam packageStyle rectangle
+
+title Subscriptions - Infrastructure Layer Structure
+
+package "Subscriptions" {
+    package "Infrastructure.Persistence" {
+        package "JPA" {
+            package "Entities" {
+                class SubscriptionJpaEntity <<JpaEntity>> {
+                    -UUID id
+                    -UUID organizationId
+                    -UUID ownedBy
+                    -SubscriptionPlan plan
+                    -Instant createdAt
+                    -Instant updatedAt
+                    -String stripeCustomerId
+                    -String stripeSubscriptionId
+                }
+            }
+            package "Repositories" {
+                class SubscriptionJpaRepository <<JpaRepository>> {
+                    +findByOrganizationId(organizationId: UUID): Optional<SubscriptionJpaEntity>
+                    +findByStripeCustomerId(stripeCustomerId: String): Optional<SubscriptionJpaEntity>
+                }
+                class SubscriptionPlanConverter <<AttributeConverter>>
+            }
+            package "Adapters" {
+                class SubscriptionRepositoryAdapter <<RepositoryAdapter>> {
+                    +save(subscription: Subscription): Subscription
+                    +findByOrganizationId(organizationId): Optional<Subscription>
+                    +findByStripeCustomerId(stripeCustomerId): Optional<Subscription>
+                }
+            }
+        }
+    }
+    package "Infrastructure.External.Stripe" {
+        package "Billing" {
+            class StripeBillingGateway <<GatewayAdapter>> {
+                +activate(organizationId, paymentMethodId, plan): BillingIds
+                +upgradePlan(stripeSubscriptionId, newPlan): void
+                +scheduleDowngrade(stripeSubscriptionId, target): void
+                +resume(stripeSubscriptionId: String): void
+                +fetchSchedule(stripeSubscriptionId: String): BillingSchedule
+                +listInvoices(stripeCustomerId: String): List<InvoiceView>
+            }
+            class StripeBillingConfig <<Config>>
+            class StripePriceResolver <<Resolver>> {
+                +priceIdFor(plan: SubscriptionPlan): String
+            }
+        }
+        package "Webhook" {
+            class StripeWebhookService <<DomainService>> {
+                +process(payload: String, signature: String): void
+            }
+            class ProcessedStripeEventJpaEntity <<JpaEntity>> {
+                -String eventId
+                -Instant processedAt
+            }
+            class ProcessedStripeEventJpaRepository <<JpaRepository>> {
+                +existsById(eventId: String): boolean
+            }
+        }
+    }
+}
+
+' === RELACIONES DE INFRASTRUCTURE: Subscriptions ===
+Subscriptions.Infrastructure.Persistence.JPA.Repositories.SubscriptionJpaRepository ..> Subscriptions.Infrastructure.Persistence.JPA.Entities.SubscriptionJpaEntity
+Subscriptions.Infrastructure.Persistence.JPA.Repositories.SubscriptionJpaRepository ..> Subscriptions.Infrastructure.Persistence.JPA.Repositories.SubscriptionPlanConverter
+Subscriptions.Infrastructure.Persistence.JPA.Adapters.SubscriptionRepositoryAdapter ..> Subscriptions.Infrastructure.Persistence.JPA.Repositories.SubscriptionJpaRepository
+Subscriptions.Infrastructure.Persistence.JPA.Adapters.SubscriptionRepositoryAdapter ..> Subscriptions.Infrastructure.Persistence.JPA.Entities.SubscriptionJpaEntity
+
+Subscriptions.Infrastructure.External.Stripe.Billing.StripeBillingGateway ..> Subscriptions.Infrastructure.External.Stripe.Billing.StripeBillingConfig
+Subscriptions.Infrastructure.External.Stripe.Billing.StripeBillingGateway ..> Subscriptions.Infrastructure.External.Stripe.Billing.StripePriceResolver
+
+Subscriptions.Infrastructure.External.Stripe.Webhook.StripeWebhookService ..> Subscriptions.Infrastructure.External.Stripe.Webhook.ProcessedStripeEventJpaEntity
+Subscriptions.Infrastructure.External.Stripe.Webhook.StripeWebhookService ..> Subscriptions.Infrastructure.External.Stripe.Webhook.ProcessedStripeEventJpaRepository
+
+@enduml

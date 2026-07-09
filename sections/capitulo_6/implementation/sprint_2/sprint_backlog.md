@@ -37,16 +37,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Done</td>
         </tr>
         <tr>
-            <td rowspan="2">US-33</td>
-            <td rowspan="2">Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>T03</td>
-            <td>Integración de mapa interactivo</td>
-            <td>Integrar Google Maps para la selección de coordenadas GPS del establecimiento</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
-            <td>Done</td>
-        </tr>
-        <tr>
             <td>T04</td>
             <td>Persistencia de coordenadas GPS</td>
             <td>Desarrollar la lógica para guardar y validar las coordenadas exactas de la organización</td>
@@ -178,24 +168,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para modificar la estructura de un formato manteniendo versiones</td>
             <td>6</td>
             <td>Fabrizio Amir</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-7</td>
-            <td rowspan="2">Configurar políticas de formato de registro</td>
-            <td>T19</td>
-            <td>Diseño de configuración de políticas</td>
-            <td>Diseñar la interfaz para establecer reglas de modificación y frecuencia de registros</td>
-            <td>4</td>
-            <td>Chi Cruzatt</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td>T20</td>
-            <td>Implementación de políticas de formato</td>
-            <td>Desarrollar la lógica de validación de reglas sobre los registros de un formato</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
             <td>Done</td>
         </tr>
         <tr>
@@ -360,16 +332,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para activar manualmente los dispositivos contra-incendios</td>
             <td>7</td>
             <td>Nelson Fabrizio</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-25</td>
-            <td rowspan="2">Realizar llamada de emergencia</td>
-            <td>T39</td>
-            <td>Diseño de la pantalla de emergencia</td>
-            <td>Diseñar la pantalla que inicia la llamada y muestra la información de ubicación</td>
-            <td>3</td>
-            <td>Guerrero Tomas</td>
             <td>In-Process</td>
         </tr>
         <tr>

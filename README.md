@@ -1,53 +1,53 @@
 <div style="font-family: Arial, sans-serif; padding: 40px; width: 600px; margin: auto; text-align: center;">
     <div style="margin-bottom: 20px;">
-        <img src="./img/cover/upc_logo.png" alt="UPC Logo" style="width: 150px;">
+        <img src="./img/cover/upc_logo.png" alt="UPC Logo" style="width: 80px;">
     </div>
-    <h1 style="font-size: 20px; text-transform: uppercase; margin: 5px 0;">Universidad Peruana de Ciencias Aplicadas</h1>
-    <h2 style="font-size: 18px; margin: 5px 0;">Facultad de Ingeniería</h2>
-    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #000;">
-    <div style="text-align: left; margin-bottom: 30px;">
-        <p><strong>Curso:</strong> 1ASI0572 - Desarrollo de Soluciones IoT</p>
-        <p><strong>NRC:</strong> 6776</p>
-        <p><strong>Nombre del profesor:</strong> Marco Antonio León Baca</p>
-    </div>
-    <h2 style="font-size: 22px; margin: 40px 0;">"Informe del Trabajo Final"</h2>
-    <div style="text-align: left; margin-bottom: 30px;">
-        <p><strong>Nombre del grupo:</strong> Soulware</p>
-        <p><strong>Nombre del producto:</strong> Cocina360</p>
-        <p><strong>Integrantes:</strong></p>
-    </div>
-    <table style="width: 100%; border-collapse: collapse; margin-bottom: 50px;">
+    <p style="margin: 5px;">Universidad Peruana de Ciencias Aplicadas</p>
+    <p style="margin: 5px;">Carrera de Ingeniería de Software</p>
+    <h2 style="font-size: 18px; margin: 15px 0 0 0;">1ASI0572</h2>
+    <h2 style="font-size: 18px; margin: 10px 0 10px 0;">Desarrollo de Soluciones IoT</h2>
+    <p style="margin: 10px 0 5px 0;">NRC</p>
+    <h2 style="font-size: 18px; margin: 5px 0;">6776</h2>
+    <h2 style="font-size: 18px; margin: 10px 0 5px 0;">Informe de Trabajo Final</h2>
+    <p style="margin: 10px 0 5px 0;">Docente</p>
+    <h2 style="font-size: 18px; margin: 5px 0 40px 0;">León Baca, Marco Antonio</h2>
+    <p style="margin: 10px 0 5px 0;">Equipo</p>
+    <h2 style="font-size: 18px; margin: 0px 0 40px 0;">Soulware</h2>
+    <p style="margin: 5px;">Proyecto</p>
+    <h2 style="font-size: 18px; margin: 0px 0 30px 0;">Cocina360</h2>
+    <p style="margin: 5px;"><strong>Integrantes:</strong></p>
+    <table style="width: max-content; border-collapse: collapse; margin: 0 auto 50px auto;">
         <thead>
             <tr>
-                <th style="border: 1px solid #000; padding: 8px; text-align: center;">Código</th>
-                <th style="border: 1px solid #000; padding: 8px; text-align: center;">Apellidos y Nombres</th>
+                <th style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">Código</th>
+                <th style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Apellidos y Nombres</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202313665</td>
-                <td style="border: 1px solid #000; padding: 8px;">Chi Cruzatt, Kevin Jorge</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202313665</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Chi Cruzatt, Kevin Jorge</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202222745</td>
-                <td style="border: 1px solid #000; padding: 8px;">Guerrero Tomas, Nelson Fabrizio</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202222745</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Guerrero Tomas, Nelson Fabrizio</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">20211b994</td>
-                <td style="border: 1px solid #000; padding: 8px;">León Vivas, Fabrizio Amir</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">20211b994</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">León Vivas, Fabrizio Amir</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">202220783</td>
-                <td style="border: 1px solid #000; padding: 8px;">Orozco Torres, Álvaro Joaquín</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">202220783</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Orozco Torres, Álvaro Joaquín</td>
             </tr>
             <tr>
-                <td style="border: 1px solid #000; padding: 8px;">20221e247</td>
-                <td style="border: 1px solid #000; padding: 8px;">Reaño Delgadillo, Henry Paolo</td>
+                <td style="border: 0px; text-align: left; padding: 5px 15px 5px 0;">20221e247</td>
+                <td style="border: 0px; text-align: left; padding: 5px 0 5px 15px;">Reaño Delgadillo, Henry Paolo</td>
             </tr>
         </tbody>
     </table>
-    <div style="margin-top: 50px;">
-        <p>Lima - Junio 2026</p>
+    <div style="margin-top: 40px;">
+        <p style="margin: 5px;">Periodo 202610</p>
     </div>
 </div>
 
@@ -351,6 +351,76 @@
                 </ul>
             </td>
         </tr>
+        <tr>
+            <td>4.0</td>
+            <td>09/07/2026</td>
+            <td>Orozco Torres, Álvaro Joaquín</td>
+            <td>
+                <ul>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b>
+                        <ul>
+                            <li>6.1. Software Configuration Management
+                                <ul>
+                                    <li>6.1.2. Source Code Management <i>(actualización con los repositorios de api-gw, backend, web-application, mobile-app, embedded, edge-application y edge-gw)</i></li>
+                                    <li>6.1.4. Software Deployment Configuration <i>(corrección de la estrategia de despliegue: consolidación en Render)</i></li>
+                                </ul>
+                            </li>
+                            <li>6.2. Landing Page, Services &amp; Applications Implementation
+                                <ul>
+                                    <li>6.2.3. Sprint 3
+                                        <ul>
+                                            <li>6.2.3.1. Sprint Planning 3</li>
+                                            <li>6.2.3.2. Aspect Leaders and Collaborators</li>
+                                            <li>6.2.3.3. Sprint Backlog 3</li>
+                                            <li>6.2.3.4. Development Evidence for Sprint Review</li>
+                                            <li>6.2.3.5. Testing Suite Evidence for Sprint Review</li>
+                                            <li>6.2.3.6. Execution Evidence for Sprint Review</li>
+                                            <li>6.2.3.7. Services Documentation Evidence for Sprint Review</li>
+                                            <li>6.2.3.8. Software Deployment Evidence for Sprint Review</li>
+                                            <li>6.2.3.9. Team Collaboration Insights during Sprint</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo IV: Solution Software Design</b>
+                        <ul>
+                            <li>4.2. Tactical-Level Domain-Driven Design
+                                <ul>
+                                    <li>4.2.1. Bounded Context: Organizations <i>(renombrado desde Restaurant; corrección de los diagramas de clases de dominio, hasta entonces desactualizados respecto al código real)</i></li>
+                                    <li>4.2.2. Bounded Context: Security <i>(corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.3. Bounded Context: Internal Control <i>(corrección de título; corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.5. Bounded Context: Subscriptions <i>(adición del bounded context completo: Domain, Interface, Application e Infrastructure Layers, Domain Class Diagram y Database Design Diagram)</i></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b> <i>(continuación)</i>
+                        <ul>
+                            <li>6.3. Validation Interviews
+                                <ul>
+                                    <li>6.3.2. Registro de Entrevistas</li>
+                                    <li>6.3.3. Evaluaciones según heurísticas</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
+                    <li><b>Conclusiones</b>
+                        <ul>
+                            <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
+                    <li><b>Anexos</b>
+                        <ul>
+                            <li>Videos de Exposiciones <i>(adición del video de exposición TF)</i></li>
+                            <li>Otros videos <i>(adición del video About The Team)</i></li>
+                        </ul>
+                    </li>
+                </ul>
+            </td>
+        </tr>
     </tbody>
 </table>
 
@@ -441,7 +511,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
       - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
   - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
-    - [4.2.1. Bounded Context: Restaurant](#421-bounded-context-restaurant)
+    - [4.2.1. Bounded Context: Organizations](#421-bounded-context-organizations)
       - [4.2.1.1. Domain Layer](#4211-domain-layer)
       - [4.2.1.2. Interface Layer](#4212-interface-layer)
       - [4.2.1.3. Application Layer](#4213-application-layer)
@@ -459,7 +529,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
         - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
-    - [4.2.3. Bounded Context: Intern Control](#423-bounded-context-intern-control)
+    - [4.2.3. Bounded Context: Internal Control](#423-bounded-context-internal-control)
       - [4.2.3.1. Domain Layer](#4231-domain-layer)
       - [4.2.3.2. Interface Layer](#4232-interface-layer)
       - [4.2.3.3. Application Layer](#4233-application-layer)
@@ -477,6 +547,14 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
         - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
+    - [4.2.5. Bounded Context: Subscriptions](#425-bounded-context-subscriptions)
+      - [4.2.5.1. Domain Layer](#4251-domain-layer)
+      - [4.2.5.2. Interface Layer](#4252-interface-layer)
+      - [4.2.5.3. Application Layer](#4253-application-layer)
+      - [4.2.5.4. Infrastructure Layer](#4254-infrastructure-layer)
+      - [4.2.5.5. Bounded Context Software Architecture Code Level Diagrams](#4255-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.5.5.1. Bounded Context Domain Layer Class Diagrams](#42551-bounded-context-domain-layer-class-diagrams)
+        - [4.2.5.5.2. Bounded Context Database Design Diagram](#42552-bounded-context-database-design-diagram)
 - [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-ui-ux-design)
   - [5.1. Style Guidelines](#51-style-guidelines)
     - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
@@ -524,6 +602,16 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
       - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
       - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
@@ -572,7 +660,13 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Asumí el liderazgo de la Web Application, guiando la implementación de las interfaces de Profiles y Organizations.<br><br>
                 <strong>León Vivas, Fabrizio Amir:</strong> Lideré la Mobile Application y el Report, coordinando el desarrollo de las pantallas de gestión y la documentación del entregable.<br><br>
                 <strong>Orozco Torres, Álvaro Joaquín:</strong> Mantuve el liderazgo de los Backend Services, orientando la construcción de los bounded contexts de Profiles, Organizations y Shared.<br><br>
-                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo las decisiones de arquitectura del sistema embebido y su integración.
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo las decisiones de arquitectura del sistema embebido y su integración.<br><br>
+                <strong>TF</strong><br><br>
+                <strong>Chi Cruzatt, Kevin Jorge:</strong> Lideré la Landing Page, cerrando la identidad visual definitiva y enlazando los CTAs hacia el despliegue final y la distribución de la app móvil.<br><br>
+                <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Lideré la Web Application, dirigiendo la implementación de Internal Control y la integración de facturación con Stripe.<br><br>
+                <strong>León Vivas, Fabrizio Amir:</strong> Lideré la Mobile Application y el Report, coordinando las funcionalidades finales del móvil y la documentación de cierre del proyecto.<br><br>
+                <strong>Orozco Torres, Álvaro Joaquín:</strong> Mantuve el liderazgo de los Backend Services, guiando la implementación de Subscriptions, Internal Control y la consolidación del despliegue en Render.<br><br>
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Lideré el IoT Device Design, dirigiendo la integración de punta a punta del actuador contra incendios.
             </td>
             <td style="padding: 10px; vertical-align: top; font-size: 14px; border: none;">
                 <strong>AV1</strong><br><br>
@@ -580,7 +674,9 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>TP</strong><br><br>
                 Consolidamos un liderazgo distribuido por componentes, donde cada integrante condujo un frente técnico del sistema manteniendo una visión conjunta del producto.<br><br>
                 <strong>AV2</strong><br><br>
-                Reforzamos el liderazgo compartido rotando las responsabilidades entre componentes, lo que fortaleció la autonomía técnica y la cohesión del equipo.
+                Reforzamos el liderazgo compartido rotando las responsabilidades entre componentes, lo que fortaleció la autonomía técnica y la cohesión del equipo.<br><br>
+                <strong>TF</strong><br><br>
+                Consolidamos el liderazgo distribuido alcanzado en las etapas previas, cerrando cada frente técnico de forma autónoma mientras mantuvimos una visión conjunta sobre el cierre del ciclo de negocio del producto.
             </td>
         </tr>
         <tr>
@@ -605,7 +701,13 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Establecí y ejecuté las tareas de las interfaces web de Profiles y Organizations, manteniendo el ritmo de entrega del equipo.<br><br>
                 <strong>León Vivas, Fabrizio Amir:</strong> Preparé la planificación del Sprint 2 y coordiné las pantallas móviles, fomentando un entorno colaborativo y orientado a metas.<br><br>
                 <strong>Orozco Torres, Álvaro Joaquín:</strong> Planifiqué y desarrollé los bounded contexts del backend, asegurando el cumplimiento de los objetivos de la lógica de negocio.<br><br>
-                <strong>Reaño Delgadillo, Henry Paolo:</strong> Gestioné las tareas del sistema embebido y la documentación, contribuyendo al cumplimiento inclusivo de los hitos del sprint.
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Gestioné las tareas del sistema embebido y la documentación, contribuyendo al cumplimiento inclusivo de los hitos del sprint.<br><br>
+                <strong>TF</strong><br><br>
+                <strong>Chi Cruzatt, Kevin Jorge:</strong> Planifiqué y completé la identidad visual final y los enlaces de despliegue de la landing, cumpliendo los objetivos del sprint de cierre.<br><br>
+                <strong>Guerrero Tomas, Nelson Fabrizio:</strong> Establecí y ejecuté las tareas de Internal Control y facturación en la web, manteniendo el ritmo de entrega del equipo hasta el cierre del proyecto.<br><br>
+                <strong>León Vivas, Fabrizio Amir:</strong> Coordiné el cierre de la documentación del informe junto con las funcionalidades finales del móvil, fomentando un entorno colaborativo orientado a metas.<br><br>
+                <strong>Orozco Torres, Álvaro Joaquín:</strong> Planifiqué y desarrollé los módulos de Subscriptions e Internal Control del backend, asegurando el cumplimiento de los objetivos de cierre del ciclo de negocio.<br><br>
+                <strong>Reaño Delgadillo, Henry Paolo:</strong> Preparé la planificación del Sprint 3 y gestioné la integración del actuador contra incendios, contribuyendo al cumplimiento inclusivo de los hitos finales.
             </td>
             <td style="padding: 10px; vertical-align: top; font-size: 14px; border: none;">
                 <strong>AV1</strong><br><br>
@@ -613,7 +715,9 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
                 <strong>TP</strong><br><br>
                 Establecimos una planificación estructurada del Sprint 1 que nos permitió distribuir y cumplir las historias de usuario priorizadas de manera colaborativa.<br><br>
                 <strong>AV2</strong><br><br>
-                Aunque identificamos deuda técnica por la coordinación, ajustamos la planificación del Sprint 2 y cumplimos los objetivos de los bounded contexts manteniendo un entorno inclusivo.
+                Aunque identificamos deuda técnica por la coordinación, ajustamos la planificación del Sprint 2 y cumplimos los objetivos de los bounded contexts manteniendo un entorno inclusivo.<br><br>
+                <strong>TF</strong><br><br>
+                Cerramos el proyecto cumpliendo la totalidad de los objetivos planteados para el sprint final, resolviendo la deuda técnica de coordinación identificada en el Sprint 2 y manteniendo un entorno colaborativo hasta la entrega.
             </td>
         </tr>
     </tbody>
@@ -1651,42 +1755,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
             <td>EP-1</td>
         </tr>
         <tr>
-            <td>US-7</td>
-            <td>Configurar políticas de formato de registro</td>
-            <td>Como Dueño de restaurante, quiero establecer reglas sobre la modificación o frecuencia de los registros asociados a mis procesos para garantizar la validez y la integridad de los datos, manteniendo la disciplina operativa y evitando inconsistencias</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Acceder a configuración de políticas de formato de registro<br>
-                    <strong>Given</strong> el dueño del restaurante se encuentra visualizando un formato de registro<br>
-                    <strong>When</strong> selecciona editar las políticas del formato de registro<br>
-                    <strong>Then</strong> se debe visualizar las configuraciones de las políticas asociadas al formato de registro como un formulario editable
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Intención de modificar políticas de formato de registro<br>
-                    <strong>Given</strong> el dueño se encuentra visualizando las políticas asociadas a un formato de registro<br>
-                    <strong>When</strong> cambia las configuraciones de las políticas asociadas<br>
-                    <strong>Then</strong> se debe activar la opción de confirmar cambios a las políticas del formato de registros
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Modificar políticas de formato de registro (éxito)<br>
-                    <strong>Given</strong> el dueño se encuentra visualizando las políticas asociadas a un formato de registro<br>&nbsp;&nbsp;And ha cambiado las configuraciones de las políticas asociadas<br>
-                    <strong>When</strong> confirma los cambios<br>
-                    <strong>Then</strong> se deben cambiar las políticas asociadas a las nuevas configuraciones ingresadas<br>&nbsp;&nbsp;And se debe confirmar al usuario los cambios con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Modificar políticas de formato de registro (fallo)<br>
-                    <strong>Given</strong> el dueño ha confirmado los cambios a las políticas de un formato de registros<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> no se modifican las políticas asociadas al formato de registro<br>&nbsp;&nbsp;And se informa al usuario la razón del fallo con un mensaje
-                    </li>
-                    <li>Las opciones de políticas deberían incluir la frecuencia de creación de nuevos registros: diario, semanal, mensual. Estos se corresponden con el bloque según semanas (se valida de lunes a lunes y de 1ro de un mes al último día de dicho mes).</li>
-                    <li>Las opciones de políticas deberían incluir la cantidad máxima de registros que se pueden añadir en un periodo de tiempo (número personalizable)</li>
-                </ul>
-            </td>
-            <td>EP-1</td>
-        </tr>
-        <tr>
             <td>US-8</td>
             <td>Realizar registros para un formato de registros</td>
             <td>Como Cocinero asignado como 'RESPONSABLE' a un formato de registros, quiero llenar los formatos de registro de los procesos de control interno de forma sencilla y eficiente para documentar el cumplimiento de los procesos de control, eliminando la incertidumbre de la 'confianza verbal'</td>
@@ -1785,34 +1853,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
                     <strong>Given</strong> el dueño se encuentra creando su organización<br>
                     <strong>When</strong> ingrese un nombre de organización inválido (vacío)<br>
                     <strong>Then</strong> se debe bloquear la opción de confirmar la creación de la organización con las opciones ingresadas<br>&nbsp;&nbsp;And se debe informar al usuario la razón por la que la opción ingresada es inválida
-                    </li>
-                </ul>
-            </td>
-            <td>EP-1</td>
-        </tr>
-        <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>Como Dueño de restaurante, quiero suspender procesos de control interno para impedir el ingreso de nuevos registros cuando por razones de negocio se va a cesar su aplicación temporal o permanentemente</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Intención de suspender proceso de control interno<br>
-                    <strong>Given</strong> el dueño tiene al menos un proceso de control interno<br>&nbsp;&nbsp;And selecciona uno de ellos<br>
-                    <strong>When</strong> intente suspender el proceso de control interno<br>
-                    <strong>Then</strong> se solicita al usuario una confirmación 
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Suspensión de proceso de control interno (éxito)<br>
-                    <strong>Given</strong> el dueño ha intentado suspender un proceso de control interno<br>
-                    <strong>When</strong> confirme la acción<br>
-                    <strong>Then</strong> se debe cambiar el estado del proceso seleccionado a 'SUSPENDIDO'<br>&nbsp;&nbsp;And se notifica al usuario su suspensión con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Suspensión de proceso de control interno (fallo)<br>
-                    <strong>Given</strong> el dueño ha confirmado la suspensión de un proceso de control interno<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> el estado del proceso de control interno no cambia<br>&nbsp;&nbsp;And se notifica al usuario la razón del fallo con un mensaje
                     </li>
                 </ul>
             </td>
@@ -2124,23 +2164,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
             <td>EP-3</td>
         </tr>
         <tr>
-            <td>US-25</td>
-            <td>Realizar llamada de emergencia</td>
-            <td>Como Usuario del sistema, quiero iniciar una llamada telefónica a servicios de emergencia y tener la información de mi ubicación visible al mismo tiempo para pueda comunicarme de forma efectiva y asegurar una respuesta rápida y precisa en situaciones críticas, minimizando el error humano.</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Superposición de datos del restaurante durante llamada<br>
-                    <strong>Given</strong> el restaurante tiene configurado los datos de su ubicación física y referencia<br>
-                    <strong>When</strong> se realice una llamada de emergencia<br>
-                    <strong>Then</strong> estos datos deben ser visibles para el usuario durante la llamada
-                    </li>
-                    <li>La opción de realizar la llamada a emergencias debería ser fácil de encontrar, pero difícil de accionar por accidente, dado que realizar llamadas innecesarias a las líneas de emergencias es delito.</li>
-                </ul>
-            </td>
-            <td>EP-3</td>
-        </tr>
-        <tr>
             <td>US-27</td>
             <td>Activación automática de dispositivos IoT contra-incendios</td>
             <td>Como Dueño de restaurante, quiero que los dispositivos contra-incendios (como alarmas, aspersores, extractores de humo, etc.) se activen de forma automática ante la detección de fuego para tener la seguridad de que existe una primera línea de defensa que proteja mi negocio y mitigue incluso si mis trabajadores no pueden hacerlo</td>
@@ -2171,47 +2194,6 @@ Se presenta a continuación el conjunto de User Stories planificadas para el alc
                     </li>
                     <li>La opción u opciones disponibles deben variar según el tipo de dispositivo conectado.</li>
                     <li>Esta funcionalidad no debería fallar bajo ninguna circunstancia.</li>
-                </ul>
-            </td>
-            <td>EP-3</td>
-        </tr>
-        <tr>
-            <td>US-33</td>
-            <td>Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>Como Dueño de restaurante, quiero configurar las coordenadas GPS de mi establecimiento mediante un mapa interactivo para los servicios de emergencia tengan la ubicación exacta y puedan llegar sin confusiones o demoras al buscar la calle por su nombre.</td>
-            <td>
-                <ul>
-                    <li>
-                    <strong>Scenario:</strong> Permiso de geolocalización denegado<br>
-                    <strong>Given</strong> el sistema ha solicitado el permiso de ubicación<br>
-                    <strong>When</strong> el usuario rechaza la solicitud del sistema<br>
-                    <strong>Then</strong> el mapa debe mostrar una vista predeterminada<br>&nbsp;&nbsp;And debe mostrarse un mensaje informativo indicando que la geolocalización automática no está disponible y se requiere ajuste manual
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Agregar dirección GPS (éxito)<br>
-                    <strong>Given</strong> el usuario se encuentra seleccionando la ubicación GPS en el mapa<br>&nbsp;&nbsp;And un marcador está posicionado en el mapa<br>
-                    <strong>When</strong> el usuario confirma la dirección en el mapa<br>
-                    <strong>Then</strong> el sistema guarda la ubicación correspondiente en coordenadas<br>&nbsp;&nbsp;And se informa al usuario que los datos se guardaron exitosamente con un mensaje
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Solicitar permiso de geolocalización<br>
-                    <strong>Given</strong> el usuario accede a la sección de configuración de ubicación GPS<br>&nbsp;&nbsp;And el sistema no tiene permisos GPS aún<br>
-                    <strong>When</strong> decide agregar la ubicación GPS <br>
-                    <strong>Then</strong> el sistema debe disparar la solicitud nativa del navegador o dispositivo para acceder a la ubicación del usuario
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Permiso de geolocalización aceptado<br>
-                    <strong>Given</strong> el sistema ha solicitado el permiso de ubicación<br>
-                    <strong>When</strong> el usuario acepta la solicitud del sistema<br>
-                    <strong>Then</strong> el mapa debe centrarse en las coordenadas detectadas por el dispositivo<br>&nbsp;&nbsp;And el marcador debe posicionarse automáticamente en ese punto
-                    </li>
-                    <li>
-                    <strong>Scenario:</strong> Agregar dirección GPS (fallo)<br>
-                    <strong>Given</strong> el usuario ha confirmado al dirección en el mapa<br>
-                    <strong>When</strong> la operación falle<br>
-                    <strong>Then</strong> no se guarda la dirección ingresada<br>&nbsp;&nbsp;And el sistema no abandona la interfaz del mapa<br>&nbsp;&nbsp;And se debe informar al usuario que la información no fue guardada con un mensaje
-                    </li>
-                    <li>Dada la naturaleza de la información, esta debería guardarse inmediatamente tras haberlo ingresado.</li>
                 </ul>
             </td>
             <td>EP-3</td>
@@ -2601,15 +2583,6 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
         </tr>
         <tr>
             <td>11</td>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> suspender procesos de control interno <strong>para</strong> impedir el ingreso de nuevos registros cuando por razones de negocio se va a cesar su aplicación temporal o permanentemente</p>
-            </td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>12</td>
             <td>US-6</td>
             <td>Crear nuevo formato de registro</td>
             <td>
@@ -2618,7 +2591,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>13</td>
+            <td>12</td>
             <td>US-31</td>
             <td>Listar formatos de registro</td>
             <td>
@@ -2627,7 +2600,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>14</td>
+            <td>13</td>
             <td>US-21</td>
             <td>Actualizar formato de registros </td>
             <td>
@@ -2636,16 +2609,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>15</td>
-            <td>US-7</td>
-            <td>Configurar políticas de formato de registro</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> establecer reglas sobre la modificación o frecuencia de los registros asociados a mis procesos <strong>para</strong> garantizar la validez y la integridad de los datos, manteniendo la disciplina operativa y evitando inconsistencias</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>16</td>
+            <td>14</td>
             <td>US-29</td>
             <td>Cambiar estado de formato de registro</td>
             <td>
@@ -2654,7 +2618,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>2</td>
         </tr>
         <tr>
-            <td>17</td>
+            <td>15</td>
             <td>US-23</td>
             <td>Suspender formato de registro de procesos de control interno</td>
             <td>
@@ -2663,7 +2627,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>18</td>
+            <td>16</td>
             <td>US-8</td>
             <td>Realizar registros <strong>para</strong> un formato de registros</td>
             <td>
@@ -2672,7 +2636,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>19</td>
+            <td>17</td>
             <td>US-9</td>
             <td>Crear organización</td>
             <td>
@@ -2681,7 +2645,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>20</td>
+            <td>18</td>
             <td>US-24</td>
             <td>Configurar ubicación (dirección física y referencia)</td>
             <td>
@@ -2690,16 +2654,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>21</td>
-            <td>US-33</td>
-            <td>Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>
-                <p><strong>Como</strong> Dueño de restaurante, <strong>quiero</strong> configurar las coordenadas GPS de mi establecimiento mediante un mapa interactivo <strong>para</strong> los servicios de emergencia tengan la ubicación exacta y puedan llegar sin confusiones o demoras al buscar la calle por su nombre.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>22</td>
+            <td>20</td>
             <td>US-14</td>
             <td>Vincular dispositivos IoT</td>
             <td>
@@ -2708,7 +2663,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>23</td>
+            <td>21</td>
             <td>US-18</td>
             <td>Listar dispositivos IoT</td>
             <td>
@@ -2717,7 +2672,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>3</td>
         </tr>
         <tr>
-            <td>24</td>
+            <td>22</td>
             <td>US-19</td>
             <td>Cambiar identificador alias de dispositivo IoT</td>
             <td>
@@ -2726,7 +2681,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>25</td>
+            <td>23</td>
             <td>US-17</td>
             <td>Desvincular dispositivo IoT</td>
             <td>
@@ -2735,7 +2690,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>26</td>
+            <td>24</td>
             <td>US-15</td>
             <td>Monitorear datos de seguridad en tiempo real</td>
             <td>
@@ -2744,7 +2699,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>27</td>
+            <td>25</td>
             <td>US-27</td>
             <td>Activación automática de dispositivos IoT contra-incendios</td>
             <td>
@@ -2753,7 +2708,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>28</td>
+            <td>26</td>
             <td>US-28</td>
             <td>Activación manual de dispositivos IoT contra-incendios</td>
             <td>
@@ -2762,16 +2717,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>13</td>
         </tr>
         <tr>
-            <td>29</td>
-            <td>US-25</td>
-            <td>Realizar llamada de emergencia</td>
-            <td>
-                <p><strong>Como</strong> Usuario del sistema, <strong>quiero</strong> iniciar una llamada telefónica a servicios de emergencia y tener la información de mi ubicación visible al mismo tiempo <strong>para</strong> pueda comunicarme de forma efectiva y asegurar una respuesta rápida y precisa en situaciones críticas, minimizando el error humano.</p>
-            </td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>30</td>
+            <td>28</td>
             <td>US-37</td>
             <td>Registrarme con mi cuenta de Google</td>
             <td>
@@ -2780,7 +2726,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>31</td>
+            <td>29</td>
             <td>US-38</td>
             <td>Iniciar sesión con mi cuenta de Google</td>
             <td>
@@ -2789,7 +2735,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>32</td>
+            <td>30</td>
             <td>US-10</td>
             <td>Invitar empleados</td>
             <td>
@@ -2798,7 +2744,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>5</td>
         </tr>
         <tr>
-            <td>33</td>
+            <td>31</td>
             <td>US-35</td>
             <td>Primer ingreso al sistema por correo electrónico</td>
             <td>
@@ -2807,7 +2753,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>8</td>
         </tr>
         <tr>
-            <td>34</td>
+            <td>32</td>
             <td>US-36</td>
             <td>Visualizar invitaciones</td>
             <td>
@@ -2816,7 +2762,7 @@ Se presenta a continuación una captura del Product Backlog en YouTrack, al cual
             <td>1</td>
         </tr>
         <tr>
-            <td>35</td>
+            <td>33</td>
             <td>US-11</td>
             <td>Modificar permisos de los usuarios</td>
             <td>
@@ -2919,7 +2865,7 @@ Se representa el diagrama de despliegue relacionado con los servicios en la nube
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.1. Bounded Context: Restaurant
+### 4.2.1. Bounded Context: Organizations
 
 #### 4.2.1.1. Domain Layer
 
@@ -2965,8 +2911,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto restaur
 
 ##### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto restaurant.
-<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto organizations.
+<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer organizations">
 
 
 <div style="page-break-after: always;"></div>
@@ -3038,7 +2984,7 @@ En esta seccion se presenta la imagen de database diagram del contexto security.
 
 <div style="page-break-after: always;"></div>
 
-### 4.2.3. Bounded Context: Intern Control
+### 4.2.3. Bounded Context: Internal Control
 
 #### 4.2.3.1. Domain Layer
 
@@ -3084,8 +3030,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto intern_
 
 ##### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto intern_control.
-<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto internal control.
+<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer internal control">
 
 
 <div style="page-break-after: always;"></div>
@@ -3155,6 +3101,59 @@ En esta seccion se presenta la imagen de domain class diagrams del contexto prof
 En esta seccion se presenta la imagen de database diagram del contexto profiles.
 
 <img src="./img/capitulo_4/tactical_ddd/profiles/database_diagram.png" alt="Database profiles">
+
+
+<div style="page-break-after: always;"></div>
+
+### 4.2.5. Bounded Context: Subscriptions
+
+#### 4.2.5.1. Domain Layer
+
+En esta seccion se presenta la imagen de domain layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.2. Interface Layer
+
+En esta seccion se presenta la imagen de interface layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_interface.png" alt="Interface layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.3. Application Layer
+
+En esta seccion se presenta la imagen de application layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_application.png" alt="Application layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.4. Infrastructure Layer
+
+En esta seccion se presenta la imagen de infrastructure layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_infrastructure.png" alt="Infrastructure layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.5. Bounded Context Software Architecture Code Level Diagrams
+
+##### 4.2.5.5.1. Bounded Context Domain Layer Class Diagrams
+
+En esta seccion se presenta la imagen de domain class diagrams del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain class diagrams subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+##### 4.2.5.5.2. Bounded Context Database Design Diagram
+
+En esta seccion se presenta la imagen de database diagram del contexto subscriptions.
+
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/code_diagrams/database_diagram.png" alt="Database subscriptions">
 
 
 <div style="page-break-after: always;"></div>
@@ -3739,9 +3738,9 @@ En esta sección se especifican los productos de software y herramientas utiliza
         </tr>
         <tr>
             <td>Software Deployment</td>
-            <td>Microsoft Azure</td>
-            <td>Plataforma Cloud para el despliegue de servicios y bases de datos.</td>
-            <td><a href="https://azure.microsoft.com" target="_blank">azure.microsoft.com</a></td>
+            <td>Render</td>
+            <td>Plataforma Cloud para el despliegue de la landing page, la web application, el backend, el API Gateway y el Edge Gateway mediante despliegue continuo basado en Git.</td>
+            <td><a href="https://render.com" target="_blank">render.com</a></td>
         </tr>
         <tr>
             <td>Software Deployment</td>
@@ -3751,9 +3750,9 @@ En esta sección se especifican los productos de software y herramientas utiliza
         </tr>
         <tr>
             <td>Software Deployment</td>
-            <td>Vercel</td>
-            <td>Plataforma para el despliegue y hosting de la Landing Page y componentes Frontend.</td>
-            <td><a href="https://vercel.com" target="_blank">vercel.com</a></td>
+            <td>Firebase App Distribution</td>
+            <td>Distribución de builds de la aplicación mobile a los evaluadores sin pasar por las tiendas oficiales.</td>
+            <td><a href="https://firebase.google.com/products/app-distribution" target="_blank">firebase.google.com/products/app-distribution</a></td>
         </tr>
         <tr>
             <td>Software Documentation</td>
@@ -3776,6 +3775,13 @@ A continuación, se detallan las URLs de los repositorios para cada producto de 
 
 + **Project Report:** [https://github.com/Soulware-IoT/report](https://github.com/Soulware-IoT/report)
 + **Landing Page:** [https://github.com/Soulware-IoT/landing](https://github.com/Soulware-IoT/landing)
++ **Web Application:** [https://github.com/Soulware-IoT/web-application](https://github.com/Soulware-IoT/web-application)
++ **Mobile Application:** [https://github.com/Soulware-IoT/mobile-app](https://github.com/Soulware-IoT/mobile-app)
++ **API Gateway:** [https://github.com/Soulware-IoT/api-gw](https://github.com/Soulware-IoT/api-gw)
++ **Backend Services:** [https://github.com/Soulware-IoT/backend](https://github.com/Soulware-IoT/backend)
++ **IoT Embedded Device:** [https://github.com/Soulware-IoT/embedded](https://github.com/Soulware-IoT/embedded)
++ **Edge Application:** [https://github.com/Soulware-IoT/edge-application](https://github.com/Soulware-IoT/edge-application)
++ **Edge Gateway:** [https://github.com/Soulware-IoT/edge-gw](https://github.com/Soulware-IoT/edge-gw)
 
 **Estrategias de Ramas (GitFlow)**
 
@@ -3861,16 +3867,21 @@ Buenas prácticas:
 
 ### 6.1.4. Software Deployment Configuration
 
-La estrategia de despliegue se divide en dos entornos diferenciados para optimizar la entrega de contenido estático y la ejecución de servicios de lógica de negocio.
+A lo largo del proyecto la estrategia de despliegue evolucionó de una combinación de proveedores (Vercel para el frontend estático y Azure para el backend durante el Sprint 1, migrando a Railway durante el Sprint 2) hacia una plataforma unificada. Para la entrega final, todos los servicios web se despliegan en **Render**, aprovechando su integración nativa con GitHub para desplegar directamente desde cada repositorio sin necesidad de infraestructura intermedia.
 
-* **Frontend (Landing Page):** Se utiliza **Vercel** para el alojamiento de la landing page. Esta plataforma permite un despliegue continuo (*Continuous Deployment*) mediante la sincronización directa con el repositorio de GitHub. Ante cualquier cambio en la rama principal, Vercel ejecuta automáticamente los procesos de construcción y despliega la aplicación a través de su infraestructura global optimizada para aplicaciones web modernas.
+* **Despliegue basado en Git (Git-based Deploys):** Cada repositorio está vinculado a un servicio de Render (Static Site para el frontend, Web Service para las APIs). Render observa la rama de despliegue configurada en cada repositorio (`main`) y, ante cada *push*, dispara automáticamente un nuevo build y despliegue de la última versión, sin requerir un pipeline de CI/CD adicional gestionado por el equipo.
 
-* **Backend:** Los servicios del lado del servidor se despliegan utilizando **Azure Container Instances (ACI)**. Este servicio permite ejecutar contenedores de Docker de forma *serverless* en la nube de Azure, eliminando la necesidad de gestionar máquinas virtuales y facilitando la escalabilidad de los servicios mediante una infraestructura bajo demanda.
+* **Servicios desplegados:**
 
-* **Flujos de CI/CD con GitHub Actions:** Se implementan flujos de trabajo automatizados mediante **GitHub Actions** para garantizar la integridad y entrega del software:
+  * **Landing Page:** [https://www.cocina360.soulware.site](https://www.cocina360.soulware.site)
+  * **Web Application:** [https://www.app.cocina360.soulware.site](https://www.app.cocina360.soulware.site)
+  * **Backend:** [https://www.api.cocina360.soulware.site](https://www.api.cocina360.soulware.site)
+  * **API Gateway:** [https://api-gw-kanv.onrender.com](https://api-gw-kanv.onrender.com)
+  * **Edge Gateway:** [https://edge-gw.onrender.com](https://edge-gw.onrender.com)
 
-  * **Integración Continua (CI):** Ante cada *push* o *pull request*, se ejecutan disparadores que realizan el *linting* del código y las pruebas unitarias con **NUnit** para validar la calidad del incremento.
-  * **Despliegue Continuo (CD):** Una vez superadas las pruebas, las *actions* se encargan de compilar los artefactos, construir las imágenes de contenedor, subirlas al registro correspondiente y actualizar automáticamente las instancias en Azure y Vercel.
+* **Aplicación Mobile:** Al ser una aplicación nativa, no se despliega en Render. Se distribuye mediante **Firebase App Distribution**, que permite entregar builds de prueba directamente a los dispositivos de los evaluadores sin pasar por las tiendas oficiales de aplicaciones.
+
+* **Dispositivo IoT (Embedded) y Edge Application:** Se ejecutan directamente sobre el hardware embebido y el gateway local respectivamente, por lo que no requieren un despliegue en la nube.
 
 
 <div style="page-break-after: always;"></div>
@@ -3936,12 +3947,7 @@ La estrategia de despliegue se divide en dos entornos diferenciados para optimiz
         <tr>
             <td>Sprint 1 Goal</td>
             <td>
-                <ul style="padding-left: 20px; margin: 0;">
-                    <li><b>Landing Page:</b> Nuestro enfoque está en desarrollar la landing page informativa y responsiva, excluyendo flujos que interactúan con la app (como suscripciones). Creemos que esto permitirá establecer nuestra presencia digital inicial. Esto se confirmará cuando la página sea accesible y comunique correctamente la propuesta de valor.</li>
-                    <li><b>Backend Services:</b> Nuestro enfoque está en completar el IAM (Identity and Access Management) y las funcionalidades core de procesos de control y formatos de registro (CRUD). Creemos que esto establecerá la lógica de negocio fundamental. Esto se confirmará cuando los servicios de gestión de procesos y formatos personalizados estén operativos y documentados.</li>
-                    <li><b>Web Application:</b> Nuestro enfoque está en desarrollar el módulo de IAM y las interfaces para la creación de procesos y formatos. Creemos que esto permitirá a los administradores configurar el sistema base. Esto se confirmará cuando un usuario administrativo pueda crear y gestionar la estructura de sus formatos desde la web.</li>
-                    <li><b>Mobile Application:</b> Nuestro enfoque está en el IAM y la implementación del llenado de formatos de registro mediante formularios dinámicos. Creemos que esto facilitará la captura de datos en campo. Esto se confirmará cuando los usuarios puedan autenticarse y completar formularios de registro desde el dispositivo móvil.</li>
-                </ul>
+                Nuestro enfoque está en establecer la infraestructura base de Cocina360: presencia digital mediante una landing page informativa, y el IAM junto con la gestión core (CRUD) de procesos de control y formatos de registro sobre el backend, la web y el móvil. Creemos que esto sienta la lógica de negocio fundamental sobre la cual construir el resto de la solución. Esto se confirmará cuando la landing comunique correctamente la propuesta de valor y un usuario autenticado pueda crear, gestionar y completar formularios de registro desde la web y el dispositivo móvil.
             </td>
         </tr>
         <tr>
@@ -4075,16 +4081,6 @@ En este sprint se desarrollará la Landing Page de Cocina360 y las funcionalidad
             <td>4</td>
             <td>Fabrizio Amir</td>
             <td>To-Review</td>
-        </tr>
-        <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>T10</td>
-            <td>Implementación de suspensión</td>
-            <td>Desarrollar lógica para suspender y reactivar procesos de control interno con confirmación</td>
-            <td>5</td>
-            <td>Álvaro Joaquín</td>
-            <td>In-Process</td>
         </tr>
         <tr>
             <td rowspan="2">US-9</td>
@@ -4361,7 +4357,7 @@ Feature: Creación de organización por parte del dueño de restaurante
 
 ---
 
-**Procesos de Control Interno (US-5, US-30, US-22, US-20)**
+**Procesos de Control Interno (US-5, US-30, US-22)**
 
 ```gherkin
 Feature: Gestión de procesos de control interno
@@ -4396,19 +4392,6 @@ Feature: Gestión de procesos de control interno
     And confirma el cambio
     Then el proceso se actualiza con el nuevo nombre en el listado
     And se muestra el mensaje "Proceso renombrado correctamente"
-
-  Scenario: Suspensión de un proceso activo
-    Given existe el proceso "Control térmico cocina fría" con estado "Activo"
-    When el usuario selecciona la opción "Suspender" sobre dicho proceso
-    And confirma la acción en el modal de verificación
-    Then el proceso cambia su estado a "Suspendido"
-    And se muestra el mensaje "El proceso ha sido suspendido"
-
-  Scenario: Reactivación de un proceso suspendido
-    Given existe el proceso "Control térmico cocina fría" con estado "Suspendido"
-    When el usuario selecciona la opción "Reactivar" sobre dicho proceso
-    Then el proceso cambia su estado a "Activo"
-    And se muestra el mensaje "El proceso ha sido reactivado"
 ```
 
 ---
@@ -4602,12 +4585,6 @@ Los siguientes acceptance tests fueron validados contra los criterios de aceptac
             <td>Pass</td>
         </tr>
         <tr>
-            <td>US-20</td>
-            <td>Suspensión de procesos de control interno</td>
-            <td>El usuario puede suspender un proceso activo; el estado cambia a "Suspendido" con confirmación visual</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
             <td>US-45</td>
             <td>Visualizar suscripciones</td>
             <td>El usuario puede ver sus suscripciones activas con plan, fechas y estado desde su perfil</td>
@@ -4788,12 +4765,7 @@ En esta sección se presentan los insights de colaboración y trabajo del equipo
         <tr>
             <td>Sprint 2 Goal</td>
             <td>
-                <ul style="padding-left: 20px; margin: 0;">
-                    <li><b>Landing Page:</b> Nuestro enfoque está en completar las secciones pendientes de la landing page, implementando el About the Product, el link a la aplicación web, entre otros. Creemos que esto consolidará nuestra presencia digital y conducirá al usuario hacia la plataforma. Esto se confirmará cuando la landing comunique la propuesta de valor completa y redirija correctamente a la app web.</li>
-                    <li><b>Backend Services:</b> Nuestro enfoque está en construir los bounded contexts de Profiles, Organizations y Shared. Creemos que esto establecerá la base de gestión de usuarios y organizaciones del sistema. Esto se confirmará cuando los servicios de perfiles y organizaciones estén operativos y documentados.</li>
-                    <li><b>Web Application:</b> Nuestro enfoque está en desarrollar las interfaces en línea con lo implementado en el Backend (Profiles, Organizations). Creemos que esto permitirá a los administradores gestionar su organización desde la web. Esto se confirmará cuando un usuario administrativo pueda gestionar su perfil y organización desde la aplicación web.</li>
-                    <li><b>Mobile Application:</b> Nuestro enfoque está en desarrollar las pantallas en línea con lo implementado en el Backend (Profiles, Organizations). Creemos que esto habilitará la gestión desde el dispositivo móvil. Esto se confirmará cuando los usuarios puedan gestionar su perfil y organización desde la app móvil.</li>
-                </ul>
+                Nuestro enfoque está en extender Cocina360 con la gestión de usuarios y organizaciones: construir los bounded contexts de Profiles, Organizations y Shared en el backend, y llevar esa gestión a la web y al móvil, mientras se completa la presencia digital de la landing page y su enlace hacia la aplicación web. Creemos que esto establecerá la base de gestión multiusuario del sistema. Esto se confirmará cuando un usuario administrativo pueda gestionar su perfil y su organización tanto desde la web como desde el móvil, y la landing comunique la propuesta de valor completa redirigiendo correctamente hacia la app.
             </td>
         </tr>
         <tr>
@@ -4864,16 +4836,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar el endpoint y la lógica para almacenar la dirección física y referencia</td>
             <td>4</td>
             <td>Guerrero Tomas</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-33</td>
-            <td rowspan="2">Configurar ubicación GPS (coordenadas exactas)</td>
-            <td>T03</td>
-            <td>Integración de mapa interactivo</td>
-            <td>Integrar Google Maps para la selección de coordenadas GPS del establecimiento</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
             <td>Done</td>
         </tr>
         <tr>
@@ -5008,24 +4970,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para modificar la estructura de un formato manteniendo versiones</td>
             <td>6</td>
             <td>Fabrizio Amir</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-7</td>
-            <td rowspan="2">Configurar políticas de formato de registro</td>
-            <td>T19</td>
-            <td>Diseño de configuración de políticas</td>
-            <td>Diseñar la interfaz para establecer reglas de modificación y frecuencia de registros</td>
-            <td>4</td>
-            <td>Chi Cruzatt</td>
-            <td>Done</td>
-        </tr>
-        <tr>
-            <td>T20</td>
-            <td>Implementación de políticas de formato</td>
-            <td>Desarrollar la lógica de validación de reglas sobre los registros de un formato</td>
-            <td>5</td>
-            <td>Nelson Fabrizio</td>
             <td>Done</td>
         </tr>
         <tr>
@@ -5190,16 +5134,6 @@ En este sprint se desarrollan las funcionalidades de gestión de organizaciones,
             <td>Desarrollar la lógica para activar manualmente los dispositivos contra-incendios</td>
             <td>7</td>
             <td>Nelson Fabrizio</td>
-            <td>In-Process</td>
-        </tr>
-        <tr>
-            <td rowspan="2">US-25</td>
-            <td rowspan="2">Realizar llamada de emergencia</td>
-            <td>T39</td>
-            <td>Diseño de la pantalla de emergencia</td>
-            <td>Diseñar la pantalla que inicia la llamada y muestra la información de ubicación</td>
-            <td>3</td>
-            <td>Guerrero Tomas</td>
             <td>In-Process</td>
         </tr>
         <tr>
@@ -5829,15 +5763,1014 @@ En el Sprint 2, se dividieron las tareas según las funcionalidades del sistema 
 
 <div style="page-break-after: always;"></div>
 
+### 6.2.3. Sprint 3
+
+#### 6.2.3.1. Sprint Planning 3
+
+<table>
+    <thead>
+        <tr>
+            <th>Sprint #</th>
+            <th>Sprint 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan="2"><b>Sprint Planning Background</b></td>
+        </tr>
+        <tr>
+            <td>Date</td>
+            <td>2026-06-21</td>
+        </tr>
+        <tr>
+            <td>Time</td>
+            <td>04:40 PM</td>
+        </tr>
+        <tr>
+            <td>Location</td>
+            <td>Discord</td>
+        </tr>
+        <tr>
+            <td>Prepared by</td>
+            <td>Reaño Delgadillo, Henry Paolo</td>
+        </tr>
+        <tr>
+            <td>Attendees (to planning meeting)</td>
+            <td>
+                <ul style="padding-left: 20px; margin: 0;">
+                    <li>Chi Cruzatt, Kevin Jorge</li>
+                    <li>Guerrero Tomas, Nelson Fabrizio</li>
+                    <li>León Vivas, Fabrizio Amir</li>
+                    <li>Orozco Torres, Álvaro Joaquín</li>
+                    <li>Reaño Delgadillo, Henry Paolo</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>Sprint 2 Review Summary</td>
+            <td>
+                Se completó la infraestructura IoT de seguridad (dispositivos, edge application y edge gateway), los bounded contexts de Profiles y Organizations, y la primera versión funcional de la aplicación mobile y web.
+            </td>
+        </tr>
+        <tr>
+            <td>Sprint 2 Retrospective Summary</td>
+            <td>
+                El equipo cumplió los objetivos del sprint, pero identificó deuda técnica derivada de la coordinación entre backend, api-gw y los clientes (web y mobile). Se acordó reforzar el contrato de API antes de iniciar nuevas integraciones.
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"><b>Sprint Goal & User Stories</b></td>
+        </tr>
+        <tr>
+            <td>Sprint 3 Goal</td>
+            <td>
+                Nuestro enfoque está en cerrar el ciclo de negocio de Cocina360 de punta a punta: que una organización pueda suscribirse y pagar su plan, operar sus procesos de control interno, monitorear sus dispositivos IoT en tiempo real y confiar en que una lectura crítica activa el actuador contra incendios de forma automática. Creemos que esto convierte a Cocina360 en un producto autocontenido y listo para producción. Esto se confirmará cuando una organización pueda completar ese ciclo completo — suscripción, operación y respuesta ante una alerta — desde la web o el móvil, con todos los servicios respondiendo desde sus URLs de producción definitivas.
+            </td>
+        </tr>
+        <tr>
+            <td>Sprint 3 Velocity</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>Sum of story points</td>
+            <td>44</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+En esta sección el equipo que incluye la elaboración de un artefacto Leadership-and-Collaboration Matrix (LACX)
+
+
+|Team Members| Github Username| IoT Device Design | Landing Page | Backend Services | Web App | Mobile App | Report |
+|---|---|---|---|---|---|---|---|
+|Chi Cruzatt, Kevin Jorge |Krillsom | C | L | C | C | C | C |
+|Guerrero Tomas, Nelson Fabrizio | Nelsoondev | C | C | C | L | C | C |
+|Leon Vivas, Fabrizio Amir |CodyLionVivo| C | C | C | C | L | L |
+|Orozco Torres, Álvaro Joaquin | overGDev | C | C | L | C | C | C |
+|Reaño Delgadillo, Henry Paolo | PaoloHRRR | L | C | C | C | C | C |
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.3. Sprint Backlog 3
+
+En este sprint se cierra el ciclo de negocio de Cocina360: se completan los módulos de Internal Control y Suscripciones/Facturación, se habilita el monitoreo en tiempo real de dispositivos IoT, se integra el actuador contra incendios de punta a punta y se consolida el despliegue de todos los servicios en producción. La totalidad de las historias comprometidas fue completada, dado que corresponde al sprint de cierre del proyecto.
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">User Story</th>
+            <th colspan="6">Work-Item / Task</th>
+        </tr>
+        <tr>
+            <th><strong>Id</strong></th>
+            <th><strong>Title</strong></th>
+            <th><strong>Id</strong></th>
+            <th><strong>Title</strong></th>
+            <th><strong>Description</strong></th>
+            <th><strong>Estimation (Hours)</strong></th>
+            <th><strong>Assigned To</strong></th>
+            <th><strong>Status</strong></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="2">US-41</td>
+            <td rowspan="2">Contratar plan de suscripción de la organización</td>
+            <td>T41</td>
+            <td>Diseño de selección de plan</td>
+            <td>Diseñar la pantalla de selección y confirmación del plan de suscripción</td>
+            <td>4</td>
+            <td>Chi Cruzatt</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T42</td>
+            <td>Integración de checkout con Stripe</td>
+            <td>Desarrollar el endpoint y la integración con Stripe para contratar y actualizar el plan</td>
+            <td>7</td>
+            <td>Orozco Torres</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-42</td>
+            <td rowspan="2">Visualizar facturas de la organización</td>
+            <td>T43</td>
+            <td>API de listado de facturas</td>
+            <td>Implementar endpoint GET para recuperar las facturas emitidas a una organización</td>
+            <td>3</td>
+            <td>Álvaro Joaquín</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T44</td>
+            <td>Vista de historial de facturación</td>
+            <td>Desarrollar la pantalla web y móvil para visualizar el historial de facturas</td>
+            <td>5</td>
+            <td>Guerrero Tomas</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-43</td>
+            <td rowspan="2">Procesar eventos de pago mediante webhooks de Stripe</td>
+            <td>T45</td>
+            <td>Endpoint de recepción de webhooks</td>
+            <td>Implementar el endpoint que recibe y valida los eventos enviados por Stripe</td>
+            <td>5</td>
+            <td>Orozco Torres</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T46</td>
+            <td>Sincronización de estado de suscripción</td>
+            <td>Actualizar el estado de la suscripción de la organización según el evento recibido</td>
+            <td>6</td>
+            <td>Kevin Jorge</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-44</td>
+            <td rowspan="2">Reanudar o cancelar una suscripción</td>
+            <td>T47</td>
+            <td>Diseño de cancelación y reanudación</td>
+            <td>Diseñar el flujo de downgrade, cancelación y reanudación de una suscripción</td>
+            <td>3</td>
+            <td>León Vivas</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T48</td>
+            <td>Implementación de downgrade/resume</td>
+            <td>Desarrollar la lógica de negocio para el downgrade y la reanudación de la suscripción</td>
+            <td>5</td>
+            <td>Henry Paolo</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-45</td>
+            <td rowspan="2">Monitorear presencia de dispositivos IoT en tiempo real</td>
+            <td>T49</td>
+            <td>Registro de presencia de dispositivos</td>
+            <td>Implementar el registro que marca dispositivos como online/offline según su última señal</td>
+            <td>6</td>
+            <td>Orozco Torres</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T50</td>
+            <td>Endpoint y stream de presencia</td>
+            <td>Exponer el snapshot y el canal SSE de presencia por organización</td>
+            <td>5</td>
+            <td>Fabrizio Amir</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-46</td>
+            <td rowspan="2">Visualizar lecturas de sensores en tiempo real</td>
+            <td>T51</td>
+            <td>Canal SSE de lecturas</td>
+            <td>Desarrollar el registro y la difusión de lecturas por organización vía Server-Sent Events</td>
+            <td>7</td>
+            <td>Nelson Fabrizio</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T52</td>
+            <td>Dashboard de lecturas en vivo</td>
+            <td>Consumir el stream de lecturas en la aplicación web y móvil con gráficos en tiempo real</td>
+            <td>8</td>
+            <td>Chi Cruzatt</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-47</td>
+            <td rowspan="2">Activación del actuador contra incendios</td>
+            <td>T53</td>
+            <td>Integración del servo en el dispositivo embebido</td>
+            <td>Implementar el control del servo y su conexión MQTT en el firmware del dispositivo</td>
+            <td>8</td>
+            <td>Kevin Jorge</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T54</td>
+            <td>Comando de activación desde el backend</td>
+            <td>Desarrollar el flujo backend → edge gateway → broker MQTT → dispositivo para activar el actuador</td>
+            <td>8</td>
+            <td>Guerrero Tomas</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-48</td>
+            <td rowspan="2">Gestionar procesos de control interno</td>
+            <td>T55</td>
+            <td>API de procesos de control</td>
+            <td>Implementar la creación, listado y actualización de procesos de control por organización</td>
+            <td>5</td>
+            <td>Álvaro Joaquín</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T56</td>
+            <td>Vista de gestión de procesos</td>
+            <td>Desarrollar la interfaz web para crear y administrar procesos de control</td>
+            <td>4</td>
+            <td>León Vivas</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-49</td>
+            <td rowspan="2">Gestionar el ciclo de vida de formatos de control</td>
+            <td>T57</td>
+            <td>Endpoints de ciclo de vida de formatos</td>
+            <td>Implementar activación, suspensión, reanudación y baja de formatos de control</td>
+            <td>6</td>
+            <td>Henry Paolo</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T58</td>
+            <td>Editor de campos de formato</td>
+            <td>Desarrollar la interfaz para editar los campos de un formato de control existente</td>
+            <td>5</td>
+            <td>Fabrizio Amir</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-50</td>
+            <td rowspan="2">Registrar y consultar registros de un formato de control</td>
+            <td>T59</td>
+            <td>API de registros de control</td>
+            <td>Implementar la creación y consulta de registros asociados a un formato de control</td>
+            <td>5</td>
+            <td>Nelson Fabrizio</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T60</td>
+            <td>Formulario móvil de registro</td>
+            <td>Desarrollar el formulario dinámico de captura de registros desde la app móvil</td>
+            <td>6</td>
+            <td>Guerrero Tomas</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-51</td>
+            <td rowspan="2">Redirigir desde la landing page hacia la web app y distribuir la app mobile</td>
+            <td>T61</td>
+            <td>Enlaces de despliegue en la landing</td>
+            <td>Actualizar los CTAs de la landing para enlazar con la web application desplegada</td>
+            <td>2</td>
+            <td>Kevin Jorge</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T62</td>
+            <td>CTA de distribución de la app mobile</td>
+            <td>Integrar el enlace de Firebase App Distribution en la landing page</td>
+            <td>2</td>
+            <td>Chi Cruzatt</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td rowspan="2">US-52</td>
+            <td rowspan="2">Consolidar el despliegue de todos los servicios en Render</td>
+            <td>T63</td>
+            <td>Migración de backend y api-gw a Render</td>
+            <td>Migrar los servicios previamente desplegados en Railway hacia Render con dominios propios</td>
+            <td>5</td>
+            <td>Orozco Torres</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>T64</td>
+            <td>Despliegue de landing, web app y edge gateway</td>
+            <td>Configurar y verificar el despliegue en Render de la landing, la web application y el edge gateway</td>
+            <td>4</td>
+            <td>León Vivas</td>
+            <td>Done</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+En la siguiente tabla se muestran los commits realizados en la organización Soulware-IoT en el sprint 3.
+
+| Repositorio | Branch | Commit Id | Commit Message | Commit Message Body | Commitido en (Fecha) |
+|-------------|--------|-----------|----------------|---------------------|----------------------|
+| api-gw | refactor/dumb-gateway | 5ba6066 | refactor: remove all the bs | | 2026-06-29 |
+| api-gw | refactor/dumb-gateway | 6175689 | feat: add CORS config from env vars | | 2026-06-29 |
+| api-gw | develop | f590720 | feaT: add servo endpoint | | 2026-06-30 |
+| api-gw | feature/stripe-integration | e96c010 | feat: change api contract to expose new backend endpoints | | 2026-07-01 |
+| api-gw | develop | 35eac63 | feat: add supabase jwt guard, forward timeout and backend contract alignment | | 2026-07-02 |
+| api-gw | fix/organizations | 25f9820 | feat: add self-scoped organization members profile endpoint | | 2026-07-04 |
+| api-gw | feature/invoices | 8b9ef14 | feat: add invoices endpoint | | 2026-07-06 |
+| api-gw | feature/telemetry-sse | e820700 | feat: add telemetry sse (real time) endpoints | | 2026-07-08 |
+| api-gw | release/v1.0.0 | 2779e82 | chore: bump to version v1.0.0 | | 2026-07-08 |
+| backend | feature/servo | 04e6f60 | fix: standarize the usage of id for primary key on all resources | | 2026-06-23 |
+| backend | feature/servo | 0ef1344 | refactor: nest permissions levels under permission object for better DX | | 2026-06-23 |
+| backend | feature/servo | 9a784f0 | refactor: create organizationAdress VO and nest it on organizationResponse | | 2026-06-23 |
+| backend | feature/servo | eedae47 | refactor: replace invitedBy id field with inviter's profile | | 2026-06-23 |
+| backend | feature/servo | f610f4c | chore: remove unnecesary audit fields on organizationResponse | | 2026-06-23 |
+| backend | feature/servo | 58c245b | docs: add nullable to respondedAt on invitationResponse | | 2026-06-23 |
+| backend | feature/servo | a119a2c | feat: add lowercase serialization for domain enums | | 2026-06-24 |
+| backend | feature/servo | 5c2de60 | chore: remove debug code lines at the GlobalExceptionHandler | | 2026-06-24 |
+| backend | feature/servo | 6c8c344 | chore: rename invitedEmail field to email on InvitationResponse | | 2026-06-24 |
+| backend | feature/servo | 2ba758e | refactor: split readings resources for better DX | | 2026-06-24 |
+| backend | feature/servo | ad2292f | feat: add control format lifecycle endpoints | | 2026-06-24 |
+| backend | feature/servo | 7499516 | refactor: remove business rule violation prefix on i18n | | 2026-06-24 |
+| backend | feature/servo | e7d3a2a | refactor: split GlobalExceptionHandler across two different handlers | | 2026-06-24 |
+| backend | feature/servo | 99a8876 | fix: make format statuses be lowercased at the DomainExceptionHandler returned resource | | 2026-06-24 |
+| backend | feature/servo | 750b4da | feat: add translation for formats | | 2026-06-24 |
+| backend | feature/servo | 9dde16e | refactor: clean up domain by introducing jackson bean for enums and using autogenerated enum labels for i18n | | 2026-06-24 |
+| backend | feature/servo | 289aad9 | refactor: move jpa specific persistence classes to jpa sub package inside each entity for internal control bounded context | | 2026-06-25 |
+| backend | feature/servo | 1384975 | chore: lift configuration warnings | | 2026-06-25 |
+| backend | feature/servo | e503dca | feat: add default format fields creation as an optional | | 2026-06-25 |
+| backend | feature/servo | 2fea883 | refactor: turn CRUD like endpoints for format fields into a single PUT endpoint | | 2026-06-25 |
+| backend | feature/servo | 1b0a431 | fix: bump jackson config to API v2 | | 2026-06-25 |
+| backend | feature/servo | 6046a65 | fix: amend enums uppercase formatting | | 2026-06-25 |
+| backend | feature/servo | 0f34ad1 | docs: add infraestructure config documentation | | 2026-06-25 |
+| backend | feature/servo | 09dc106 | feat: add registry endpoints | | 2026-06-25 |
+| backend | feature/broker-servo | 6f8ab2d | feat: add mqtt publisher and servo endpoints | | 2026-06-26 |
+| backend | feature/servo | da6d7cc | chore: prepare 1.0.0 release for Render deployment | | 2026-06-26 |
+| backend | feature/servo | c3ee95f | fix: amend wrongful display of current deployment url and platform | | 2026-06-28 |
+| backend | feature/auth | c109dd4 | feat: add auth & authz | | 2026-06-28 |
+| backend | feature/auth | 0a8bbc4 | feat: add validation for hwt hash in backend | | 2026-06-28 |
+| backend | feature/auth | aef55bf | fix: amend swagger format and redundant validations | | 2026-06-29 |
+| backend | feature/provisioning-config | 43c7ce7 | feat: allow env vars to determine whether or not provisioning endpoints are exposed or not | | 2026-06-29 |
+| backend | feature/servo | 8f8878c | feat: add servo endpoint and edge ip | | 2026-06-29 |
+| backend | feature/cors-config | 37998ee | feat: add strict CORS config based on env vars | | 2026-06-29 |
+| backend | feature/cors-config | 2c38c55 | feat: add config to be able to hide profile lookup through email | | 2026-06-29 |
+| backend | feature/servo | 6c1947c | feat: refactor servo endpoint and add ip in body | | 2026-06-29 |
+| backend | feature/subscriptions | edfec50 | feat: add suscriptions context | | 2026-06-29 |
+| backend | feature/subscriptions | dbe8c44 | feat: make organizations have a default free subscription | | 2026-06-29 |
+| backend | feature/subscriptions | 5da6c6d | feat: add device listing enrichment via device quota provided by suscriptions | | 2026-06-29 |
+| backend | feature/subscriptions | f32bc64 | feat: add atomic transition-like validation for suscription plans | | 2026-06-29 |
+| backend | feature/subscriptions | 52ae90b | refactor: embed address object inside organization create and update requests for consistency | | 2026-06-29 |
+| backend | feature/stripe-integration | 6ad256f | feat: add stripe integration | | 2026-07-01 |
+| backend | feature/stripe-integration | 9ecc4eb | chore: bump stripe version to 33 | | 2026-07-01 |
+| backend | develop | 689f62b | Revert "Feature/servo" | | 2026-07-01 |
+| backend | feature/servo | 80abf4d | feat: remove ip based solution for edge app to use broker | | 2026-07-01 |
+| backend | fix/organizations | b8b87c5 | fix: add missing owner profile on organization response | | 2026-07-04 |
+| backend | fix/organizations | e7d2c9b | feat: added self-scoped organization member profile endpoint | | 2026-07-04 |
+| backend | integration/servo | 43a0e14 | refactor: add specific exception for external systems | | 2026-07-04 |
+| backend | fix/cors-config | 7405b10 | chore: add logger to debug allowed origins on prod server | | 2026-07-05 |
+| backend | feature/invoices | 6fbdce2 | feat: add get invoices endpoint | | 2026-07-06 |
+| backend | fix/proration | 67896ea | fix: remove proration and introduced differed billing for invoices | | 2026-07-06 |
+| backend | feature/telemtry-sse | 4327e96 | feat: add sse temetry | | 2026-07-07 |
+| backend | feature/telemtry-sse | 45bd7be | chore: temp commit | | 2026-07-07 |
+| backend | feature/telemtry-sse | f40c025 | chore: update code for deprecation warnings | | 2026-07-07 |
+| backend | feature/telemtry-sse | 3c0410f | refactor: remap aliveness into the readings | | 2026-07-07 |
+| backend | release/2.0.0 | 546a811 | chore: bump version to 2.0.0 for release | | 2026-07-08 |
+| landing | feature/tf | 999572d | chore: change collor pallette | | 2026-07-09 |
+| landing | feature/tf | 62839dd | chore: update icon and ico | | 2026-07-09 |
+| landing | feature/tf | 1321b44 | feat: add linkage to deploy and update CTAs | | 2026-07-09 |
+| landing | feature/tf | ebdc9a3 | feat: add about the team | | 2026-07-09 |
+| landing | feature/tf | 2ad0f08 | feat: add about the product | | 2026-07-09 |
+| landing | feature/tf | b2a8835 | feat: add firebase app distribution cta | | 2026-07-09 |
+| landing | release/2.0.0 | 886f4a9 | chore: bump version to v2.0.0 | | 2026-07-09 |
+| landing | main | 70b29e1 | fix: include privacy and terms pages in production build | | 2026-07-09 |
+| landing | main | 8600a53 | chore: bump version to v2.0.1 | | 2026-07-09 |
+| web-application | feature/internal-control | 0fdd98b | feat: add basic layout | | 2026-06-29 |
+| web-application | feature/internal-control | dd4847c | fix: solve ugly sharp and snappy loading | | 2026-06-29 |
+| web-application | feature/internal-control | 5ed553d | refactor: amend horrid padding spam at shell sidenav by using flex | | 2026-06-29 |
+| web-application | feature/internal-control | 1cd8e92 | refactor: rename sidenav-user into sidenav-bottom | | 2026-06-29 |
+| web-application | feature/internal-control | 53cec59 | fix: amend wrong navigation route | | 2026-07-02 |
+| web-application | feature/internal-control | 4aaa5b2 | fix: amend bug on referrer style images from OAuth profiles | | 2026-07-02 |
+| web-application | feature/internal-control | 448eb15 | feat: add control processes | | 2026-07-02 |
+| web-application | feature/internal-control | 46c5af0 | feat: add control formats | | 2026-07-02 |
+| web-application | feature/internal-control | c4b033f | feat: add toast service | | 2026-07-02 |
+| web-application | feature/internal-control | 4d4dde9 | feat: add control formats on-draft editing | | 2026-07-02 |
+| web-application | feature/internal-control | ede7ca4 | feat: add format management | | 2026-07-03 |
+| web-application | feature/internal-control | 4f29675 | refactor: amend flat components folder | | 2026-07-04 |
+| web-application | feature/internal-control | d6b8150 | feat: add registry forms | | 2026-07-04 |
+| web-application | feature/internal-control | d896f0d | feat: add permission gating | | 2026-07-04 |
+| web-application | feature/organizations | f6aa3da | feat: add layout | | 2026-07-04 |
+| web-application | feature/organizations | 1719948 | feat: integrate organizations service | | 2026-07-04 |
+| web-application | feature/organizations | 5eea7db | fix: add missing translations for internal control | | 2026-07-04 |
+| web-application | feature/organizations | 2044e91 | feat: add skeleton for organization main view components | | 2026-07-04 |
+| web-application | feature/organizations | 0a9c200 | feat: add organization members | | 2026-07-04 |
+| web-application | feature/organizations | b110114 | feat: add organization invitations | | 2026-07-04 |
+| web-application | feature/organizations | d944668 | refactor: amend flat folder structure | | 2026-07-04 |
+| web-application | feature/organizations | ac7f707 | feat: add edit organization modal | | 2026-07-04 |
+| web-application | feature/organizations | 767a966 | feat: add stripe integration | | 2026-07-05 |
+| web-application | feature/organizations | 8de409e | feat: add organization creation | | 2026-07-05 |
+| web-application | feature/organizations | 1452cf1 | fix: remove route pointing to removed component | | 2026-07-05 |
+| web-application | feature/organizations | e91ec87 | feat: add invitation notifications | | 2026-07-05 |
+| web-application | feature/organizations | 1690e89 | fix: change wrong prices on i18n dicts | | 2026-07-05 |
+| web-application | feature/organizations | 41322b1 | fix: add responsiveness to nested views | | 2026-07-05 |
+| web-application | feature/organizations | 24df914 | feat: integrate invoices and prorated billing model | | 2026-07-06 |
+| web-application | feature/security | c55bd4b | feat: add security context live readings | | 2026-07-08 |
+| web-application | release/1.0.0 | 6df90e7 | chore: bump to version 1.0.0 | | 2026-07-08 |
+| web-application | feature/create-control-process | d95ceee | feat: add control process creation button and modal | | 2026-07-09 |
+| web-application | release/1.1.0 | c6a5336 | chore: bump version to 1.1.0 | | 2026-07-09 |
+| web-application | feature/language-switcher | 24d506c | feat: add language switcher and missing translations | | 2026-07-09 |
+| web-application | release/1.2.0 | 8cc8327 | chore: bump version to v1.2.0 | | 2026-07-09 |
+| mobile-app | develop | ad9475e | feat: add internal-control processes module and device operational controls | | 2026-07-02 |
+| mobile-app | develop | 4b1d2f5 | fix: correct backend contract mismatches and auth/org loading bugs | | 2026-07-03 |
+| mobile-app | develop | b22fbbe | feat: add create/delete organization and remove-member flows | | 2026-07-03 |
+| mobile-app | develop | 53472f6 | feat: add Stripe-backed subscription management and device/edge registration | | 2026-07-05 |
+| mobile-app | main | 21fc815 | feat(subscriptions): payment sheet, invoices, and new billing contract | | 2026-07-06 |
+| mobile-app | main | 7f03018 | feat(devices): live sensor readings via SSE, presence and servo commands | | 2026-07-08 |
+| mobile-app | main | a9093ce | fix(android): unblock release builds broken by an unresolvable Stripe transitive dependency | | 2026-07-08 |
+| mobile-app | main | fcc1727 | feat(devices): edge device detail (rename, activate/deactivate, live presence) + fix unlimited-quota display | | 2026-07-08 |
+| mobile-app | main | e8d7f52 | fix(devices): label chart threshold lines as Warning/Critical instead of the raw value | | 2026-07-08 |
+| mobile-app | main | 3db4675 | fix(processes): gate new-process action on an active org and fix mismatched empty-state copy | | 2026-07-09 |
+| mobile-app | main | 3a3945e | fix(processes): hide new-registry FAB when no organization is active | | 2026-07-09 |
+| mobile-app | main | b9b853b | chore: update app icon to navy brand color | | 2026-07-09 |
+| embedded | feature/mqtt | 988d3bf | feat: implement servo and mqtt connection | | 2026-06-26 |
+| embedded | feature/mqtt | 57a4e96 | bugfix: servo problems | | 2026-07-03 |
+| embedded | feature/documentation | 317df08 | docs: add documentation | | 2026-07-09 |
+| embedded | feature/servo-replacement | 0a5bd02 | feat: add secondary jingle | | 2026-07-09 |
+| embedded | release/1.0.0 | a75e664 | docs: update docs | | 2026-07-09 |
+| edge-application | fix/rest-responses | 106b316 | refactor: update rest response mapping to domain device | | 2026-06-24 |
+| edge-application | feature/servo | 358c405 | feat: add servo functionality | | 2026-06-29 |
+| edge-application | feature/servo | afe18a3 | feat: add servo listener | | 2026-07-02 |
+| edge-gw | feature/servo | 88db1c2 | feat: add servo functionality | | 2026-06-29 |
+| edge-gw | feature/servo | 0573b0f | chore: add gunicorn config | | 2026-07-01 |
+| edge-gw | feature/servo | d64d155 | feat: add accept encoding to request header | | 2026-07-01 |
+| edge-gw | feature/servo | 5d9461a | feat: add mqtt publisher | | 2026-07-01 |
+| edge-gw | release/1.0.0 | dd7908d | chore: bump version to v1.0.0 | | 2026-07-09 |
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+Para la verificación de las funcionalidades desarrolladas en este sprint, el equipo continuó con el enfoque **Behavior-Driven Development (BDD)** utilizando el lenguaje **Gherkin** para especificar el comportamiento esperado, respaldado por la suite de pruebas unitarias en **JUnit 5** y **Mockito** ejecutada sobre el backend. Las pruebas se concentraron en las funcionalidades de mayor riesgo del sprint: la jerarquía de permisos de organización, el registro de presencia en tiempo real de los dispositivos IoT/Edge y la distribución de lecturas en vivo mediante Server-Sent Events (SSE).
+
+**Resultados de ejecución (`./mvnw test`, repositorio `backend`)**
+
+| Test Class | Tests Run | Failures | Errors | Skipped |
+| ---------- | --------- | -------- | ------ | ------- |
+| AccessLevelTest | 9 | 0 | 0 | 0 |
+| AuthorizationApiImplTest | 5 | 0 | 0 | 0 |
+| OrganizationMemberCommandServiceTest | 3 | 0 | 0 | 0 |
+| OrganizationMemberPermissionsTest | 6 | 0 | 0 | 0 |
+| PermissionLevelTest | 10 | 0 | 0 | 0 |
+| DevicePresenceRegistryTest | 5 | 0 | 0 | 0 |
+| ReadingPresenceListenerTest | 2 | 0 | 0 | 0 |
+| ReadingSseRegistryTest | 4 | 0 | 0 | 0 |
+| OrganizationSseHubTest | 4 | 0 | 0 | 0 |
+| **Total** | **48** | **0** | **0** | **0** |
+
+---
+
+**Jerarquía de permisos al asignar roles dentro de una organización**
+
+```gherkin
+Feature: Asignación de niveles de permiso en una organización
+
+  Background:
+    Given una organización con miembros en distintos niveles de permiso (None, Member, Lieutenant, Admin)
+
+  Scenario: Un Admin puede asignar el nivel Lieutenant a otro miembro
+    Given el solicitante tiene nivel Admin en la organización
+    When solicita asignar el nivel Lieutenant a otro miembro
+    Then la asignación se persiste correctamente
+
+  Scenario: Un Lieutenant no puede asignar el nivel Lieutenant a otro miembro
+    Given el solicitante tiene nivel Lieutenant en la organización
+    When solicita asignar el nivel Lieutenant a otro miembro
+    Then la solicitud es rechazada
+    And no se persiste ningún cambio
+
+  Scenario: Un usuario que no pertenece a la organización no puede modificar permisos
+    Given el solicitante no es miembro de la organización
+    When solicita modificar el permiso de un miembro
+    Then el sistema responde con Forbidden
+```
+
+---
+
+**Presencia en tiempo real de dispositivos IoT y Edge**
+
+```gherkin
+Feature: Registro de presencia de dispositivos
+
+  Scenario: Primer contacto de un dispositivo transmite el evento "online"
+    Given un dispositivo IoT no registrado previamente en el registro de presencia
+    When el dispositivo envía su primera señal (touch)
+    Then el sistema difunde un evento de presencia "online" para ese dispositivo
+
+  Scenario: Contactos repetidos mientras el dispositivo está en línea no generan ruido
+    Given un dispositivo ya marcado como "online"
+    When el dispositivo envía señales adicionales dentro de la ventana de vida
+    Then el sistema no vuelve a difundir el evento "online"
+
+  Scenario: Un dispositivo inactivo pasa a "offline" exactamente una vez
+    Given un dispositivo cuya última señal excede la ventana de vida configurada
+    When el barrido periódico (sweep) se ejecuta
+    Then el sistema marca al dispositivo como "offline"
+    And no vuelve a emitir el evento "offline" en barridos subsecuentes
+
+  Scenario: Un dispositivo puede volver a estar "online" tras marcarse "offline"
+    Given un dispositivo previamente marcado como "offline"
+    When el dispositivo vuelve a enviar una señal
+    Then el sistema difunde nuevamente el evento "online"
+
+  Scenario: El snapshot de presencia está limitado a la organización solicitante
+    Given dispositivos de presencia registrados en distintas organizaciones
+    When se solicita el snapshot de presencia de una organización específica
+    Then solo se incluyen los dispositivos que pertenecen a esa organización
+```
+
+---
+
+**Distribución de lecturas en vivo vía Server-Sent Events**
+
+```gherkin
+Feature: Streaming de lecturas IoT en tiempo real
+
+  Scenario: Una lectura solo llega a los suscriptores de su organización
+    Given suscriptores conectados a distintas organizaciones
+    When se transmite una lectura para una organización específica
+    Then únicamente los suscriptores de esa organización reciben el evento
+
+  Scenario: Transmitir a una organización sin suscriptores no produce efecto
+    Given una organización sin suscriptores conectados
+    When se transmite una lectura para esa organización
+    Then la operación no produce ningún efecto ni error
+
+  Scenario: Un suscriptor caído se remueve sin bloquear al resto
+    Given múltiples suscriptores conectados a la misma organización, uno de ellos con la conexión caída
+    When se transmite una nueva lectura
+    Then el suscriptor caído es removido del registro
+    And el resto de suscriptores reciben la lectura sin interrupciones
+
+  Scenario: El heartbeat detecta clientes caídos en todas las organizaciones
+    Given suscriptores activos e inactivos distribuidos en varias organizaciones
+    When se ejecuta el heartbeat periódico
+    Then se alcanza a todas las organizaciones con suscriptores
+    And los clientes caídos son detectados y removidos
+```
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+En este Sprint 3, se cerró el ciclo de negocio de Cocina360: se completó la gestión de suscripciones y facturación, el módulo de Internal Control, el monitoreo de dispositivos IoT en tiempo real y la integración de punta a punta del actuador contra incendios, además de consolidar el despliegue de todos los servicios en producción.
+
+**Backend**
+
+Se completaron los bounded contexts de Subscriptions (integración con Stripe para planes, facturación y webhooks de pago) e Internal Control (procesos, formatos y registros), además de los endpoints de streaming en tiempo real (Server-Sent Events) para presencia y lecturas de dispositivos.
+
++ **Evidencia:**
+
+<img src="./img/capitulo_6/sprint_3/execution_evidence/backend_api_1.png">
+
+**API Gateway**
+
+Se extendió el enrutamiento del API Gateway para exponer los nuevos endpoints de facturación, invoices y telemetría en tiempo real hacia los clientes web y mobile.
+
+**Aplicación Web**
+
+Se implementaron las interfaces de Internal Control (procesos, formatos, registros), la gestión completa de organizaciones (miembros, invitaciones, edición) y la integración de facturación con Stripe, permitiendo a los administradores operar la organización de principio a fin desde la web.
+
++ **Evidencia:**
+
+<img src="./img/capitulo_6/sprint_3/execution_evidence/web_organizations_1.png">
+
+**Aplicación Mobile**
+
+Se incorporaron los procesos de control interno, la gestión de organizaciones y suscripciones, el registro/administración de dispositivos edge, y la visualización de lecturas de sensores en tiempo real mediante SSE.
+
++ **Evidencia:**
+
+<img src="./img/capitulo_6/sprint_3/execution_evidence/mobile1.png" style="max-height: 400px;">
+
+**Sistema Embebido (IoT Device) y Actuador**
+
+Se integró el actuador (servo) de respuesta contra incendios, cerrando el lazo de control físico: una lectura crítica captada por el dispositivo se propaga a través del edge gateway y el broker MQTT hasta activar el actuador de forma automática, con soporte también para activación manual.
+
+**Aplicación Edge y Edge Gateway**
+
+Se completó la integración de los dispositivos edge con el broker MQTT para el reenvío de comandos de activación del actuador, además de ajustes de configuración para su despliegue en producción.
+
+**Landing Page**
+
+Se finalizó la identidad visual (paleta de colores, iconografía), se agregaron las secciones "Sobre el equipo" y "Sobre el producto", y se enlazaron los CTAs hacia la web application desplegada y hacia la distribución de la aplicación mobile vía Firebase App Distribution.
+
++ **Evidencia:**
+
+<img src="./img/capitulo_6/sprint_3/execution_evidence/landing_1.png">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+En esta sección se presenta la documentación de los nuevos servicios RESTful desarrollados durante el Sprint 3, que extienden la API documentada en el Sprint 2 con los bounded contexts de Subscriptions e Internal Control, así como con los endpoints de streaming en tiempo real para presencia y lecturas de dispositivos.
+
+**Base URL (Producción):** `https://www.api.cocina360.soulware.site`
+
+**Base URL (Local):** `http://localhost:8080`
+
+---
+
+### Subscriptions API
+
+Endpoints para la gestión del plan de suscripción y facturación de una organización, integrados con Stripe.
+
+| Método | Endpoint | Descripción |
+| ------ | -------- | ----------- |
+| GET | `/organizations/{organizationId}/subscription` | Obtener la suscripción activa de una organización |
+| POST | `/organizations/{organizationId}/subscription/plan` | Contratar o actualizar el plan de suscripción |
+| POST | `/organizations/{organizationId}/subscription/downgrade` | Solicitar el downgrade del plan al finalizar el ciclo de facturación actual |
+| POST | `/organizations/{organizationId}/subscription/resume` | Reanudar una suscripción marcada para downgrade o cancelación |
+| GET | `/organizations/{organizationId}/subscription/invoices` | Listar las facturas emitidas a una organización |
+| POST | `/stripe/webhooks` | Endpoint interno para la recepción de eventos de Stripe (pagos, facturas, cambios de suscripción) |
+
+---
+
+### Internal Control API — Control Processes
+
+| Método | Endpoint | Descripción |
+| ------ | -------- | ----------- |
+| POST | `/organizations/{organizationId}/control-processes` | Crear un proceso de control interno |
+| GET | `/organizations/{organizationId}/control-processes` | Listar los procesos de control de una organización |
+| GET | `/control-processes/{id}` | Obtener un proceso de control por ID |
+| PATCH | `/control-processes/{id}` | Actualizar nombre o estado de un proceso de control |
+
+---
+
+### Internal Control API — Control Formats
+
+| Método | Endpoint | Descripción |
+| ------ | -------- | ----------- |
+| POST | `/control-processes/{processId}/formats` | Crear un formato de control dentro de un proceso |
+| GET | `/control-processes/{processId}/formats` | Listar los formatos de control de un proceso |
+| GET | `/formats/{id}` | Obtener un formato de control por ID |
+| PUT | `/formats/{id}/fields` | Actualizar los campos de un formato de control |
+| POST | `/formats/{id}/activate` | Activar un formato de control |
+| POST | `/formats/{id}/suspend` | Suspender un formato de control |
+| POST | `/formats/{id}/resume` | Reanudar un formato de control suspendido |
+| POST | `/formats/{id}/cease` | Dar de baja definitiva a un formato de control |
+
+---
+
+### Internal Control API — Control Registries
+
+| Método | Endpoint | Descripción |
+| ------ | -------- | ----------- |
+| POST | `/formats/{formatId}/registries` | Registrar un nuevo registro de control a partir de un formato |
+| GET | `/formats/{formatId}/registries` | Listar los registros asociados a un formato de control |
+| GET | `/registries/{id}` | Obtener un registro de control por ID |
+
+---
+
+### Security API — Device Presence & Live Readings
+
+Endpoints para el monitoreo en tiempo real del estado de conexión y las lecturas de los dispositivos IoT de una organización.
+
+| Método | Endpoint | Descripción |
+| ------ | -------- | ----------- |
+| GET | `/organizations/{organizationId}/devices/presence` | Obtener el estado de presencia (en línea/desconectado) de los dispositivos de una organización |
+| GET | `/organizations/{organizationId}/devices/presence/stream` | Suscribirse (Server-Sent Events) a los cambios de presencia de los dispositivos en tiempo real |
+| GET | `/organizations/{organizationId}/readings/stream` | Suscribirse (Server-Sent Events) a las lecturas de sensores IoT en tiempo real |
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+En esta sección se presenta la evidencia del despliegue de los servicios desarrollados durante el Sprint 3. Como parte del cierre del proyecto, toda la infraestructura fue consolidada en **Render**, migrando desde la combinación previa de Vercel, Azure y Railway utilizada en sprints anteriores.
+
+**Landing Page**
+
+La landing page fue redesplegada en Render bajo un dominio propio, disponible en [https://www.cocina360.soulware.site](https://www.cocina360.soulware.site).
+
+<img src="./img/capitulo_6/sprint_3/deploy/landing1.png">
+
+**Web Application**
+
+La aplicación web fue desplegada en Render, disponible en [https://www.app.cocina360.soulware.site](https://www.app.cocina360.soulware.site).
+
+<img src="./img/capitulo_6/sprint_3/deploy/web_app1.png">
+
+**Backend**
+
+El backend fue migrado de Railway a Render, exponiendo los servicios RESTful de todos los bounded contexts en [https://www.api.cocina360.soulware.site](https://www.api.cocina360.soulware.site).
+
+<img src="./img/capitulo_6/sprint_3/deploy/backend1.png">
+
+**API Gateway**
+
+El API Gateway fue migrado de Railway a Render, disponible en [https://api-gw-kanv.onrender.com](https://api-gw-kanv.onrender.com).
+
+<img src="./img/capitulo_6/sprint_3/deploy/api_gw1.png">
+
+**Edge Gateway**
+
+El Edge Gateway fue desplegado en Render, disponible en [https://edge-gw.onrender.com](https://edge-gw.onrender.com).
+
+<img src="./img/capitulo_6/sprint_3/deploy/edge_gw1.png">
+
+**Aplicación Mobile**
+
+La aplicación mobile fue distribuida a los evaluadores mediante Firebase App Distribution, sin necesidad de publicarla en las tiendas oficiales: [https://appdistribution.firebase.dev/i/a919fc07799effda](https://appdistribution.firebase.dev/i/a919fc07799effda)
+
+<img src="./img/capitulo_6/sprint_3/deploy/mobile_distribution1.png">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+En el Sprint 3, al ser el sprint de cierre del proyecto, el trabajo se distribuyó a través de los ocho repositorios de la organización Soulware-IoT, abarcando backend, clientes web y mobile, e infraestructura IoT. A continuación se presentan las métricas de contribución (grafo de red y commits) por repositorio.
+
+**API Gateway**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_api_gw.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_api_gw.png">
+
+**Backend**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_backend.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_backend.png">
+
+**Landing Page**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_landing.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_landing.png">
+
+**Web Application**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_web_app.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_web_app.png">
+
+**Aplicación Mobile**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_mobile.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_mobile.png">
+
+**Sistema Embebido (IoT Device)**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_embedded.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_embedded.png">
+
+**Aplicación Edge**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_edge_app.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_edge_app.png">
+
+**Edge Gateway**
+
+<img src="./img/capitulo_6/sprint_3/collaboration/network_edge_gw.png">
+
+<img src="./img/capitulo_6/sprint_3/collaboration/commits_edge_gw.png">
+
+
+<div style="page-break-after: always;"></div>
+
 ## 6.3. Validation Interviews
 
 ### 6.3.1. Diseño de Entrevistas
 
+A continuación, se presentan las preguntas que se utilizarán en las entrevistas de validación para evaluar la usabilidad y el valor de la aplicación de Cocina360. Las preguntas se han separado según cada segmento objetivo, ya que los dueños de restaurante y el personal operativo interactúan con la plataforma de maneras distintas.
+
+Estas preguntas están diseñadas para explorar las heurísticas de usabilidad y obtener información valiosa sobre la experiencia del usuario.
+
+#### Segmento objetivo: Dueño de restaurante / administrador
+
+Durante esta entrevista se validarán los siguientes flujos:
+
+- Inicio de sesión en la plataforma.
+- Visualización del estado general de los dispositivos IoT.
+- Revisión de alertas y eventos críticos.
+- Monitoreo remoto del sistema de seguridad.
+- Creación y asignación de controles internos (formularios/checklists con campos personalizados) al personal.
+- Seguimiento y revisión de los controles internos ya completados por el personal.
+
+Preguntas de validación:
+
+1. ¿La información presentada en cada pantalla fue suficiente para saber qué hacer a continuación?
+
+2. ¿En algún momento no supo cómo continuar o dónde encontrar una opción?
+
+3. ¿El estado de seguridad de la cocina (verde/rojo) le resultó claro de interpretar?
+
+4. ¿Sintió confianza para dejar esta plataforma operando en su restaurante? ¿Por qué?
+
+#### Segmento objetivo: Encargado de cocina / personal de seguridad / operador
+
+Durante esta entrevista se validarán los siguientes flujos:
+
+- Visualización de alertas en tiempo real.
+- Confirmación o activación manual de dispositivos.
+- Consulta del estado de sensores y actuadores.
+- Registro y llenado de los controles internos (formularios/checklists) asignados por el administrador.
+- Respuesta ante incidentes de seguridad.
+
+Preguntas de validación:
+
+1. ¿Le resultó sencillo unirse al restaurante desde la invitación recibida?
+
+2. ¿Entendió con rapidez el estado de seguridad de la cocina en la aplicación?
+
+3. ¿El proceso de completar un registro le pareció ágil para realizarlo durante su trabajo?
+
+4. ¿Supo de inmediato cómo pedir ayuda ante una emergencia?
 
 
 <div style="page-break-after: always;"></div>
 
 ### 6.3.2. Registro de Entrevistas
+
+#### Segmento objetivo: Dueño de restaurante / administrador
+
+##### Entrevista 01
+
+**Nombres:** Samuel  
+**Apellidos:** Torres  
+**Edad:** 22 años  
+**Distrito:** San Juan de Miraflores
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Samuel Torres permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que la información presentada en la plataforma fue clara y que pudo completar las tareas propuestas sin problema, destacando que la interfaz es intuitiva y que los gráficos son fáciles de entender.
+
+Asimismo, indicó que la claridad de la información le generó confianza suficiente como para dejar la aplicación operando en su restaurante sin necesidad de estar supervisándola constantemente. En conclusión, Samuel percibió a Cocina360 como una herramienta confiable y sencilla de usar en el día a día de su negocio.
+
+
+##### Entrevista 02
+
+**Nombres:** Sebastian  
+**Apellidos:** Mendoza  
+**Edad:** 23 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Sebastian Mendoza permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que dejaría en confianza a la plataforma el monitoreo de su cocina, ya que los dispositivos IoT le permiten mantener el control del local incluso cuando no se encuentra cerca físicamente.
+
+Asimismo, destacó que le gusta poder visualizar el estado de su restaurante en tiempo real, lo cual le da mayor tranquilidad al momento de estar fuera del local. En conclusión, Sebastian percibió a Cocina360 como una herramienta confiable para el monitoreo remoto de la seguridad de su negocio.
+
+
+##### Entrevista 03
+
+**Nombres:** Alejandro  
+**Apellidos:** Oroncoy  
+**Edad:** 25 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Alejandro Oroncoy permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, indicó que el inicio de sesión, la interpretación del estado de seguridad de la cocina y la navegación entre las pantallas principales le resultaron muy intuitivos, sin necesidad de ayuda adicional para entender qué estaba ocurriendo en su negocio.
+
+Asimismo, consideró que la revisión de alertas y la gestión de los controles internos son procesos claros y le generan confianza para dejar la plataforma operando en su restaurante. Como sugerencia de mejora, indicó que le gustaría poder exportar los procesos de control, ya que actualmente los necesita en formato físico para mostrarlos ante posibles fiscalizaciones o auditorías sanitarias.
+
+
+#### Segmento objetivo: Cocineros
+
+##### Entrevista 01
+
+**Nombres:** Milenio  
+**Apellidos:** Huaman  
+**Edad:** 24 años  
+**Distrito:** La Molina  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+
+
+##### Entrevista 02
+
+**Nombres:** Carlos
+**Apellidos:** Ochoa
+**Edad:** 26 años
+**Distrito:** Comas
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Carlos Ochoa permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, indicó que unirse al restaurante mediante la invitación recibida y completar los registros de control interno durante su turno fueron procesos ágiles, que no le quitaban tiempo de su trabajo en la cocina.
+
+Sin embargo, señaló que al inicio tuvo algunas confusiones sobre qué significaban los estados "offline" y "active" mostrados en la aplicación, ya que no quedaba claro si se referían a la conexión de un dispositivo o a la actividad de un control interno. Pese a ello, consideró que, una vez entendidos, la aplicación es fácil de usar en el día a día.
+
+
+##### Entrevista 03
+
+**Nombres:** Jesus  
+**Apellidos:** Uribe  
+**Edad:** 22 años  
+**Distrito:** San Juan de Lurigancho  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Jesús Uribe permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, señaló que todo el recorrido dentro de la aplicación le pareció muy intuitivo, destacando que los procesos de control interno eran fáciles de llenar durante su turno de trabajo.
+
+Asimismo, indicó que le resultó sencillo darse cuenta cuando había una emergencia, ya el dispositivo disparaba la alarma en caso ocurria algún imprevisto. En conclusión, Jesús percibió a Cocina360 como una herramienta ágil y confiable para apoyarse durante sus labores diarias en la cocina.
 
 
 
@@ -5845,6 +6778,58 @@ En el Sprint 2, se dividieron las tareas según las funcionalidades del sistema 
 
 ### 6.3.3. Evaluaciones según heurísticas
 
+**Aplicación a evaluar: Cocina360 – Plataforma de Gestión de Controles Internos y Seguridad IoT para Restaurantes**
+
+**TAREAS EVALUADAS**
+
+Las tareas incluidas en la evaluación fueron:
+
+1. Inicio de sesión / incorporación al restaurante mediante invitación
+2. Interpretación del estado general de seguridad de la cocina (verde/rojo)
+3. Navegación y comprensión de las pantallas principales
+4. Revisión de alertas y eventos de seguridad
+5. Registro y llenado de controles internos (formularios/checklists)
+6. Solicitud de ayuda ante una emergencia
+
+**TABLA DE ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---|---|
+| **1** | Problema superficial: puede ser superado fácilmente o ocurre con poca frecuencia. No necesita ser arreglado salvo que haya tiempo disponible. |
+| **2** | Problema menor: ocurre más frecuentemente o es algo más difícil para el usuario. Recomendado arreglarlo en un siguiente release con baja prioridad. |
+| **3** | Problema mayor: ocurre frecuentemente o el usuario no puede resolverlo. Se debe corregir con prioridad alta. |
+| **4** | Problema muy grave: impide al usuario continuar. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN DE PROBLEMAS**
+
+| # | Problema identificado | Severidad | Heurística / Principio violado |
+|---|---|---|---|
+| 1 | La plataforma solo notifica el estado de los dispositivos, pero no permite que el sistema tome el control del restaurante (ej. cortar el gas o la energía automáticamente ante una alerta crítica) | 3 | Information Architecture – Is it complete? |
+| 2 | No existe una opción para exportar o imprimir los controles internos completados | 2 | Information Architecture – Is it complete? |
+
+**DESCRIPCIÓN DETALLADA DE PROBLEMAS**
+
+### Problema #1 – Sin control automático del restaurante ante alertas críticas
+
+**Severidad:** 3
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados señalaron que, ante una alerta crítica (por ejemplo, una fuga de gas), esperarían que la plataforma pudiera actuar directamente sobre el restaurante (cortar el suministro, apagar un equipo) y no solo mostrar la notificación, dejando toda la respuesta en manos del personal.
+
+**Recomendación:** Evaluar como funcionalidad futura la integración con actuadores IoT que permitan ejecutar acciones automáticas o semiautomáticas (con confirmación del usuario) ante alertas críticas predefinidas.
+
+---
+
+### Problema #2 – Sin exportación o impresión de controles internos
+
+**Severidad:** 2
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados indicaron que necesitan poder exportar o imprimir los controles internos completados, ya sea para respaldo físico, auditorías externas o exigencias sanitarias, funcionalidad que actualmente no existe en la plataforma.
+
+**Recomendación:** Incorporar una opción de exportación a PDF/Excel y una vista de impresión para los controles internos, individuales o por rango de fechas.
 
 
 <div style="page-break-after: always;"></div>
@@ -5864,19 +6849,22 @@ Se presenta el enlace al video About The Product.
 
 ## Conclusiones y recomendaciones
 
-Se establecen, para el cierre de esta etapa del proyecto, las siguientes conclusiones:
+Se establecen, para el cierre del proyecto, las siguientes conclusiones:
 
-- **Madurez del Diseño UX/UI:** Se ha consolidado una identidad visual y arquitectura de información coherente, centrada en el minimalismo industrial y la legibilidad crítica, lo que garantiza una curva de aprendizaje mínima para los operarios de cocina.
-- **Arquitectura y Backend Funcional:** La implementación del núcleo del sistema y su integración exitosa con servicios de identidad externos (Supabase) valida la arquitectura SoA RESTful propuesta, asegurando un entorno seguro y escalable.
-- **Refinamiento del Diseño Táctico DDD:** La refactorización de los bounded contexts y la incorporación del bounded context de Profiles han mejorado la separación de responsabilidades y la mantenibilidad del dominio de la solución.
-- **Definición del Ecosistema IoT:** Se ha completado con éxito la fase de diseño y especificación técnica del hardware, logrando un alineamiento total entre la capacidad de monitorización de los sensores y los requerimientos operativos del negocio.
-- **Gestión Ágil:** La ejecución de los Sprint 1 y 2 ha permitido validar la metodología de trabajo del equipo, logrando el cumplimiento de los hitos de desarrollo, documentación y despliegue dentro de los plazos establecidos.
-- **Validación con Usuarios:** Las entrevistas de validación y las evaluaciones heurísticas han confirmado que el producto responde a las necesidades de los usuarios objetivo, retroalimentando las siguientes iteraciones del diseño y la implementación.
+- **Madurez del Diseño UX/UI:** Se consolidó una identidad visual y arquitectura de información coherente en la landing page, la web application y la aplicación mobile, centrada en el minimalismo industrial y la legibilidad crítica, lo que garantiza una curva de aprendizaje mínima para los operarios de cocina.
+- **Cierre del Ciclo de Negocio:** La incorporación de Subscriptions (planes, facturación e invoices integrados con Stripe) permite que una organización pueda contratar, pagar y administrar su suscripción de principio a fin, cerrando el modelo de negocio de Cocina360 como producto autocontenido.
+- **Cierre del Lazo de Control Físico:** La integración de punta a punta del actuador (servo) contra incendios —desde el dispositivo embebido, pasando por el edge gateway y el broker MQTT, hasta el backend— valida que una lectura crítica puede derivar en una respuesta física automática, cumpliendo la promesa central de valor del producto.
+- **Monitoreo en Tiempo Real:** La distribución de presencia y lecturas de dispositivos mediante Server-Sent Events permitió llevar el estado de los sensores IoT a la web y al móvil sin latencia perceptible, habilitando una supervisión operativa continua.
+- **Refinamiento del Diseño Táctico DDD:** La consolidación de los bounded contexts de Internal Control, Organizations, Profiles, Security y Subscriptions mejoró la separación de responsabilidades y la mantenibilidad del dominio de la solución a lo largo de los tres sprints.
+- **Consolidación de Infraestructura:** El despliegue evolucionó de una combinación de proveedores (Vercel, Azure, Railway) hacia una plataforma unificada en Render, simplificando la operación y el monitoreo de los ocho servicios de la solución.
+- **Gestión Ágil:** La ejecución de los tres sprints permitió validar la metodología de trabajo del equipo, resolviendo en el Sprint 3 la deuda técnica de coordinación identificada en el Sprint 2 y logrando el cumplimiento de los hitos de desarrollo, documentación y despliegue dentro de los plazos establecidos.
+- **Validación con Usuarios:** Las entrevistas de validación diseñadas para los segmentos de administrador y personal operativo confirmaron que los flujos críticos (monitoreo, alertas, control interno) responden a las necesidades de los usuarios objetivo; la evaluación heurística formal se encuentra en curso como parte del cierre del proyecto.
 
 **Recomendaciones:**
 
-- **Fase de Construcción Física:** Se recomienda iniciar el ensamblaje del prototipo físico del dispositivo IoT basado en los esquemáticos desarrollados para validar la telemetría en condiciones reales de calor y humo.
-- **Validación de Usabilidad:** Es aconsejable realizar pruebas de usuario con los mockups de alta fidelidad para ajustar la densidad de información en las aplicaciones móviles antes de la codificación del frontend.
+- **Escalar la Infraestructura de Producción:** Los servicios desplegados en Render operan actualmente en el plan gratuito, el cual suspende la instancia por inactividad y puede introducir retrasos de hasta 50 segundos en la primera solicitud. Se recomienda migrar a un plan pago antes de una operación real con clientes.
+- **Publicación en Tiendas Oficiales:** La aplicación mobile se distribuye actualmente mediante Firebase App Distribution para fines de evaluación. Se recomienda completar el proceso de publicación en Google Play y App Store para alcanzar a los usuarios finales.
+- **Validación de Campo del Actuador:** Con el actuador ya integrado de punta a punta, se recomienda validarlo en condiciones reales de calor y humo (más allá del entorno controlado de pruebas) antes de un despliegue en cocinas operativas.
 - **Estandarización de Datos:** Se sugiere profundizar en la normalización de los logs de sensores para optimizar el almacenamiento y facilitar el análisis predictivo en futuras iteraciones de la solución.
 
 
@@ -5910,6 +6898,8 @@ Se establecen, para el cierre de esta etapa del proyecto, las siguientes conclus
 
 - Video de exposición AV2: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX</a>
 
+- Video de exposición TF: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO</a>
+
 
 <div style="page-break-after: always;"></div>
 
@@ -5917,6 +6907,7 @@ Se establecen, para el cierre de esta etapa del proyecto, las siguientes conclus
 
 - Vídeo de entrevistas de elicitación: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313655_upc_edu_pe/IQCTMO0D1VM1QJlXCHcKwdh5AcAzen-_Iw-8yW3_gXRqAjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dD5eSJ">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202313655_upc_edu_pe/IQCTMO0D1VM1QJlXCHcKwdh5AcAzen-_Iw-8yW3_gXRqAjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dD5eSJ</a>
 - Video About The Product: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202222745_upc_edu_pe/IQBFiR8TXtsjRrn-Kkv93JhlAR2bEit0BQMSBzZjrc2ECnc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4FMqHN">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202222745_upc_edu_pe/IQBFiR8TXtsjRrn-Kkv93JhlAR2bEit0BQMSBzZjrc2ECnc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4FMqHN</a>
+- Video About The Team: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221e247_upc_edu_pe/IQB-ft_SvVsSQpQwir7IS-OWAUh5rZ-Pi7I0UBOPE26_Bu0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0q6kpe">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u20221e247_upc_edu_pe/IQB-ft_SvVsSQpQwir7IS-OWAUh5rZ-Pi7I0UBOPE26_Bu0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0q6kpe</a>
 
 
 <div style="page-break-after: always;"></div>

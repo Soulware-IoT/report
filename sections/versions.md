@@ -294,5 +294,75 @@
                 </ul>
             </td>
         </tr>
+        <tr>
+            <td>4.0</td>
+            <td>09/07/2026</td>
+            <td>Orozco Torres, Álvaro Joaquín</td>
+            <td>
+                <ul>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b>
+                        <ul>
+                            <li>6.1. Software Configuration Management
+                                <ul>
+                                    <li>6.1.2. Source Code Management <i>(actualización con los repositorios de api-gw, backend, web-application, mobile-app, embedded, edge-application y edge-gw)</i></li>
+                                    <li>6.1.4. Software Deployment Configuration <i>(corrección de la estrategia de despliegue: consolidación en Render)</i></li>
+                                </ul>
+                            </li>
+                            <li>6.2. Landing Page, Services &amp; Applications Implementation
+                                <ul>
+                                    <li>6.2.3. Sprint 3
+                                        <ul>
+                                            <li>6.2.3.1. Sprint Planning 3</li>
+                                            <li>6.2.3.2. Aspect Leaders and Collaborators</li>
+                                            <li>6.2.3.3. Sprint Backlog 3</li>
+                                            <li>6.2.3.4. Development Evidence for Sprint Review</li>
+                                            <li>6.2.3.5. Testing Suite Evidence for Sprint Review</li>
+                                            <li>6.2.3.6. Execution Evidence for Sprint Review</li>
+                                            <li>6.2.3.7. Services Documentation Evidence for Sprint Review</li>
+                                            <li>6.2.3.8. Software Deployment Evidence for Sprint Review</li>
+                                            <li>6.2.3.9. Team Collaboration Insights during Sprint</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo IV: Solution Software Design</b>
+                        <ul>
+                            <li>4.2. Tactical-Level Domain-Driven Design
+                                <ul>
+                                    <li>4.2.1. Bounded Context: Organizations <i>(renombrado desde Restaurant; corrección de los diagramas de clases de dominio, hasta entonces desactualizados respecto al código real)</i></li>
+                                    <li>4.2.2. Bounded Context: Security <i>(corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.3. Bounded Context: Internal Control <i>(corrección de título; corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.5. Bounded Context: Subscriptions <i>(adición del bounded context completo: Domain, Interface, Application e Infrastructure Layers, Domain Class Diagram y Database Design Diagram)</i></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b> <i>(continuación)</i>
+                        <ul>
+                            <li>6.3. Validation Interviews
+                                <ul>
+                                    <li>6.3.2. Registro de Entrevistas</li>
+                                    <li>6.3.3. Evaluaciones según heurísticas</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
+                    <li><b>Conclusiones</b>
+                        <ul>
+                            <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
+                    <li><b>Anexos</b>
+                        <ul>
+                            <li>Videos de Exposiciones <i>(adición del video de exposición TF)</i></li>
+                            <li>Otros videos <i>(adición del video About The Team)</i></li>
+                        </ul>
+                    </li>
+                </ul>
+            </td>
+        </tr>
     </tbody>
 </table>
