@@ -294,5 +294,41 @@
                 </ul>
             </td>
         </tr>
+        <tr>
+            <td>4.0</td>
+            <td>09/07/2026</td>
+            <td>Orozco Torres, Álvaro Joaquín</td>
+            <td>
+                <ul>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b>
+                        <ul>
+                            <li>6.1. Software Configuration Management
+                                <ul>
+                                    <li>6.1.2. Source Code Management <i>(actualización con los repositorios de api-gw, backend, web-application, mobile-app, embedded, edge-application y edge-gw)</i></li>
+                                    <li>6.1.4. Software Deployment Configuration <i>(corrección de la estrategia de despliegue: consolidación en Render)</i></li>
+                                </ul>
+                            </li>
+                            <li>6.2. Landing Page, Services &amp; Applications Implementation
+                                <ul>
+                                    <li>6.2.3. Sprint 3
+                                        <ul>
+                                            <li>6.2.3.1. Sprint Planning 3</li>
+                                            <li>6.2.3.2. Aspect Leaders and Collaborators</li>
+                                            <li>6.2.3.3. Sprint Backlog 3</li>
+                                            <li>6.2.3.4. Development Evidence for Sprint Review</li>
+                                            <li>6.2.3.5. Testing Suite Evidence for Sprint Review</li>
+                                            <li>6.2.3.6. Execution Evidence for Sprint Review</li>
+                                            <li>6.2.3.7. Services Documentation Evidence for Sprint Review</li>
+                                            <li>6.2.3.8. Software Deployment Evidence for Sprint Review</li>
+                                            <li>6.2.3.9. Team Collaboration Insights during Sprint</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </td>
+        </tr>
     </tbody>
 </table>

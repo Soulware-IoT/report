@@ -304,7 +304,7 @@
               alias: deploy evidence
             - title: "6.2.2.9. Team Collaboration Insights during Sprint"
               alias: collaboration insights
-        - title: "6.2.2. Sprint 3"
+        - title: "6.2.3. Sprint 3"
           alias: sprint 3
           children:
             - title: "6.2.3.1. Sprint Planning 3"
