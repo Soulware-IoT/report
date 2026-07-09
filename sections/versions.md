@@ -327,10 +327,38 @@
                             </li>
                         </ul>
                     </li>
+                    <li><b>Capítulo IV: Solution Software Design</b>
+                        <ul>
+                            <li>4.2. Tactical-Level Domain-Driven Design
+                                <ul>
+                                    <li>4.2.1. Bounded Context: Organizations <i>(renombrado desde Restaurant; corrección de los diagramas de clases de dominio, hasta entonces desactualizados respecto al código real)</i></li>
+                                    <li>4.2.2. Bounded Context: Security <i>(corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.3. Bounded Context: Internal Control <i>(corrección de título; corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.5. Bounded Context: Subscriptions <i>(adición del bounded context completo: Domain, Interface, Application e Infrastructure Layers, Domain Class Diagram y Database Design Diagram)</i></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b> <i>(continuación)</i>
+                        <ul>
+                            <li>6.3. Validation Interviews
+                                <ul>
+                                    <li>6.3.2. Registro de Entrevistas</li>
+                                    <li>6.3.3. Evaluaciones según heurísticas</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
                     <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
                     <li><b>Conclusiones</b>
                         <ul>
                             <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
+                    <li><b>Anexos</b>
+                        <ul>
+                            <li>Videos de Exposiciones <i>(adición del video de exposición TF)</i></li>
+                            <li>Otros videos <i>(adición del video About The Team)</i></li>
                         </ul>
                     </li>
                 </ul>

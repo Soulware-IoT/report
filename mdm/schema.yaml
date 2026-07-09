@@ -120,7 +120,7 @@
     - title: "4.2. Tactical-Level Domain-Driven Design"
       alias: tactical ddd
       children:
-        - title: "4.2.1. Bounded Context: Restaurant"
+        - title: "4.2.1. Bounded Context: Organizations"
           alias: restaurant
           children:
             - title: "4.2.1.1. Domain Layer"
@@ -160,7 +160,7 @@
                   alias: domain class diagrams
                 - title: "4.2.2.6.2. Bounded Context Database Design Diagram"
                   alias: database diagram
-        - title: "4.2.3. Bounded Context: Intern Control"
+        - title: "4.2.3. Bounded Context: Internal Control"
           alias: intern control
           children:
             - title: "4.2.3.1. Domain Layer"
@@ -199,6 +199,24 @@
                 - title: "4.2.4.6.1. Bounded Context Domain Layer Class Diagrams"
                   alias: domain class diagrams
                 - title: "4.2.4.6.2. Bounded Context Database Design Diagram"
+                  alias: database diagram
+        - title: "4.2.5. Bounded Context: Subscriptions"
+          alias: subscriptions
+          children:
+            - title: "4.2.5.1. Domain Layer"
+              alias: domain layer
+            - title: "4.2.5.2. Interface Layer"
+              alias: interface layer
+            - title: "4.2.5.3. Application Layer"
+              alias: application layer
+            - title: "4.2.5.4. Infrastructure Layer"
+              alias: infrastructure layer
+            - title: "4.2.5.5. Bounded Context Software Architecture Code Level Diagrams"
+              alias: code diagrams
+              children:
+                - title: "4.2.5.5.1. Bounded Context Domain Layer Class Diagrams"
+                  alias: domain class diagrams
+                - title: "4.2.5.5.2. Bounded Context Database Design Diagram"
                   alias: database diagram
 - title: "Capítulo V: Solution UI/UX Design"
   alias: capitulo 5

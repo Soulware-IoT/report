@@ -384,10 +384,38 @@
                             </li>
                         </ul>
                     </li>
+                    <li><b>Capítulo IV: Solution Software Design</b>
+                        <ul>
+                            <li>4.2. Tactical-Level Domain-Driven Design
+                                <ul>
+                                    <li>4.2.1. Bounded Context: Organizations <i>(renombrado desde Restaurant; corrección de los diagramas de clases de dominio, hasta entonces desactualizados respecto al código real)</i></li>
+                                    <li>4.2.2. Bounded Context: Security <i>(corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.3. Bounded Context: Internal Control <i>(corrección de título; corrección de los diagramas de clases de dominio)</i></li>
+                                    <li>4.2.5. Bounded Context: Subscriptions <i>(adición del bounded context completo: Domain, Interface, Application e Infrastructure Layers, Domain Class Diagram y Database Design Diagram)</i></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><b>Capítulo VI: Product Implementation, Validation &amp; Deployment</b> <i>(continuación)</i>
+                        <ul>
+                            <li>6.3. Validation Interviews
+                                <ul>
+                                    <li>6.3.2. Registro de Entrevistas</li>
+                                    <li>6.3.3. Evaluaciones según heurísticas</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
                     <li><b>Student Outcome</b> <i>(adición de la columna TF por criterio de evaluación)</i></li>
                     <li><b>Conclusiones</b>
                         <ul>
                             <li>Conclusiones y recomendaciones <i>(reescritura de cierre del proyecto: ciclo de negocio, actuador, infraestructura)</i></li>
+                        </ul>
+                    </li>
+                    <li><b>Anexos</b>
+                        <ul>
+                            <li>Videos de Exposiciones <i>(adición del video de exposición TF)</i></li>
+                            <li>Otros videos <i>(adición del video About The Team)</i></li>
                         </ul>
                     </li>
                 </ul>
@@ -483,7 +511,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
       - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
   - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
-    - [4.2.1. Bounded Context: Restaurant](#421-bounded-context-restaurant)
+    - [4.2.1. Bounded Context: Organizations](#421-bounded-context-organizations)
       - [4.2.1.1. Domain Layer](#4211-domain-layer)
       - [4.2.1.2. Interface Layer](#4212-interface-layer)
       - [4.2.1.3. Application Layer](#4213-application-layer)
@@ -501,7 +529,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
         - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
-    - [4.2.3. Bounded Context: Intern Control](#423-bounded-context-intern-control)
+    - [4.2.3. Bounded Context: Internal Control](#423-bounded-context-internal-control)
       - [4.2.3.1. Domain Layer](#4231-domain-layer)
       - [4.2.3.2. Interface Layer](#4232-interface-layer)
       - [4.2.3.3. Application Layer](#4233-application-layer)
@@ -519,6 +547,14 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
         - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
+    - [4.2.5. Bounded Context: Subscriptions](#425-bounded-context-subscriptions)
+      - [4.2.5.1. Domain Layer](#4251-domain-layer)
+      - [4.2.5.2. Interface Layer](#4252-interface-layer)
+      - [4.2.5.3. Application Layer](#4253-application-layer)
+      - [4.2.5.4. Infrastructure Layer](#4254-infrastructure-layer)
+      - [4.2.5.5. Bounded Context Software Architecture Code Level Diagrams](#4255-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.5.5.1. Bounded Context Domain Layer Class Diagrams](#42551-bounded-context-domain-layer-class-diagrams)
+        - [4.2.5.5.2. Bounded Context Database Design Diagram](#42552-bounded-context-database-design-diagram)
 - [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-ui-ux-design)
   - [5.1. Style Guidelines](#51-style-guidelines)
     - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
@@ -2829,7 +2865,7 @@ Se representa el diagrama de despliegue relacionado con los servicios en la nube
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.1. Bounded Context: Restaurant
+### 4.2.1. Bounded Context: Organizations
 
 #### 4.2.1.1. Domain Layer
 
@@ -2875,8 +2911,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto restaur
 
 ##### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto restaurant.
-<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto organizations.
+<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer organizations">
 
 
 <div style="page-break-after: always;"></div>
@@ -2948,7 +2984,7 @@ En esta seccion se presenta la imagen de database diagram del contexto security.
 
 <div style="page-break-after: always;"></div>
 
-### 4.2.3. Bounded Context: Intern Control
+### 4.2.3. Bounded Context: Internal Control
 
 #### 4.2.3.1. Domain Layer
 
@@ -2994,8 +3030,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto intern_
 
 ##### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto intern_control.
-<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto internal control.
+<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer internal control">
 
 
 <div style="page-break-after: always;"></div>
@@ -3065,6 +3101,59 @@ En esta seccion se presenta la imagen de domain class diagrams del contexto prof
 En esta seccion se presenta la imagen de database diagram del contexto profiles.
 
 <img src="./img/capitulo_4/tactical_ddd/profiles/database_diagram.png" alt="Database profiles">
+
+
+<div style="page-break-after: always;"></div>
+
+### 4.2.5. Bounded Context: Subscriptions
+
+#### 4.2.5.1. Domain Layer
+
+En esta seccion se presenta la imagen de domain layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.2. Interface Layer
+
+En esta seccion se presenta la imagen de interface layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_interface.png" alt="Interface layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.3. Application Layer
+
+En esta seccion se presenta la imagen de application layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_application.png" alt="Application layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.4. Infrastructure Layer
+
+En esta seccion se presenta la imagen de infrastructure layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_infrastructure.png" alt="Infrastructure layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.5. Bounded Context Software Architecture Code Level Diagrams
+
+##### 4.2.5.5.1. Bounded Context Domain Layer Class Diagrams
+
+En esta seccion se presenta la imagen de domain class diagrams del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain class diagrams subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+##### 4.2.5.5.2. Bounded Context Database Design Diagram
+
+En esta seccion se presenta la imagen de database diagram del contexto subscriptions.
+
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/code_diagrams/database_diagram.png" alt="Database subscriptions">
 
 
 <div style="page-break-after: always;"></div>
@@ -6545,12 +6634,202 @@ Preguntas de validación:
 
 ### 6.3.2. Registro de Entrevistas
 
+#### Segmento objetivo: Dueño de restaurante / administrador
+
+##### Entrevista 01
+
+**Nombres:** Samuel  
+**Apellidos:** Torres  
+**Edad:** 22 años  
+**Distrito:** San Juan de Miraflores
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Samuel Torres permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que la información presentada en la plataforma fue clara y que pudo completar las tareas propuestas sin problema, destacando que la interfaz es intuitiva y que los gráficos son fáciles de entender.
+
+Asimismo, indicó que la claridad de la información le generó confianza suficiente como para dejar la aplicación operando en su restaurante sin necesidad de estar supervisándola constantemente. En conclusión, Samuel percibió a Cocina360 como una herramienta confiable y sencilla de usar en el día a día de su negocio.
+
+
+##### Entrevista 02
+
+**Nombres:** Sebastian  
+**Apellidos:** Mendoza  
+**Edad:** 23 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Sebastian Mendoza permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, consideró que dejaría en confianza a la plataforma el monitoreo de su cocina, ya que los dispositivos IoT le permiten mantener el control del local incluso cuando no se encuentra cerca físicamente.
+
+Asimismo, destacó que le gusta poder visualizar el estado de su restaurante en tiempo real, lo cual le da mayor tranquilidad al momento de estar fuera del local. En conclusión, Sebastian percibió a Cocina360 como una herramienta confiable para el monitoreo remoto de la seguridad de su negocio.
+
+
+##### Entrevista 03
+
+**Nombres:** Alejandro  
+**Apellidos:** Oroncoy  
+**Edad:** 25 años  
+**Distrito:** Comas  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Alejandro Oroncoy permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un dueño de restaurante. En general, indicó que el inicio de sesión, la interpretación del estado de seguridad de la cocina y la navegación entre las pantallas principales le resultaron muy intuitivos, sin necesidad de ayuda adicional para entender qué estaba ocurriendo en su negocio.
+
+Asimismo, consideró que la revisión de alertas y la gestión de los controles internos son procesos claros y le generan confianza para dejar la plataforma operando en su restaurante. Como sugerencia de mejora, indicó que le gustaría poder exportar los procesos de control, ya que actualmente los necesita en formato físico para mostrarlos ante posibles fiscalizaciones o auditorías sanitarias.
+
+
+#### Segmento objetivo: Cocineros
+
+##### Entrevista 01
+
+**Nombres:** Milenio  
+**Apellidos:** Huaman  
+**Edad:** 24 años  
+**Distrito:** La Molina  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero1.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+
+
+##### Entrevista 02
+
+**Nombres:** Carlos
+**Apellidos:** Ochoa
+**Edad:** 26 años
+**Distrito:** Comas
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero2.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Carlos Ochoa permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, indicó que unirse al restaurante mediante la invitación recibida y completar los registros de control interno durante su turno fueron procesos ágiles, que no le quitaban tiempo de su trabajo en la cocina.
+
+Sin embargo, señaló que al inicio tuvo algunas confusiones sobre qué significaban los estados "offline" y "active" mostrados en la aplicación, ya que no quedaba claro si se referían a la conexión de un dispositivo o a la actividad de un control interno. Pese a ello, consideró que, una vez entendidos, la aplicación es fácil de usar en el día a día.
+
+
+##### Entrevista 03
+
+**Nombres:** Jesus  
+**Apellidos:** Uribe  
+**Edad:** 22 años  
+**Distrito:** San Juan de Lurigancho  
+
+**Evidencia de la reunión:**
+
+<img src="./img/capitulo_6/bdd/entrevista_cocinero3.png" />
+
+**Inicio:**
+
+**Fin:**
+
+**Enlace de entrevista:** [Ver entrevista en Microsoft Stream](#)
+
+**Resumen de la entrevista:**
+La entrevista con Jesús Uribe permitió conocer su experiencia al utilizar Cocina360 desde la perspectiva de un cocinero. En general, señaló que todo el recorrido dentro de la aplicación le pareció muy intuitivo, destacando que los procesos de control interno eran fáciles de llenar durante su turno de trabajo.
+
+Asimismo, indicó que le resultó sencillo darse cuenta cuando había una emergencia, ya el dispositivo disparaba la alarma en caso ocurria algún imprevisto. En conclusión, Jesús percibió a Cocina360 como una herramienta ágil y confiable para apoyarse durante sus labores diarias en la cocina.
+
 
 
 <div style="page-break-after: always;"></div>
 
 ### 6.3.3. Evaluaciones según heurísticas
 
+**Aplicación a evaluar: Cocina360 – Plataforma de Gestión de Controles Internos y Seguridad IoT para Restaurantes**
+
+**TAREAS EVALUADAS**
+
+Las tareas incluidas en la evaluación fueron:
+
+1. Inicio de sesión / incorporación al restaurante mediante invitación
+2. Interpretación del estado general de seguridad de la cocina (verde/rojo)
+3. Navegación y comprensión de las pantallas principales
+4. Revisión de alertas y eventos de seguridad
+5. Registro y llenado de controles internos (formularios/checklists)
+6. Solicitud de ayuda ante una emergencia
+
+**TABLA DE ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---|---|
+| **1** | Problema superficial: puede ser superado fácilmente o ocurre con poca frecuencia. No necesita ser arreglado salvo que haya tiempo disponible. |
+| **2** | Problema menor: ocurre más frecuentemente o es algo más difícil para el usuario. Recomendado arreglarlo en un siguiente release con baja prioridad. |
+| **3** | Problema mayor: ocurre frecuentemente o el usuario no puede resolverlo. Se debe corregir con prioridad alta. |
+| **4** | Problema muy grave: impide al usuario continuar. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN DE PROBLEMAS**
+
+| # | Problema identificado | Severidad | Heurística / Principio violado |
+|---|---|---|---|
+| 1 | La plataforma solo notifica el estado de los dispositivos, pero no permite que el sistema tome el control del restaurante (ej. cortar el gas o la energía automáticamente ante una alerta crítica) | 3 | Information Architecture – Is it complete? |
+| 2 | No existe una opción para exportar o imprimir los controles internos completados | 2 | Information Architecture – Is it complete? |
+
+**DESCRIPCIÓN DETALLADA DE PROBLEMAS**
+
+### Problema #1 – Sin control automático del restaurante ante alertas críticas
+
+**Severidad:** 3
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados señalaron que, ante una alerta crítica (por ejemplo, una fuga de gas), esperarían que la plataforma pudiera actuar directamente sobre el restaurante (cortar el suministro, apagar un equipo) y no solo mostrar la notificación, dejando toda la respuesta en manos del personal.
+
+**Recomendación:** Evaluar como funcionalidad futura la integración con actuadores IoT que permitan ejecutar acciones automáticas o semiautomáticas (con confirmación del usuario) ante alertas críticas predefinidas.
+
+---
+
+### Problema #2 – Sin exportación o impresión de controles internos
+
+**Severidad:** 2
+
+**Heurística violada:** Information Architecture – Is it complete?
+
+**Problema:** Los entrevistados indicaron que necesitan poder exportar o imprimir los controles internos completados, ya sea para respaldo físico, auditorías externas o exigencias sanitarias, funcionalidad que actualmente no existe en la plataforma.
+
+**Recomendación:** Incorporar una opción de exportación a PDF/Excel y una vista de impresión para los controles internos, individuales o por rango de fechas.
 
 
 <div style="page-break-after: always;"></div>
@@ -6618,6 +6897,8 @@ Se establecen, para el cierre del proyecto, las siguientes conclusiones:
 - Video de exposición TB1: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202220783_upc_edu_pe/IQDltWxRNpLlTpO8BwCbVBzJAYWVtVDo190SYdud3-ifSEs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LkzEk5">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202220783_upc_edu_pe/IQDltWxRNpLlTpO8BwCbVBzJAYWVtVDo190SYdud3-ifSEs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LkzEk5</a>
 
 - Video de exposición AV2: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u202222745_upc_edu_pe/IQCxjyuARq6WSbzM8GzS_k31AWKtngF9Q-3JEEl6NtXUSaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MHuRDX</a>
+
+- Video de exposición TF: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO">https://upcedupe-my.sharepoint.com/&#58;v:/g/personal/u20211b994_upc_edu_pe/IQArs6QM-HiSQ6b3A8j18ZUwAUidFAtJDFYizinwUcznfho?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1jmrsO</a>
 
 
 <div style="page-break-after: always;"></div>

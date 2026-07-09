@@ -1,0 +1,68 @@
+@startuml
+skinparam packageStyle rectangle
+
+title Subscriptions - Interface Layer Structure
+
+package "Subscriptions" {
+    package "Interfaces.Rest" {
+        package "Controllers" {
+            class SubscriptionController <<Controller>> {
+                +getSubscription(organizationId): ResponseEntity<SubscriptionResponse>
+                +changePlan(organizationId, request): ResponseEntity<SubscriptionResponse>
+                +downgrade(organizationId: UUID): ResponseEntity<Void>
+                +resume(organizationId: UUID): ResponseEntity<Void>
+                +getInvoices(organizationId): ResponseEntity<List<InvoiceResponse>>
+            }
+            class StripeWebhookController <<Controller>> {
+                +handleWebhook(payload: String, signature: String): ResponseEntity<Void>
+            }
+        }
+        package "Resources" {
+            class CreateSubscriptionRequest <<Request>> {
+                -SubscriptionPlan plan
+                -String paymentMethodId
+            }
+            class ChangeSubscriptionPlanRequest <<Request>> {
+                -SubscriptionPlan plan
+                -String paymentMethodId
+            }
+            class SubscriptionResponse <<Response>> {
+                -UUID id
+                -UUID organizationId
+                -UUID ownedBy
+                -SubscriptionPlan plan
+                -Instant currentPeriodEnd
+                -SubscriptionPlan pendingPlan
+                +{static} from(result: SubscriptionResult): SubscriptionResponse
+            }
+            class InvoiceResponse <<Response>> {
+                -String number
+                -String status
+                -long amountPaid
+                -String currency
+                -Instant createdAt
+                +{static} from(view: BillingGateway.InvoiceView): InvoiceResponse
+            }
+        }
+    }
+    package "Interfaces.ACL" {
+        interface SubscriptionsApi <<ACLPort>> {
+            +deviceQuotaFor(organizationId: UUID): int
+            +enforceDeviceQuota(organizationId: UUID, currentDeviceCount: long): void
+        }
+        class SubscriptionsApiImpl <<ACLAdapter>> {
+            +deviceQuotaFor(organizationId: UUID): int
+            +enforceDeviceQuota(organizationId: UUID, currentDeviceCount: long): void
+        }
+    }
+}
+
+' === RELACIONES DE INTERFACE: Subscriptions ===
+Subscriptions.Interfaces.Rest.Controllers.SubscriptionController ..> Subscriptions.Interfaces.Rest.Resources.CreateSubscriptionRequest
+Subscriptions.Interfaces.Rest.Controllers.SubscriptionController ..> Subscriptions.Interfaces.Rest.Resources.ChangeSubscriptionPlanRequest
+Subscriptions.Interfaces.Rest.Controllers.SubscriptionController ..> Subscriptions.Interfaces.Rest.Resources.SubscriptionResponse
+Subscriptions.Interfaces.Rest.Controllers.SubscriptionController ..> Subscriptions.Interfaces.Rest.Resources.InvoiceResponse
+
+Subscriptions.Interfaces.ACL.SubscriptionsApiImpl ..|> Subscriptions.Interfaces.ACL.SubscriptionsApi
+
+@enduml
