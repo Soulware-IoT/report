@@ -1,301 +1,183 @@
 @startuml
-
 skinparam packageStyle rectangle
 
+title Internal Control - Domain Structure
 
-
-title InternControl - Domain Structure (Versioned Templates)
-
-
-
-package "InternControl" {
-
-  package "Domain" {
-
-    package "Model" {
-
-
-
-      package "Aggregates" {
-
-
-
-        class ControlProcess <<AggregateRoot>> {
-
-          -ControlProcessId id
-
-          -ControlProcessName name
-
-          -ProcessStatus status
-
-          -List<RecordTemplate> templates
-
+package "InternalControl" {
+    package "Domain" {
+        package "Model" {
+            package "Aggregates" {
+                class ControlProcess <<AggregateRoot>> {
+                    -ControlProcessId id
+                    -OrganizationId organizationId
+                    -String name
+                    -Instant createdAt
+                    -Instant updatedAt
+                    +rename(name: String): void
+                }
+                class ControlFormat <<AggregateRoot>> {
+                    -ControlFormatId id
+                    -ControlProcessId processId
+                    -String name
+                    -ControlFormatStatus status
+                    -List<FormatField> fields
+                    -Instant createdAt
+                    -Instant updatedAt
+                    +activate(): void
+                    +suspend(): void
+                    +resume(): void
+                    +cease(): void
+                    +replaceFields(drafts: List<FormatFieldDraft>): void
+                }
+                class ControlRegistry <<AggregateRoot>> {
+                    -ControlRegistryId id
+                    -ControlFormatId formatId
+                    -Map<String,Object> data
+                    -Instant createdAt
+                }
+            }
+            package "Entities" {
+                class FormatField <<Entity>> {
+                    -FormatFieldId id
+                    -String key
+                    -String label
+                    -FieldType type
+                    -boolean required
+                    -int displayOrder
+                    -ValidationRules validationRules
+                }
+            }
+            package "ValueObjects" {
+                enum ControlFormatStatus <<ValueObject>> {
+                    DRAFT
+                    ACTIVE
+                    SUSPENDED
+                    CEASED
+                }
+                enum FieldType <<ValueObject>> {
+                    TEXT
+                    NUMBER
+                    BOOLEAN
+                    DATE
+                    SELECT
+                }
+                enum NumberKind <<ValueObject>> {
+                    INTEGER
+                    DECIMAL
+                }
+                class ValidationRules <<ValueObject>> {
+                    ' sealed: None | Text | Number | Select
+                }
+                class FormatFieldDraft <<ValueObject>> {
+                    ' sealed: New | Existing
+                }
+            }
+            package "Commands" {
+                class CreateControlProcessCommand
+                class RenameControlProcessCommand
+                class CreateControlFormatCommand
+                class ReplaceFormatFieldsCommand
+                class ActivateControlFormatCommand
+                class SuspendControlFormatCommand
+                class ResumeControlFormatCommand
+                class CeaseControlFormatCommand
+                class CreateControlRegistryCommand
+            }
+            package "Queries" {
+                class GetControlProcessQuery
+                class GetControlProcessesByOrganizationQuery
+                class GetControlFormatQuery
+                class GetControlFormatsByProcessQuery
+                class GetControlRegistryQuery
+                class GetControlRegistriesByFormatQuery
+            }
+            package "Events" {
+                class ControlProcessCreated <<DomainEvent>>
+                class ControlFormatCreated <<DomainEvent>>
+                class ControlFormatActivated <<DomainEvent>>
+                class ControlFormatSuspended <<DomainEvent>>
+                class ControlFormatResumed <<DomainEvent>>
+                class ControlFormatCeased <<DomainEvent>>
+                class ControlRegistryCreated <<DomainEvent>>
+            }
+            package "Exceptions" {
+                class ControlProcessNotFoundException <<DomainException>>
+                class ControlFormatNotFoundException <<DomainException>>
+                class ControlRegistryNotFoundException <<DomainException>>
+                class FormatFieldNotFoundException <<DomainException>>
+                class FormatNotActiveException <<DomainException>>
+                class FormatNotEditableException <<DomainException>>
+                class InvalidFormatTransitionException <<DomainException>>
+                class CannotActivateFormatException <<DomainException>>
+                class CannotSuspendFormatException <<DomainException>>
+                class CannotResumeFormatException <<DomainException>>
+                class CannotCeaseFormatException <<DomainException>>
+                class RegistryValidationException <<DomainException>>
+            }
         }
-
-
-
-        class RecordTemplate <<AggregateRoot>> {
-
-          -RecordTemplateId id
-
-          -TemplateName name
-
-          -List<RecordTemplateVersion> versions
-
+        package "Repository" {
+            interface ControlProcessRepository <<DomainRepository>> {
+                +findAllByOrganizationId(organizationId): List<ControlProcess>
+                +existsById(id): boolean
+            }
+            interface ControlFormatRepository <<DomainRepository>> {
+                +findAllByProcessId(processId): List<ControlFormat>
+            }
+            interface ControlRegistryRepository <<DomainRepository>> {
+                +findAllByFormatId(formatId): List<ControlRegistry>
+            }
         }
-
-
-
-        class Record <<AggregateRoot>> {
-
-          -RecordId id
-
-          -RecordTemplateVersionId templateVersionId
-
-          -RegisteredAt registeredAt
-
-          -RecordStatus status
-
-          -List<RecordValue> values
-
+        package "Services" {
+            package "CommandServices" {
+                class ControlProcessCommandService <<ApplicationService>>
+                class ControlFormatCommandService <<ApplicationService>>
+                class ControlRegistryCommandService <<ApplicationService>>
+            }
+            package "QueryServices" {
+                class ControlProcessQueryService <<ApplicationService>>
+                class ControlFormatQueryService <<ApplicationService>>
+                class ControlRegistryQueryService <<ApplicationService>>
+            }
         }
-
-      }
-
-
-
-      package "Entities" {
-
-
-
-        class RecordTemplateVersion <<Entity>> {
-
-          -VersionNumber version
-
-          -CreatedAt createdAt
-
-          -List<TemplateField> fields
-
-        }
-
-
-
-        class TemplateField <<Entity>> {
-
-          -FieldId id
-
-          -FieldName name
-
-          -FieldType type
-
-          -Boolean required
-
-        }
-
-
-
-        class RecordValue <<Entity>> {
-
-          -FieldId fieldId
-
-          -FieldValue value
-
-        }
-
-      }
-
-
-
-      package "ValueObjects" {
-
-
-
-        class ControlProcessId <<ValueObject>> {
-
-          -Int value
-
-        }
-
-
-
-        class RecordId <<ValueObject>> {
-
-          -Int value
-
-        }
-
-
-
-        class RecordTemplateId <<ValueObject>> {
-
-          -Int value
-
-        }
-
-
-
-        class RecordTemplateVersionId <<ValueObject>> {
-
-          -Int value
-
-        }
-
-
-
-        class FieldId <<ValueObject>> {
-
-          -Int value
-
-        }
-
-
-
-        class ControlProcessName <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class TemplateName <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class FieldValue <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class FieldName <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class FieldType <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class RegisteredAt <<ValueObject>> {
-
-          -DateTime value
-
-        }
-
-
-
-        class CreatedAt <<ValueObject>> {
-
-          -DateTime value
-
-        }
-
-
-
-        class ProcessStatus <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class RecordStatus <<ValueObject>> {
-
-          -String value
-
-        }
-
-
-
-        class VersionNumber <<ValueObject>> {
-
-          -Int value
-
-        }
-
-      }
-
     }
-
-  }
-
 }
 
+' === RELACIONES DE DOMINIO: InternalControl ===
+InternalControl.Domain.Model.Aggregates.ControlFormat *-- InternalControl.Domain.Model.Entities.FormatField
+InternalControl.Domain.Model.Aggregates.ControlFormat ..> InternalControl.Domain.Model.ValueObjects.ControlFormatStatus
+InternalControl.Domain.Model.Aggregates.ControlFormat ..> InternalControl.Domain.Model.ValueObjects.FormatFieldDraft
+InternalControl.Domain.Model.Entities.FormatField ..> InternalControl.Domain.Model.ValueObjects.FieldType
+InternalControl.Domain.Model.Entities.FormatField ..> InternalControl.Domain.Model.ValueObjects.ValidationRules
+InternalControl.Domain.Model.ValueObjects.ValidationRules ..> InternalControl.Domain.Model.ValueObjects.NumberKind
 
+InternalControl.Domain.Repository.ControlProcessRepository ..> InternalControl.Domain.Model.Aggregates.ControlProcess
+InternalControl.Domain.Repository.ControlFormatRepository ..> InternalControl.Domain.Model.Aggregates.ControlFormat
+InternalControl.Domain.Repository.ControlRegistryRepository ..> InternalControl.Domain.Model.Aggregates.ControlRegistry
 
-' === RELACIONES ===
+InternalControl.Domain.Services.CommandServices.ControlProcessCommandService ..> InternalControl.Domain.Model.Commands.CreateControlProcessCommand
+InternalControl.Domain.Services.CommandServices.ControlProcessCommandService ..> InternalControl.Domain.Model.Commands.RenameControlProcessCommand
+InternalControl.Domain.Services.CommandServices.ControlProcessCommandService ..> InternalControl.Domain.Repository.ControlProcessRepository
+InternalControl.Domain.Services.CommandServices.ControlProcessCommandService ..> InternalControl.Domain.Model.Events.ControlProcessCreated
 
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.CreateControlFormatCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.ReplaceFormatFieldsCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.ActivateControlFormatCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.SuspendControlFormatCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.ResumeControlFormatCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Commands.CeaseControlFormatCommand
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Repository.ControlFormatRepository
+InternalControl.Domain.Services.CommandServices.ControlFormatCommandService ..> InternalControl.Domain.Model.Events.ControlFormatCreated
 
+InternalControl.Domain.Services.CommandServices.ControlRegistryCommandService ..> InternalControl.Domain.Model.Commands.CreateControlRegistryCommand
+InternalControl.Domain.Services.CommandServices.ControlRegistryCommandService ..> InternalControl.Domain.Repository.ControlRegistryRepository
+InternalControl.Domain.Services.CommandServices.ControlRegistryCommandService ..> InternalControl.Domain.Model.Events.ControlRegistryCreated
+InternalControl.Domain.Services.CommandServices.ControlRegistryCommandService ..> InternalControl.Domain.Model.Exceptions.RegistryValidationException
 
-ControlProcess *-- RecordTemplate
-
-RecordTemplate *-- RecordTemplateVersion
-
-RecordTemplateVersion *-- TemplateField
-
-
-
-Record *-- RecordValue
-
-Record --> RecordTemplateVersion
-
-
-
-TemplateField --> FieldId
-
-TemplateField --> FieldName
-
-TemplateField --> FieldType
-
-
-
-RecordValue --> FieldId
-
-RecordValue --> FieldValue
-
-
-
-Record --> RecordId
-
-Record --> RecordTemplateVersionId
-
-Record --> RecordStatus
-
-
-
-RecordTemplate --> RecordTemplateId
-
-RecordTemplate --> TemplateName
-
-
-
-RecordTemplateVersion --> VersionNumber
-
-RecordTemplateVersion --> CreatedAt
-
-
-
-ControlProcess --> ControlProcessId
-
-ControlProcess --> ControlProcessName
-
-ControlProcess --> ProcessStatus
-
-
+InternalControl.Domain.Services.QueryServices.ControlProcessQueryService ..> InternalControl.Domain.Model.Queries.GetControlProcessQuery
+InternalControl.Domain.Services.QueryServices.ControlProcessQueryService ..> InternalControl.Domain.Model.Queries.GetControlProcessesByOrganizationQuery
+InternalControl.Domain.Services.QueryServices.ControlFormatQueryService ..> InternalControl.Domain.Model.Queries.GetControlFormatQuery
+InternalControl.Domain.Services.QueryServices.ControlFormatQueryService ..> InternalControl.Domain.Model.Queries.GetControlFormatsByProcessQuery
+InternalControl.Domain.Services.QueryServices.ControlRegistryQueryService ..> InternalControl.Domain.Model.Queries.GetControlRegistryQuery
+InternalControl.Domain.Services.QueryServices.ControlRegistryQueryService ..> InternalControl.Domain.Model.Queries.GetControlRegistriesByFormatQuery
 
 @enduml

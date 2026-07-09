@@ -483,7 +483,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
       - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
   - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
-    - [4.2.1. Bounded Context: Restaurant](#421-bounded-context-restaurant)
+    - [4.2.1. Bounded Context: Organizations](#421-bounded-context-organizations)
       - [4.2.1.1. Domain Layer](#4211-domain-layer)
       - [4.2.1.2. Interface Layer](#4212-interface-layer)
       - [4.2.1.3. Application Layer](#4213-application-layer)
@@ -501,7 +501,7 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
         - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
-    - [4.2.3. Bounded Context: Intern Control](#423-bounded-context-intern-control)
+    - [4.2.3. Bounded Context: Internal Control](#423-bounded-context-internal-control)
       - [4.2.3.1. Domain Layer](#4231-domain-layer)
       - [4.2.3.2. Interface Layer](#4232-interface-layer)
       - [4.2.3.3. Application Layer](#4233-application-layer)
@@ -519,6 +519,14 @@ Para esta entrega del TB1, la división fue principalmente según disponibilidad
       - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
         - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
         - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
+    - [4.2.5. Bounded Context: Subscriptions](#425-bounded-context-subscriptions)
+      - [4.2.5.1. Domain Layer](#4251-domain-layer)
+      - [4.2.5.2. Interface Layer](#4252-interface-layer)
+      - [4.2.5.3. Application Layer](#4253-application-layer)
+      - [4.2.5.4. Infrastructure Layer](#4254-infrastructure-layer)
+      - [4.2.5.5. Bounded Context Software Architecture Code Level Diagrams](#4255-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.5.5.1. Bounded Context Domain Layer Class Diagrams](#42551-bounded-context-domain-layer-class-diagrams)
+        - [4.2.5.5.2. Bounded Context Database Design Diagram](#42552-bounded-context-database-design-diagram)
 - [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-ui-ux-design)
   - [5.1. Style Guidelines](#51-style-guidelines)
     - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
@@ -2829,7 +2837,7 @@ Se representa el diagrama de despliegue relacionado con los servicios en la nube
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.1. Bounded Context: Restaurant
+### 4.2.1. Bounded Context: Organizations
 
 #### 4.2.1.1. Domain Layer
 
@@ -2875,8 +2883,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto restaur
 
 ##### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto restaurant.
-<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto organizations.
+<img src="./img/capitulo_4/tactical_ddd/restaurant/Domain_restaurant.png" alt="Domain layer organizations">
 
 
 <div style="page-break-after: always;"></div>
@@ -2948,7 +2956,7 @@ En esta seccion se presenta la imagen de database diagram del contexto security.
 
 <div style="page-break-after: always;"></div>
 
-### 4.2.3. Bounded Context: Intern Control
+### 4.2.3. Bounded Context: Internal Control
 
 #### 4.2.3.1. Domain Layer
 
@@ -2994,8 +3002,8 @@ En esta seccion se presenta la imagen de component diagrams del contexto intern_
 
 ##### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams
 
-En esta seccion se presenta la imagen de domain layer del contexto intern_control.
-<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer intern control">
+En esta seccion se presenta la imagen de domain layer del contexto internal control.
+<img src="./img/capitulo_4/tactical_ddd/intern_control/Domain_intern_control.png" alt="Domain layer internal control">
 
 
 <div style="page-break-after: always;"></div>
@@ -3065,6 +3073,59 @@ En esta seccion se presenta la imagen de domain class diagrams del contexto prof
 En esta seccion se presenta la imagen de database diagram del contexto profiles.
 
 <img src="./img/capitulo_4/tactical_ddd/profiles/database_diagram.png" alt="Database profiles">
+
+
+<div style="page-break-after: always;"></div>
+
+### 4.2.5. Bounded Context: Subscriptions
+
+#### 4.2.5.1. Domain Layer
+
+En esta seccion se presenta la imagen de domain layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.2. Interface Layer
+
+En esta seccion se presenta la imagen de interface layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_interface.png" alt="Interface layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.3. Application Layer
+
+En esta seccion se presenta la imagen de application layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_application.png" alt="Application layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.4. Infrastructure Layer
+
+En esta seccion se presenta la imagen de infrastructure layer del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/subscriptions_infrastructure.png" alt="Infrastructure layer subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+#### 4.2.5.5. Bounded Context Software Architecture Code Level Diagrams
+
+##### 4.2.5.5.1. Bounded Context Domain Layer Class Diagrams
+
+En esta seccion se presenta la imagen de domain class diagrams del contexto subscriptions.
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/Domain_subscriptions.png" alt="Domain class diagrams subscriptions">
+
+
+<div style="page-break-after: always;"></div>
+
+##### 4.2.5.5.2. Bounded Context Database Design Diagram
+
+En esta seccion se presenta la imagen de database diagram del contexto subscriptions.
+
+<img src="./img/capitulo_4/tactical_ddd/subscriptions/code_diagrams/database_diagram.png" alt="Database subscriptions">
 
 
 <div style="page-break-after: always;"></div>
